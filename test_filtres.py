@@ -1,0 +1,80 @@
+"""
+Tests du filtre anti-écoles et du score : python test_filtres.py
+Ajoute ici les offres qui passent à travers le filtre, pour qu'il ne se refasse pas avoir.
+"""
+import sys
+
+import filtres
+
+sys.stdout.reconfigure(encoding="utf-8")
+
+
+def offre(titre, entreprise, description="", naf="", naf_libelle=""):
+    return {"titre": titre, "entreprise": entreprise, "description": description,
+            "description_entreprise": "", "naf_code": naf, "naf_libelle": naf_libelle}
+
+
+VRAIES_OFFRES = [
+    offre("Alternant Administrateur Systèmes et Réseaux H/F", "Thales",
+          "Au sein de l'équipe infrastructure, vous participerez au durcissement des serveurs Linux, "
+          "à l'administration Active Directory et des firewalls Fortinet. Rythme 2 semaines entreprise.",
+          naf="26.51A"),
+    offre("Alternance - Analyste SOC", "Orange Cyberdefense",
+          "Vous rejoindrez notre SOC : analyse des alertes SIEM Splunk, réponse à incident. Début septembre 2027.",
+          naf="62.02A"),
+    offre("Apprenti Ingénieur Sécurité Cloud", "Société Générale",
+          "Sécurisation des environnements Azure et AWS, IAM, DevSecOps.", naf="64.19Z"),
+    offre("Alternance technicien réseau", "Institut Paoli-Calmettes",
+          "Gestion du réseau Cisco et des VPN de l'hôpital.", naf="86.10Z"),
+]
+
+OFFRES_ECOLES = [
+    offre("Devenez Administrateur Réseau en alternance !", "MyDigitalSchool",
+          "Rejoins notre formation Bachelor, frais de scolarité pris en charge."),
+    offre("Alternance Administrateur systèmes et réseaux", "Recrutement Alternance",
+          "Notre école recherche pour l'une de nos entreprises partenaires un alternant. "
+          "Formation 100% financée, test d'admission en ligne.", naf="85.59A"),
+    offre("Technicien support informatique - alternance", "Campus Numérique Sud",
+          "Nous t'accompagnons dans ta recherche d'entreprise. Inscription ouverte, places limitées."),
+    offre("Alternance cybersécurité", "CFA Info Pro",
+          "Contrat d'apprentissage en cybersécurité, SOC, SIEM."),
+    offre("Administrateur réseau H/F", "Talents Tech",
+          "Formation prise en charge, sans frais de scolarité. Nos entreprises partenaires recrutent.",
+          naf_libelle="Formation continue d'adultes"),
+]
+
+erreurs = 0
+print("Vraies offres (doivent être gardées) :")
+for o in VRAIES_OFFRES:
+    points, raisons = filtres.detecter_ecole(o)
+    score, mots = filtres.calculer_score(o)
+    ok = points < filtres.SEUIL_EXCLUSION
+    erreurs += not ok
+    print(f"  {'OK ' if ok else 'ERREUR'} suspicion={points} score={score:>3}  {o['titre']} ({o['entreprise']}) {raisons}")
+
+print("\nOffres d'écoles (doivent être écartées) :")
+for o in OFFRES_ECOLES:
+    points, raisons = filtres.detecter_ecole(o)
+    ok = points >= filtres.SEUIL_EXCLUSION
+    erreurs += not ok
+    print(f"  {'OK ' if ok else 'ERREUR'} suspicion={points}  {o['titre']} ({o['entreprise']}) {raisons}")
+
+print("\nScore (doit être au-dessus / en dessous du minimum) :")
+import config
+CAS_SCORE = [
+    (offre("Alternance Administrateur systèmes et réseaux", "PME locale", "Gestion du parc."), True),
+    (offre("Apprentissage Business Developer B2B - IA et cybersécurité", "Startup", "Prospection clients."), False),
+    (offre("Alternance - Développeur/se Back Java", "ESN", "Systèmes d'infrastructure, exploitation."), False),
+]
+stage = offre("Stage : sécurité réseau", "Entreprise", "Stage de 6 mois.")
+ok = filtres.est_un_stage(stage)
+erreurs += not ok
+print(f"  {'OK ' if ok else 'ERREUR'} stage écarté : {stage['titre']}")
+for o, doit_passer in CAS_SCORE:
+    score, _ = filtres.calculer_score(o)
+    ok = (score >= config.SCORE_MINIMUM) == doit_passer
+    erreurs += not ok
+    print(f"  {'OK ' if ok else 'ERREUR'} score={score:>3}  {o['titre']}")
+
+print(f"\n{'Tous les tests passent' if not erreurs else f'{erreurs} erreur(s)'}")
+sys.exit(1 if erreurs else 0)

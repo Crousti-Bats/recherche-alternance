@@ -1,0 +1,77 @@
+"""
+Configuration du robot : tout ce que tu voudras ajuster est ici.
+Modifie les listes, relance le robot, et c'est tout.
+"""
+
+# --- Villes recherchées -------------------------------------------------------
+# Pour chaque ville : département (France Travail) et coordonnées GPS
+# (La Bonne Alternance cherche dans un rayon autour d'un point).
+VILLES = {
+    "Paris":     {"departements": ["75", "92", "93", "94"], "lat": 48.8566, "lon": 2.3522},
+    "Lyon":      {"departements": ["69"], "lat": 45.7640, "lon": 4.8357},
+    "Marseille": {"departements": ["13"], "lat": 43.2965, "lon": 5.3698},
+    "Grenoble":  {"departements": ["38"], "lat": 45.1885, "lon": 5.7245},
+    "Toulon":    {"departements": ["83"], "lat": 43.1242, "lon": 5.9280},
+    "Nice":      {"departements": ["06"], "lat": 43.7102, "lon": 7.2620},
+}
+RAYON_KM = 30  # rayon de recherche autour de chaque ville
+
+# --- Recherche -----------------------------------------------------------------
+# Mots-clés envoyés à France Travail (une recherche par mot-clé).
+MOTS_CLES_RECHERCHE = [
+    "administrateur réseau",
+    "administrateur système",
+    "infrastructure",
+    "cybersécurité",
+    "sécurité informatique",
+    "SOC",
+    "DevSecOps",
+    "cloud",
+]
+
+# Codes ROME (métiers) envoyés à La Bonne Alternance.
+# Depuis la nomenclature ROME 4.0, les métiers de l'informatique sont éclatés
+# sur toute la famille M18xx (M1801 admin sys/réseaux, M1886, M1855…).
+# On prend toute la famille + I1401 (technicien informatique), et c'est le
+# score de pertinence qui fait le tri ensuite.
+CODES_ROME = [f"M18{i:02d}" for i in range(1, 100)] + ["I1401"]
+
+# --- Score de pertinence ---------------------------------------------------------
+# Chaque mot trouvé dans le titre ou la description ajoute (ou retire) des points.
+# Le titre compte double. Objectif : security engineer.
+POIDS_MOTS = {
+    # Sécurité : le cœur de la cible
+    "sécurité": 4, "securite": 4, "cybersécurité": 5, "cybersecurite": 5,
+    "cyber": 4, "security": 4, "soc": 4, "siem": 4, "secops": 5,
+    "devsecops": 5, "pentest": 4, "vulnérabilité": 3, "vulnerabilite": 3,
+    "iam": 3, "firewall": 3, "pare-feu": 3, "edr": 3, "xdr": 3,
+    "splunk": 3, "sentinel": 3, "fortinet": 2, "palo alto": 2, "iso 27001": 3,
+    "durcissement": 3, "hardening": 3, "pki": 2, "zero trust": 3,
+    # Systèmes / réseau / infra : la base solide
+    "réseau": 2, "reseau": 2, "système": 2, "systeme": 2, "infrastructure": 2,
+    "linux": 2, "windows server": 2, "active directory": 2, "vmware": 1,
+    "cisco": 2, "vpn": 2, "tcp/ip": 1, "cloud": 2, "azure": 2, "aws": 2,
+    "kubernetes": 1, "docker": 1, "ansible": 2, "terraform": 1, "devops": 1,
+    "administrateur": 2, "technicien informatique": 2, "exploitation": 1,
+    # À éviter : postes qui t'éloignent de la cible
+    "développeur": -4, "developpeur": -4, "developpeuse": -4, "software engineer": -4,
+    "front-end": -4, "frontend": -4, "java": -2, "data": -2, "maitrise d'ouvrage": -3,
+    "commercial": -8, "business developer": -8, "marketing": -5, "vente": -4,
+    "stage": -8, "stagiaire": -8,
+    "support n1": -3, "helpdesk": -2, "hotline": -3, "data analyst": -3,
+}
+
+# En dessous de ce score, l'offre est ignorée.
+SCORE_MINIMUM = 6
+
+# Bonus si l'offre mentionne un rythme compatible avec le tien (2 sem / 1 sem).
+MOTS_RYTHME = ["2 semaines", "deux semaines", "2 sem", "2/1", "1 semaine école", "1 semaine en école"]
+BONUS_RYTHME = 2
+
+# --- Date de début ---------------------------------------------------------------
+# On veut un début en août/septembre 2027. Les offres sans date sont gardées.
+DEBUT_MIN = "2027-07-01"
+DEBUT_MAX = "2027-10-31"
+
+# --- Discord ---------------------------------------------------------------------
+MAX_MESSAGES_PAR_PASSAGE = 15  # au-delà, un simple récapitulatif

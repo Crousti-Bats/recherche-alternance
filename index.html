@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alternances sécurité · systèmes · réseaux</title>
+<style>
+  :root {
+    --fond: #0f1419; --carte: #171e26; --bord: #26313d; --texte: #e6edf3;
+    --doux: #8b98a5; --accent: #4cc38a; --jaune: #e5b84b; --rouge: #e5534b; --bleu: #539bf5;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--fond); color: var(--texte); }
+  header { padding: 24px 24px 8px; max-width: 1100px; margin: auto; }
+  h1 { margin: 0 0 4px; font-size: 22px; }
+  .sous-titre { color: var(--doux); margin: 0; }
+  main { max-width: 1100px; margin: auto; padding: 8px 24px 48px; }
+
+  .chiffres { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0; }
+  .chiffre { background: var(--carte); border: 1px solid var(--bord); border-radius: 10px; padding: 10px 16px; min-width: 110px; }
+  .chiffre b { display: block; font-size: 22px; }
+  .chiffre span { color: var(--doux); font-size: 13px; }
+
+  .onglets { display: flex; gap: 4px; border-bottom: 1px solid var(--bord); margin-bottom: 16px; }
+  .onglets button { background: none; border: 0; color: var(--doux); padding: 10px 14px; cursor: pointer; font: inherit; border-bottom: 2px solid transparent; }
+  .onglets button.actif { color: var(--texte); border-bottom-color: var(--accent); }
+
+  .filtres { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
+  input, select, textarea { background: var(--carte); color: var(--texte); border: 1px solid var(--bord); border-radius: 8px; padding: 8px 10px; font: inherit; }
+  input[type=search] { flex: 1; min-width: 200px; }
+  label.score-min { color: var(--doux); display: flex; align-items: center; gap: 8px; }
+
+  .offre { background: var(--carte); border: 1px solid var(--bord); border-left: 4px solid var(--bord); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+  .offre.vert { border-left-color: var(--accent); }
+  .offre.jaune { border-left-color: var(--jaune); }
+  .offre.masquee { opacity: .55; }
+  .ligne1 { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; }
+  .offre h2 { font-size: 16px; margin: 0; }
+  .offre h2 a { color: var(--texte); text-decoration: none; }
+  .offre h2 a:hover { color: var(--bleu); text-decoration: underline; }
+  .meta { color: var(--doux); font-size: 13px; margin-top: 2px; }
+  .score { font-weight: 700; font-size: 14px; padding: 2px 10px; border-radius: 999px; background: #22303c; white-space: nowrap; }
+  .vert .score { background: #1d3b2c; color: var(--accent); }
+  .jaune .score { background: #3b321c; color: var(--jaune); }
+  .mots { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+  .mot { font-size: 12px; background: #1f2a35; color: #a9c4dd; padding: 2px 8px; border-radius: 6px; }
+  .alerte { font-size: 13px; color: var(--jaune); margin: 6px 0; }
+  .description { color: #c2ccd6; font-size: 14px; margin: 6px 0 10px; }
+  .suivi { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .suivi textarea { flex: 1; min-width: 220px; height: 36px; resize: vertical; font-size: 13px; }
+  .vide { color: var(--doux); text-align: center; padding: 40px; }
+  .raisons { font-size: 13px; color: var(--rouge); }
+  footer { color: var(--doux); font-size: 13px; margin-top: 24px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  footer button { background: var(--carte); color: var(--texte); border: 1px solid var(--bord); border-radius: 8px; padding: 6px 12px; cursor: pointer; font: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Alternances sécurité · systèmes · réseaux</h1>
+  <p class="sous-titre">Objectif security engineer · début août/septembre 2027 · rythme 2 sem. entreprise / 1 sem. école</p>
+</header>
+
+<main>
+  <div class="chiffres" id="chiffres"></div>
+
+  <nav class="onglets">
+    <button class="actif" data-onglet="offres">Offres</button>
+    <button data-onglet="ecartees">Écartées (écoles)</button>
+  </nav>
+
+  <section id="vue-offres">
+    <div class="filtres">
+      <input type="search" id="recherche" placeholder="Rechercher (titre, entreprise, mot-clé…)">
+      <select id="filtre-ville"><option value="">Toutes les villes</option></select>
+      <select id="filtre-statut"><option value="">Tous les statuts</option></select>
+      <select id="tri">
+        <option value="score">Trier par note</option>
+        <option value="date">Plus récentes d'abord</option>
+      </select>
+      <label class="score-min">Note min <input type="range" id="score-min" min="0" max="10" step="0.5" value="0"> <span id="score-min-val">0</span>/10</label>
+    </div>
+    <div id="liste"></div>
+  </section>
+
+  <section id="vue-ecartees" hidden>
+    <p class="sous-titre" style="margin-bottom:12px">Offres mises de côté comme « école ». Vérifie de temps en temps qu'aucune vraie offre ne s'y trouve : si c'est le cas, ajuste le filtre dans <code>filtres.py</code>.</p>
+    <div id="liste-ecartees"></div>
+  </section>
+
+  <footer>
+    <span id="maj"></span>
+    <span style="flex:1"></span>
+    Ton suivi est enregistré dans ce navigateur.
+    <button id="exporter">Exporter mon suivi</button>
+    <button id="importer">Importer</button>
+    <input type="file" id="fichier-import" accept=".json" hidden>
+  </footer>
+</main>
+
+<script>
+// ---------------------------------------------------------------------------
+// Données : le robot écrit data/offres.json et data/ecartees.json.
+// Le suivi (statut + notes) est gardé dans le navigateur (localStorage),
+// car GitHub Pages ne peut que lire des fichiers, pas en écrire.
+// ---------------------------------------------------------------------------
+const STATUTS = ["Nouvelle", "À postuler", "Postulé", "Relancé", "Entretien", "Refusé", "Pas intéressé"];
+const CLE_SUIVI = "suivi-alternance-v1";
+
+// Ville cible déduite du code postal de l'adresse.
+const VILLES = [
+  ["Paris", /^(75|92|93|94)/], ["Lyon", /^69/], ["Marseille", /^13/],
+  ["Grenoble", /^38/], ["Toulon", /^83/], ["Nice", /^06/],
+];
+
+let offres = [], ecartees = [];
+let suivi = JSON.parse(localStorage.getItem(CLE_SUIVI) || "{}");
+
+const $ = (sel) => document.querySelector(sel);
+const echapper = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+function villeDe(offre) {
+  const cp = (offre.ville || "").match(/\b(\d{5})\b/);
+  const dep = cp ? cp[1] : (offre.ville || "").match(/^(\d{2})\s*-/)?.[1] || "";
+  for (const [nom, motif] of VILLES) if (motif.test(dep)) return nom;
+  return "Autre";
+}
+
+// Même formule que note_sur_10() dans filtres.py : score sans maximum -> note sur 10.
+function note(o) { return o.note ?? Math.round(100 * (1 - Math.exp(-Math.max(o.score, 0) / 15))) / 10; }
+
+function statutDe(id) { return suivi[id]?.statut || "Nouvelle"; }
+
+function sauverSuivi(id, champ, valeur) {
+  suivi[id] = { ...(suivi[id] || {}), [champ]: valeur };
+  localStorage.setItem(CLE_SUIVI, JSON.stringify(suivi));
+  afficherChiffres();
+}
+
+async function charger(fichier) {
+  try {
+    const r = await fetch(fichier + "?t=" + Date.now());
+    return r.ok ? Object.values(await r.json()) : [];
+  } catch { return []; }
+}
+
+function afficherChiffres() {
+  const compte = (s) => offres.filter((o) => statutDe(o.id) === s).length;
+  const blocs = [
+    [offres.length, "offres retenues"],
+    [compte("Nouvelle"), "à regarder"],
+    [compte("Postulé") + compte("Relancé"), "candidatures"],
+    [compte("Entretien"), "entretiens"],
+    [ecartees.length, "écoles écartées"],
+  ];
+  $("#chiffres").innerHTML = blocs.map(([n, t]) => `<div class="chiffre"><b>${n}</b><span>${t}</span></div>`).join("");
+}
+
+function carte(o) {
+  const n = note(o);
+  const couleur = n >= 6 ? "vert" : n >= 4 ? "jaune" : "";
+  const statut = statutDe(o.id);
+  const masquee = ["Refusé", "Pas intéressé"].includes(statut) ? "masquee" : "";
+  const options = STATUTS.map((s) => `<option ${s === statut ? "selected" : ""}>${s}</option>`).join("");
+  const desc = (o.description || "").slice(0, 280);
+  return `
+  <article class="offre ${couleur} ${masquee}">
+    <div class="ligne1">
+      <div>
+        <h2><a href="${echapper(o.url)}" target="_blank" rel="noopener">${echapper(o.titre)}</a></h2>
+        <div class="meta">${echapper(o.entreprise)} · ${echapper(o.ville || "?")} · ${echapper(o.source)}
+          · trouvée le ${echapper(o.trouvee_le || "?")}${o.date_debut ? ` · début ${echapper(o.date_debut)}` : ""}</div>
+      </div>
+      <span class="score" title="Score brut : ${o.score}">${n.toLocaleString("fr-FR")}/10</span>
+    </div>
+    ${o.mots_trouves?.length ? `<div class="mots">${o.mots_trouves.map((m) => `<span class="mot">${echapper(m)}</span>`).join("")}</div>` : ""}
+    ${o.alerte_ecole?.length ? `<div class="alerte">⚠️ Peut-être une école : ${echapper(o.alerte_ecole.join(" ; "))}</div>` : ""}
+    <div class="description">${echapper(desc)}${o.description?.length > 280 ? "…" : ""}</div>
+    <div class="suivi">
+      <select data-id="${echapper(o.id)}" data-champ="statut">${options}</select>
+      <textarea data-id="${echapper(o.id)}" data-champ="note" placeholder="Notes : contact, date de candidature, relance…">${echapper(suivi[o.id]?.note || "")}</textarea>
+    </div>
+  </article>`;
+}
+
+function afficherOffres() {
+  const texte = $("#recherche").value.toLowerCase();
+  const ville = $("#filtre-ville").value;
+  const statut = $("#filtre-statut").value;
+  const min = +$("#score-min").value;
+
+  let liste = offres.filter((o) =>
+    note(o) >= min &&
+    (!ville || villeDe(o) === ville) &&
+    (!statut || statutDe(o.id) === statut) &&
+    (!texte || [o.titre, o.entreprise, o.description, ...(o.mots_trouves || [])].join(" ").toLowerCase().includes(texte))
+  );
+  liste.sort($("#tri").value === "date"
+    ? (a, b) => (b.trouvee_le || "").localeCompare(a.trouvee_le || "") || b.score - a.score
+    : (a, b) => b.score - a.score);
+
+  $("#liste").innerHTML = liste.length
+    ? liste.map(carte).join("")
+    : `<div class="vide">${offres.length ? "Aucune offre ne correspond à ces filtres." : "Pas encore d'offre : le robot n'a encore rien trouvé, ou n'a pas encore tourné."}</div>`;
+}
+
+function afficherEcartees() {
+  $("#liste-ecartees").innerHTML = ecartees.length
+    ? ecartees.map((o) => `
+      <article class="offre">
+        <h2><a href="${echapper(o.url)}" target="_blank" rel="noopener">${echapper(o.titre)}</a></h2>
+        <div class="meta">${echapper(o.entreprise)} · ${echapper(o.ville || "?")} · ${echapper(o.source)}</div>
+        <div class="raisons">Raisons : ${echapper((o.raisons_ecole || []).join(" ; "))}</div>
+      </article>`).join("")
+    : `<div class="vide">Aucune offre écartée pour l'instant.</div>`;
+}
+
+// --- Événements -------------------------------------------------------------
+document.querySelectorAll(".onglets button").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll(".onglets button").forEach((x) => x.classList.toggle("actif", x === b));
+  $("#vue-offres").hidden = b.dataset.onglet !== "offres";
+  $("#vue-ecartees").hidden = b.dataset.onglet !== "ecartees";
+}));
+
+["#recherche", "#filtre-ville", "#filtre-statut", "#tri"].forEach((s) => $(s).addEventListener("input", afficherOffres));
+$("#score-min").addEventListener("input", (e) => { $("#score-min-val").textContent = e.target.value; afficherOffres(); });
+
+$("#liste").addEventListener("change", (e) => {
+  const { id, champ } = e.target.dataset;
+  if (!id) return;
+  sauverSuivi(id, champ, e.target.value);
+  if (champ === "statut") afficherOffres();
+});
+
+$("#exporter").addEventListener("click", () => {
+  const lien = document.createElement("a");
+  lien.href = URL.createObjectURL(new Blob([JSON.stringify(suivi, null, 2)], { type: "application/json" }));
+  lien.download = `suivi-alternance-${new Date().toISOString().slice(0, 10)}.json`;
+  lien.click();
+});
+$("#importer").addEventListener("click", () => $("#fichier-import").click());
+$("#fichier-import").addEventListener("change", async (e) => {
+  const f = e.target.files[0];
+  if (!f) return;
+  try {
+    suivi = { ...suivi, ...JSON.parse(await f.text()) };
+    localStorage.setItem(CLE_SUIVI, JSON.stringify(suivi));
+    afficherChiffres(); afficherOffres();
+  } catch { alert("Ce fichier n'est pas un export de suivi valide."); }
+});
+
+// --- Démarrage --------------------------------------------------------------
+(async () => {
+  [offres, ecartees] = await Promise.all([charger("data/offres.json"), charger("data/ecartees.json")]);
+  $("#filtre-ville").innerHTML += [...VILLES.map(([v]) => v), "Autre"].map((v) => `<option>${v}</option>`).join("");
+  $("#filtre-statut").innerHTML += STATUTS.map((s) => `<option>${s}</option>`).join("");
+  const derniere = offres.map((o) => o.trouvee_le).filter(Boolean).sort().pop();
+  $("#maj").textContent = derniere ? `Dernière nouvelle offre : ${derniere}` : "";
+  afficherChiffres(); afficherOffres(); afficherEcartees();
+})();
+</script>
+</body>
+</html>

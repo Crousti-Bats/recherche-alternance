@@ -1,0 +1,193 @@
+"""
+Filtres du robot :
+  - detecter_ecole() : repère les fausses offres publiées par des écoles / CFA
+    qui cherchent surtout des étudiants à inscrire.
+  - calculer_score() : note la pertinence de l'offre pour un futur security engineer.
+  - date_compatible() : écarte les offres qui démarrent clairement trop tôt ou trop tard.
+"""
+import math
+import re
+import unicodedata
+
+import config
+
+
+def _normaliser(texte):
+    """Minuscules, sans accents : « Sécurité » -> « securite »."""
+    texte = unicodedata.normalize("NFKD", texte or "").encode("ascii", "ignore").decode()
+    return texte.lower()
+
+
+def _contient(texte_normalise, mot):
+    """Vrai si « mot » apparaît comme mot entier (« soc » ne doit pas matcher « société »)."""
+    # (?:s|x)? : accepte le pluriel (« reseau » trouve aussi « reseaux »)
+    motif = r"(?<!\w)" + re.escape(_normaliser(mot)) + r"(?:s|x)?(?!\w)"
+    return re.search(motif, texte_normalise) is not None
+
+
+# =============================================================================
+# 1. Détection des offres d'écoles
+# =============================================================================
+# Le principe : on additionne des « points de suspicion ». Plusieurs indices
+# faibles ensemble = offre d'école. Un indice fort seul suffit.
+
+SEUIL_EXCLUSION = 5   # à partir de là, l'offre est mise de côté
+SEUIL_ALERTE = 3      # entre les deux : gardée, mais marquée « à vérifier »
+
+# Noms d'écoles / organismes de formation qui publient beaucoup de « fausses » offres.
+# Ajoute ici ceux que tu croises.
+ECOLES_CONNUES = [
+    "openclassrooms", "studi", "iscod", "ascencia", "mydigitalschool", "my digital school",
+    "epsi", "wis", "ipi", "ynov", "3w academy", "ifocop", "aston", "m2i formation",
+    "iffp", "simplon", "wild code school", "o'clock", "oclock", "digital campus",
+    "hetic", "efrei", "esgi", "supinfo", "epitech", "pigier", "nextformation",
+    "doranco", "afpa", "cesi", "eni ecole", "estiam", "isitech", "ifag", "aftec",
+    "sup de vinci", "ia school", "it-akademy", "ecole-it", "ecole it", "ort",
+    "guardia", "ecole multimedia", "iia", "gefor", "need for school", "ecema",
+    "kedge", "skema", "pole emploi formation", "formasup", "itescia", "isen",
+]
+
+# Mots dans le NOM de l'employeur.
+MOTS_NOM_FORTS = ["ecole", "school", "cfa", "universite", "iut", "lycee", "formation", "formations"]
+MOTS_NOM_MOYENS = ["campus", "academy", "academie", "institut", "learning", "education", "akademy"]
+
+# Phrases typiques dans la DESCRIPTION d'une offre d'école.
+PHRASES_ECOLE = [
+    "notre ecole", "nos entreprises partenaires", "entreprises partenaires",
+    "notre reseau d'entreprises", "pour le compte de nos", "pour l'une de nos entreprises",
+    "frais de scolarite", "formation gratuite", "formation 100% financee",
+    "formation financee", "formation prise en charge", "sans frais de scolarite",
+    "integrer notre", "rejoindre notre formation", "rejoins notre formation",
+    "inscription", "inscris-toi", "candidater a notre", "nos campus", "notre campus",
+    "notre bachelor", "notre mastere", "notre programme", "places limitees",
+    "test d'admission", "entretien d'admission", "admission", "jury d'admission",
+    "nous t'accompagnons dans ta recherche", "nous vous accompagnons dans votre recherche",
+    "accompagnement dans la recherche d'entreprise", "trouver ton entreprise",
+    "trouver votre entreprise", "job dating", "notre centre de formation",
+    "organisme de formation", "notre organisme",
+]
+
+# Mots dans le TITRE qui sentent la pub pour une formation.
+MOTS_TITRE_ECOLE = ["devenez", "deviens", "formation", "bachelor", "mastere", "bts", "titre professionnel", "diplome"]
+
+
+def detecter_ecole(offre):
+    """Renvoie (points_de_suspicion, liste_des_raisons)."""
+    points = 0
+    raisons = []
+
+    nom = _normaliser(offre.get("entreprise"))
+    titre = _normaliser(offre.get("titre"))
+    texte = _normaliser(offre.get("description", "") + " " + offre.get("description_entreprise", ""))
+    naf = (offre.get("naf_code") or "").replace(".", "")
+
+    # Indice le plus fiable : le code NAF officiel de l'employeur.
+    # 85.xx = « Enseignement » (écoles, universités, organismes de formation).
+    if naf.startswith("85"):
+        points += 6
+        raisons.append(f"secteur Enseignement (NAF {offre.get('naf_code')})")
+    elif "enseignement" in _normaliser(offre.get("naf_libelle")) or "formation" in _normaliser(offre.get("naf_libelle")):
+        points += 5
+        raisons.append(f"secteur « {offre.get('naf_libelle')} »")
+
+    for ecole in ECOLES_CONNUES:
+        if _contient(nom, ecole):
+            points += 6
+            raisons.append(f"école connue : {ecole}")
+            break
+
+    for mot in MOTS_NOM_FORTS:
+        if _contient(nom, mot):
+            points += 5
+            raisons.append(f"« {mot} » dans le nom de l'employeur")
+            break
+    else:
+        for mot in MOTS_NOM_MOYENS:
+            if _contient(nom, mot):
+                points += 2
+                raisons.append(f"« {mot} » dans le nom de l'employeur")
+                break
+
+    phrases = [p for p in PHRASES_ECOLE if p in texte]
+    if phrases:
+        # 2 points par phrase, plafonné à 6
+        points += min(2 * len(phrases), 6)
+        raisons.append("phrases d'école : " + ", ".join(phrases[:3]))
+
+    mots_titre = [m for m in MOTS_TITRE_ECOLE if _contient(titre, m)]
+    if mots_titre:
+        points += 2
+        raisons.append("titre de type formation : " + ", ".join(mots_titre))
+
+    return points, raisons
+
+
+# =============================================================================
+# 2. Score de pertinence
+# =============================================================================
+MOIS_CIBLE = re.compile(r"(aout|septembre|sept\.?|rentree)\s*(20)?27|(08|09)/2027")
+DEBUT_TROP_TOT = re.compile(
+    r"(des que possible|immediatement|des maintenant|janvier 2027|fevrier 2027|mars 2027|rentree 2026|septembre 2026)"
+)
+
+
+def calculer_score(offre):
+    """Renvoie (score, liste des mots-clés trouvés)."""
+    titre = _normaliser(offre.get("titre"))
+    texte = _normaliser(offre.get("description"))
+    score = 0
+    trouves = []
+
+    # « réseau » et « reseau » deviennent le même mot : on ne le compte qu'une fois.
+    poids_uniques = {_normaliser(m): p for m, p in config.POIDS_MOTS.items()}
+    for mot, poids in poids_uniques.items():
+        dans_titre = _contient(titre, mot)
+        dans_texte = _contient(texte, mot)
+        if dans_titre or dans_texte:
+            score += poids * 2 if dans_titre else poids
+            if poids > 0:
+                trouves.append(mot)
+
+    if any(r in texte for r in map(_normaliser, config.MOTS_RYTHME)):
+        score += config.BONUS_RYTHME
+        trouves.append("rythme 2/1")
+    if MOIS_CIBLE.search(texte):
+        score += 3
+        trouves.append("début 2027")
+    elif DEBUT_TROP_TOT.search(texte):
+        score -= 2
+
+    return score, trouves
+
+
+def note_sur_10(score):
+    """
+    Convertit le score (sans maximum) en note sur 10.
+    Courbe qui monte vite puis plafonne : score 6 -> 3,3 ; 15 -> 6,3 ; 20 -> 7,4 ; 30 -> 8,6 ; 45 -> 9,5.
+    (La même formule est recopiée dans index.html : garde-les identiques.)
+    """
+    return round(10 * (1 - math.exp(-max(score, 0) / 15)), 1)
+
+
+def est_un_stage(offre):
+    """Un stage n'est pas une alternance : on l'écarte d'office."""
+    titre = _normaliser(offre.get("titre"))
+    return _contient(titre, "stage") or _contient(titre, "stagiaire")
+
+
+# =============================================================================
+# 3. Date de début
+# =============================================================================
+def date_compatible(offre):
+    """Garde l'offre si la date de début est inconnue ou dans la fenêtre voulue."""
+    debut = offre.get("date_debut")
+    if not debut:
+        return True
+    return config.DEBUT_MIN <= debut <= config.DEBUT_MAX
+
+
+# =============================================================================
+# 4. Dédoublonnage (même offre sur plusieurs sources)
+# =============================================================================
+def cle_doublon(offre):
+    return _normaliser(offre.get("titre"))[:60] + "|" + _normaliser(offre.get("entreprise"))[:40]
