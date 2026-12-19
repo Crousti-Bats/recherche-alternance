@@ -19,6 +19,12 @@ def _couleur(note):
     return 0x95A5A6      # gris : à regarder
 
 
+def _lien_web(url):
+    """N'accepte que les liens http(s) : Discord refuse les autres et tout l'envoi échouerait."""
+    url = str(url or "")
+    return url if url.startswith(("https://", "http://")) else None
+
+
 def _embed(offre):
     champs = [
         {"name": "Entreprise", "value": offre["entreprise"][:100], "inline": True},
@@ -34,7 +40,7 @@ def _embed(offre):
 
     return {
         "title": offre["titre"][:250] or "Offre sans titre",
-        "url": offre["url"],
+        "url": _lien_web(offre["url"]),
         "description": (offre["description"] or "")[:300] + "…",
         "color": _couleur(offre["note"]),
         "fields": champs,
@@ -43,10 +49,12 @@ def _embed(offre):
 
 
 def _poster(url, contenu):
+    # Personne n'est jamais notifié (@everyone, @here…), même si une offre contient ce texte.
+    contenu["allowed_mentions"] = {"parse": []}
     for _ in range(3):
         reponse = requests.post(url, json=contenu, timeout=30)
         if reponse.status_code == 429:  # trop de messages : Discord dit combien attendre
-            time.sleep(reponse.json().get("retry_after", 2))
+            time.sleep(min(float(reponse.headers.get("Retry-After", 2)), 30))
             continue
         reponse.raise_for_status()
         return
@@ -64,11 +72,20 @@ def envoyer(nouvelles_offres):
     a_envoyer = offres[: config.MAX_MESSAGES_PAR_PASSAGE]
     reste = len(offres) - len(a_envoyer)
 
-    # Discord accepte jusqu'à 10 « embeds » par message.
-    for i in range(0, len(a_envoyer), 10):
-        _poster(url, {"embeds": [_embed(o) for o in a_envoyer[i : i + 10]]})
-        time.sleep(1)
-
-    if reste > 0:
-        _poster(url, {"content": f"… et **{reste}** autres nouvelles offres moins bien notées (voir le site)."})
+    # Sécurité : en cas d'erreur, on n'affiche JAMAIS le message brut de « requests ».
+    # Il contient l'adresse du webhook (= le mot de passe du salon), et les journaux
+    # GitHub Actions d'un dépôt public sont visibles par tout le monde.
+    try:
+        # Discord accepte jusqu'à 10 « embeds » par message.
+        for i in range(0, len(a_envoyer), 10):
+            _poster(url, {"embeds": [_embed(o) for o in a_envoyer[i : i + 10]]})
+            time.sleep(1)
+        if reste > 0:
+            _poster(url, {"content": f"… et **{reste}** autres nouvelles offres moins bien notées (voir le site)."})
+    except requests.HTTPError as erreur:
+        print(f"  [Discord] échec : erreur HTTP {erreur.response.status_code}")
+        return
+    except requests.RequestException as erreur:
+        print(f"  [Discord] échec : {type(erreur).__name__} (détails masqués)")
+        return
     print(f"  [Discord] {len(a_envoyer)} offres envoyées")

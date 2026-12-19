@@ -125,11 +125,12 @@ def main():
     for o in sorted(nouvelles, key=lambda o: o["score"], reverse=True)[:10]:
         print(f"  [{o['note']:>4}/10] {o['titre'][:60]} — {o['entreprise'][:30]}")
 
-    if not sans_discord:
-        discord_notif.envoyer(nouvelles)
-
+    # On enregistre d'abord : même si Discord plante, les offres ne seront pas renvoyées.
     sauver(FICHIER_OFFRES, connues)
     sauver(FICHIER_ECARTEES, ecartees)
+
+    if not sans_discord:
+        discord_notif.envoyer(nouvelles)
 
 
 if __name__ == "__main__":

@@ -12,12 +12,13 @@ Méthode respectueuse, la même que celle des moteurs de recherche :
 Les pages déjà examinées sont mémorisées (data/pages_vues.json) pour ne
 jamais les recharger : quelques requêtes par passage seulement.
 """
-import gzip
 import html
 import json
 import re
 import time
+import zlib
 from pathlib import Path
+from urllib.parse import urlparse
 
 import requests
 
@@ -25,6 +26,7 @@ ENTETES = {"User-Agent": "Mozilla/5.0 (compatible; veille-alternance-perso; usag
 FICHIER_VUES = Path(__file__).parent.parent / "data" / "pages_vues.json"
 MAX_PAGES_PAR_SITE = 40   # pages d'offres ouvertes au maximum par site et par passage
 PAUSE = 1.0               # secondes entre deux pages, pour ne pas surcharger les sites
+TAILLE_MAX = 20 * 1024 * 1024  # sécurité : on ne télécharge jamais plus de 20 Mo par fichier
 
 # Mots cherchés dans l'ADRESSE des offres (avant de les ouvrir).
 MOTS_URL = re.compile(
@@ -37,24 +39,40 @@ MOTS_ALTERNANCE = re.compile(r"altern|apprenti|apprentissage|apprenticeship|work
 
 
 def _telecharger(url):
-    reponse = requests.get(url, headers=ENTETES, timeout=40)
-    reponse.raise_for_status()
-    contenu = reponse.content
+    """Télécharge une page en limitant sa taille (protection contre un fichier
+    géant ou une « bombe » gzip qui remplirait la mémoire)."""
+    with requests.get(url, headers=ENTETES, timeout=40, stream=True) as reponse:
+        reponse.raise_for_status()
+        contenu = bytearray()
+        for morceau in reponse.iter_content(64 * 1024):
+            contenu += morceau
+            if len(contenu) > TAILLE_MAX:
+                raise ValueError("fichier trop gros")
     if url.endswith(".gz"):
-        contenu = gzip.decompress(contenu)
-    return contenu.decode("utf-8", "ignore")
+        decompresseur = zlib.decompressobj(16 + zlib.MAX_WBITS)  # 16+ = format gzip
+        contenu = decompresseur.decompress(contenu, TAILLE_MAX)
+        if decompresseur.unconsumed_tail:
+            raise ValueError("fichier décompressé trop gros")
+    return bytes(contenu).decode("utf-8", "ignore")
+
+
+def _meme_site(lien, reference):
+    """Sécurité : un plan de site ne doit nous envoyer que vers son propre site, en https."""
+    u = urlparse(lien)
+    return u.scheme == "https" and u.netloc == urlparse(reference).netloc
 
 
 def _liens_du_plan(url, profondeur=0):
     """Toutes les adresses d'un plan de site (suit les sous-plans)."""
     texte = _telecharger(url)
-    liens = re.findall(r"<loc>\s*([^<\s]+)", texte)
+    liens = [html.unescape(l) for l in re.findall(r"<loc>\s*([^<\s]+)", texte)]
+    liens = [l for l in liens if _meme_site(l, url)]
     if "<sitemapindex" in texte and profondeur < 2:
         tous = []
         for sous_plan in liens:
-            tous += _liens_du_plan(html.unescape(sous_plan), profondeur + 1)
+            tous += _liens_du_plan(sous_plan, profondeur + 1)
         return tous
-    return [html.unescape(l) for l in liens]
+    return liens
 
 
 def _fiche_jobposting(page):
