@@ -118,6 +118,15 @@ let suivi = JSON.parse(localStorage.getItem(CLE_SUIVI) || "{}");
 const $ = (sel) => document.querySelector(sel);
 const echapper = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
+// Sécurité : n'accepte que les liens web. Un lien « javascript:… » dans une offre
+// piégée exécuterait du code au clic ; on le remplace par un lien vide.
+function lienSur(url) {
+  try {
+    const u = new URL(url);
+    return u.protocol === "https:" || u.protocol === "http:" ? u.href : "#";
+  } catch { return "#"; }
+}
+
 function villeDe(offre) {
   const cp = (offre.ville || "").match(/\b(\d{5})\b/);
   const dep = cp ? cp[1] : (offre.ville || "").match(/^(\d{2})\s*-/)?.[1] || "";
@@ -166,7 +175,7 @@ function carte(o) {
   <article class="offre ${couleur} ${masquee}">
     <div class="ligne1">
       <div>
-        <h2><a href="${echapper(o.url)}" target="_blank" rel="noopener">${echapper(o.titre)}</a></h2>
+        <h2><a href="${echapper(lienSur(o.url))}" target="_blank" rel="noopener">${echapper(o.titre)}</a></h2>
         <div class="meta">${echapper(o.entreprise)} · ${echapper(o.ville || "?")} · ${echapper(o.source)}
           · trouvée le ${echapper(o.trouvee_le || "?")}${o.date_debut ? ` · début ${echapper(o.date_debut)}` : ""}</div>
       </div>
@@ -207,7 +216,7 @@ function afficherEcartees() {
   $("#liste-ecartees").innerHTML = ecartees.length
     ? ecartees.map((o) => `
       <article class="offre">
-        <h2><a href="${echapper(o.url)}" target="_blank" rel="noopener">${echapper(o.titre)}</a></h2>
+        <h2><a href="${echapper(lienSur(o.url))}" target="_blank" rel="noopener">${echapper(o.titre)}</a></h2>
         <div class="meta">${echapper(o.entreprise)} · ${echapper(o.ville || "?")} · ${echapper(o.source)}</div>
         <div class="raisons">Raisons : ${echapper((o.raisons_ecole || []).join(" ; "))}</div>
       </article>`).join("")
