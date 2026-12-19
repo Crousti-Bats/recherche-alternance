@@ -1,1 +1,20 @@
-{}
+{
+  "lba-6ae1ca8bbbefc38a6cee2807": {
+    "id": "lba-6ae1ca8bbbefc38a6cee2807",
+    "source": "La Bonne Alternance (offres_emploi_lba)",
+    "titre": "Automatisation de fonctions via IA",
+    "entreprise": "IP-FORMATION",
+    "description_entreprise": "société spécialisée dans l'automatisation par intelligence artificielle, le développement informatique, le marketing digital et la communication basée à Antibes (06xxxxxxxx)",
+    "ville": "25 RUE CLAUDE TILLIER 75012 PARIS",
+    "description": "Le Développeur / La Développeuse web, un(e) architecte du numérique qui façonne les sites internet de demain. Conçoit et développe des architectures web selon les besoins des clients Assure la maintenance et l'optimisation des sites existants Intègre des solutions de paiement et des systèmes de gestion de contenu Collabore avec des designers pour améliorer l'expérience utilisateur Optimise la performance des sites pour les moteurs de recherche Développe des applications web responsives adaptées à tous les appareils Etre force de proposition Faire preuve d'autonomie Faire preuve de créativité, d'inventivité Faire preuve de rigueur et de précision",
+    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_lba/6ae1ca8bbbefc38a6cee2807/automatisation-de-fonctions-via-ia",
+    "date_publication": "2026-10-28",
+    "date_debut": "2026-10-28",
+    "naf_code": "62.01Z",
+    "naf_libelle": "Programmation informatique",
+    "contrat": "Apprentissage",
+    "raisons_ecole": [
+      "« formation » dans le nom de l'employeur"
+    ]
+  }
+}
