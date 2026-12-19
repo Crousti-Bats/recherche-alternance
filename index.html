@@ -77,7 +77,7 @@
         <option value="score">Trier par note</option>
         <option value="date">Plus récentes d'abord</option>
       </select>
-      <label class="score-min">Note min <input type="range" id="score-min" min="0" max="9" step="0.5" value="0"> <span><span id="score-min-val">0</span>/10</span></label>
+      <label class="score-min">Note min <input type="range" id="score-min" min="0" max="10" step="0.5" value="0"> <span><span id="score-min-val">0</span>/10</span></label>
     </div>
     <div id="liste"></div>
   </section>
@@ -134,8 +134,8 @@ function villeDe(offre) {
   return "Autre";
 }
 
-// Même formule que note_sur_10() dans filtres.py : score sans maximum -> note sur 10.
-function note(o) { return o.note ?? Math.round(100 * (1 - Math.exp(-Math.max(o.score, 0) / 15))) / 10; }
+// Même formule que note_sur_10() dans filtres.py : 30 points ou plus = 10/10.
+function note(o) { return Math.round(Math.min(Math.max(o.score, 0) / 30 * 10, 10) * 10) / 10; }
 
 function statutDe(id) { return suivi[id]?.statut || "Nouvelle"; }
 
@@ -166,7 +166,7 @@ function afficherChiffres() {
 
 function carte(o) {
   const n = note(o);
-  const couleur = n >= 6 ? "vert" : n >= 4 ? "jaune" : "";
+  const couleur = n >= 5 ? "vert" : n >= 2.5 ? "jaune" : "";
   const statut = statutDe(o.id);
   const masquee = ["Refusé", "Pas intéressé"].includes(statut) ? "masquee" : "";
   const options = STATUTS.map((s) => `<option ${s === statut ? "selected" : ""}>${s}</option>`).join("");

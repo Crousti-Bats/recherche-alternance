@@ -12,9 +12,9 @@ import config
 
 
 def _couleur(note):
-    if note >= 6:
+    if note >= 5:
         return 0x2ECC71  # vert : très pertinente
-    if note >= 4:
+    if note >= 2.5:
         return 0xF1C40F  # jaune : intéressante
     return 0x95A5A6      # gris : à regarder
 

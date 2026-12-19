@@ -5,7 +5,6 @@ Filtres du robot :
   - calculer_score() : note la pertinence de l'offre pour un futur security engineer.
   - date_compatible() : écarte les offres qui démarrent clairement trop tôt ou trop tard.
 """
-import math
 import re
 import unicodedata
 
@@ -160,13 +159,17 @@ def calculer_score(offre):
     return score, trouves
 
 
+# Score brut à partir duquel une offre a 10/10.
+SCORE_POUR_10 = 30
+
+
 def note_sur_10(score):
     """
-    Convertit le score (sans maximum) en note sur 10.
-    Courbe qui monte vite puis plafonne : score 6 -> 3,3 ; 15 -> 6,3 ; 20 -> 7,4 ; 30 -> 8,6 ; 45 -> 9,5.
+    Convertit le score (sans maximum) en note sur 10, proportionnellement :
+    score 6 -> 2 ; 15 -> 5 ; 20 -> 6,7 ; 30 et plus -> 10.
     (La même formule est recopiée dans index.html : garde-les identiques.)
     """
-    return round(10 * (1 - math.exp(-max(score, 0) / 15)), 1)
+    return round(min(max(score, 0) / SCORE_POUR_10 * 10, 10), 1)
 
 
 def est_un_stage(offre):
