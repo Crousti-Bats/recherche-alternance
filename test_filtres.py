@@ -95,6 +95,22 @@ for o, doit_ecarter in CAS_NIVEAU:
     erreurs += not ok
     print(f"  {'OK ' if ok else 'ERREUR'} {'écartée' if doit_ecarter else 'gardée '} : {o['titre']} — {o['description'][:50] or o.get('niveau')}")
 
+print("\nVraie alternance ou non :")
+CAS_ALT = [
+    (dict(offre("Administrateur / Ingénieur Réseau N2 – MCO Mission à Lyon (IT) / Freelance", "EMATISS",
+                "Années d'expérience comptabilisées après le diplôme et hors périodes d'alternance."),
+          contrat="Courte durée, Temps plein, Contrat d'apprentissage, Indépendant / freelance"), True),
+    (offre("Ingénieur réseau senior", "ESN", "CDI, 8 ans d'expérience, hors alternance."), True),
+    (offre("Technicien réseau", "PME", "Poste en CDI, pas d'alternance possible."), True),
+    (offre("Administrateur systèmes et réseaux", "PME", "Contrat d'apprentissage de 12 mois, rythme 2 semaines / 1 semaine."), False),
+    (offre("Alternance - Analyste SOC", "Orange", "Rejoins notre SOC."), False),
+]
+for o, doit_ecarter in CAS_ALT:
+    o.setdefault("contrat", "")
+    ok = filtres.pas_une_alternance(o) == doit_ecarter
+    erreurs += not ok
+    print(f"  {'OK ' if ok else 'ERREUR'} {'écartée' if doit_ecarter else 'gardée '} : {o['titre'][:70]}")
+
 print("\nDoublons entre sites :")
 a = offre("Apprentissage - Cybersécurité", "French cyber command"); a["ville"] = "Toulon, Provence-Alpes-Côte d'Azur, France"
 b = offre("Apprentissage - Cybersécurité H/F", "Comcyber"); b["ville"] = "83000 Toulon"

@@ -71,7 +71,7 @@ def main():
     deja_vues = {filtres.cle_doublon(o) for o in connues.values()}
 
     nouvelles = []
-    stats = {"école": 0, "score trop bas": 0, "date": 0, "doublon": 0, "stage": 0, "bac+5": 0}
+    stats = {"école": 0, "score trop bas": 0, "date": 0, "doublon": 0, "stage": 0, "bac+5": 0, "pas une alternance": 0}
 
     for offre in brutes:
         if offre["id"] in connues or offre["id"] in ecartees:
@@ -82,6 +82,10 @@ def main():
             offre["raisons_ecole"] = raisons
             ecartees[offre["id"]] = offre
             stats["école"] += 1
+            continue
+
+        if filtres.pas_une_alternance(offre):
+            stats["pas une alternance"] += 1
             continue
 
         if filtres.est_un_stage(offre):

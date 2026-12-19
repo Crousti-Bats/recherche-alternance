@@ -216,6 +216,30 @@ def niveau_trop_haut(offre):
     return SIGNES_BAC5.search(texte) is not None
 
 
+# Titres qui ne peuvent pas être une alternance (freelance, poste senior…).
+TITRE_PAS_ALTERNANCE = re.compile(
+    r"freelance|independant|portage salarial|\bsenior\b|\bconfirme|\bexperimente|\bcdi\b|\blead\b|\bexpert\b"
+)
+# Mentions de l'alternance qui disent en réalité le contraire.
+NEGATIONS_ALTERNANCE = re.compile(
+    r"hors (des )?(periodes? d.)?alternance|(stages?|alternances?) (non|ne sont pas) (compt|pris)|"
+    r"(pas|aucune?) (d.)?alternance|alternance non"
+)
+MOTS_ALTERNANCE = re.compile(r"altern|apprenti|apprentissage|apprenticeship|work.?study|contrat pro")
+
+
+def pas_une_alternance(offre):
+    """Vrai si l'offre n'est clairement pas une alternance : titre freelance/senior/CDI,
+    ou aucune vraie mention de l'alternance (une fois retirées les tournures négatives)."""
+    titre = _normaliser(offre.get("titre"))
+    if TITRE_PAS_ALTERNANCE.search(titre) and not MOTS_ALTERNANCE.search(titre):
+        return True
+    if offre.get("source", "").startswith("La Bonne Alternance"):
+        return False  # tout ce que publie La Bonne Alternance est de l'alternance
+    texte = _normaliser(" ".join([offre.get("titre", ""), offre.get("contrat", ""), offre.get("description", "")]))
+    return MOTS_ALTERNANCE.search(NEGATIONS_ALTERNANCE.sub(" ", texte)) is None
+
+
 def est_un_stage(offre):
     """Un stage n'est pas une alternance : on l'écarte d'office."""
     titre = _normaliser(offre.get("titre"))
