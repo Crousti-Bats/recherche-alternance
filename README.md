@@ -3,7 +3,7 @@
 Ce robot cherche des alternances en sécurité, systèmes, réseaux et infrastructure, avec un objectif : devenir security engineer. Les recherches couvrent six villes (Paris, Lyon, Marseille, Grenoble, Toulon, Nice), pour un début en août-septembre 2027.
 
 Le robot :
-1. récupère les offres de **France Travail** et de **La Bonne Alternance** (APIs officielles) ;
+1. récupère les offres de **La Bonne Alternance** (API officielle, qui regroupe aussi France Travail, l'APEC, Direct Emploi, Meteojob…), des **sites carrières** de grandes entreprises (Thales, Orange, Société Générale, Airbus) et des **alertes email** de LinkedIn, Indeed, Welcome to the Jungle et HelloWork ;
 2. **écarte les fausses offres publiées par des écoles et des CFA** ;
 3. donne à chaque offre un **score de pertinence** pour le métier de security engineer ;
 4. envoie les nouvelles offres dans un salon **Discord** ;
@@ -46,6 +46,19 @@ L'API de recherche d'offres de France Travail est réservée aux organisations p
 ### 3. La Bonne Alternance
 Sur [api.apprentissage.beta.gouv.fr](https://api.apprentissage.beta.gouv.fr), crée un compte, puis génère un **jeton d'API**.
 
+### 4. Alertes email (LinkedIn, Indeed, Welcome to the Jungle, HelloWork)
+Ces sites n'ont pas d'API ouverte. Le robot lit donc leurs **alertes email**, en lecture seule.
+1. Crée une adresse **Gmail dédiée**, par exemple `prenom.alertes.alternance@gmail.com`.
+2. Active la **validation en deux étapes** : Compte Google → Sécurité.
+3. Crée un **mot de passe d'application** : Compte Google → Sécurité → « Mots de passe des applications ». Tu obtiens 16 lettres. C'est ce code que le robot utilise, pas ton vrai mot de passe.
+4. Sur chaque site, crée des alertes envoyées à cette adresse. Par exemple : « alternance administrateur réseau », « alternance cybersécurité », « alternance SOC », pour chacune de tes villes.
+5. Mets l'adresse dans `EMAIL_ADRESSE` et le code dans `EMAIL_MOT_DE_PASSE` : dans `.env` sur ton PC, et dans les secrets GitHub.
+
+Les alertes ne contiennent que le titre, l'entreprise et la ville. La note de ces offres est donc calculée surtout sur le titre.
+
+### Sites carrières des entreprises
+Le robot lit le plan du site (sitemap) de chaque entreprise, comme le font les moteurs de recherche, puis ouvre uniquement les pages d'offres qui l'intéressent. Il fait une pause d'une seconde entre deux pages et ne rouvre jamais une page déjà vue (`data/pages_vues.json`). Pour ajouter une entreprise, complète `SITES_CARRIERES` dans `config.py`. Ça ne marche que si son site publie un plan listant ses offres, avec une fiche « JobPosting » sur chaque page. Les autres entreprises (Capgemini, Sopra Steria, Naval Group…) ne le font pas, mais publient souvent leurs alternances sur La Bonne Alternance ou l'APEC.
+
 ## Lancer sur ton PC
 
 ```powershell
@@ -62,7 +75,7 @@ Le fichier `.env` contient tes secrets. Il est listé dans `.gitignore` : ne le 
 
 1. Crée un dépôt GitHub **privé** et mets-y ce dossier, sans le fichier `.env`.
 2. Dans le dépôt, va dans **Settings** → **Secrets and variables** → **Actions** → **New repository secret**, et ajoute :
-   `DISCORD_WEBHOOK_URL`, `FRANCE_TRAVAIL_CLIENT_ID`, `FRANCE_TRAVAIL_CLIENT_SECRET`, `LBA_API_KEY`.
+   `DISCORD_WEBHOOK_URL`, `LBA_API_KEY`, `EMAIL_ADRESSE`, `EMAIL_MOT_DE_PASSE` (et, si un jour tu y as accès, `FRANCE_TRAVAIL_CLIENT_ID` / `FRANCE_TRAVAIL_CLIENT_SECRET`).
 3. Dans l'onglet **Actions**, ouvre « Robot alternance », puis clique sur **Run workflow** pour le premier essai.
 
 Ensuite, le robot tourne tout seul à 7h, 13h et 19h.
@@ -87,6 +100,6 @@ Dans le dépôt, va dans **Settings** → **Pages** → **Source : Deploy from a
 
 GitHub Pages sur un dépôt **privé** demande GitHub Pro. C'est gratuit pour les étudiants avec le [GitHub Student Developer Pack](https://education.github.com/pack), en utilisant ton adresse mail Guardia. Sinon, tu peux rendre le dépôt public : les offres sont publiques de toute façon, et tes clés restent cachées dans les secrets GitHub.
 
-## Pourquoi pas Indeed, LinkedIn, HelloWork, Welcome to the Jungle ?
+## Pourquoi passer par les alertes email pour LinkedIn, Indeed… ?
 
-Ces sites bloquent les robots (erreur 403), et leurs conditions d'utilisation interdisent le scraping. La Bonne Alternance reprend déjà une bonne partie de leurs offres d'alternance. Pour ces sites, le plus simple est de créer des **alertes email** directement chez eux.
+Ces sites bloquent les robots (erreur 403), interdisent la récupération automatique dans leurs conditions d'utilisation, et n'ont pas d'API ouverte aux particuliers. Leurs alertes email sont le seul moyen propre de recevoir leurs offres.

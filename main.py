@@ -18,7 +18,7 @@ from dotenv import load_dotenv
 import config
 import discord_notif
 import filtres
-from sources import francetravail, labonnealternance
+from sources import alertes_email, francetravail, labonnealternance, sites_carrieres
 
 DOSSIER_DATA = Path(__file__).parent / "data"
 FICHIER_OFFRES = DOSSIER_DATA / "offres.json"
@@ -41,6 +41,8 @@ def recuperer_toutes_les_offres():
     for nom, appel in [
         ("France Travail", lambda: francetravail.chercher(config.VILLES, config.MOTS_CLES_RECHERCHE)),
         ("La Bonne Alternance", lambda: labonnealternance.chercher(config.VILLES, config.CODES_ROME, config.RAYON_KM)),
+        ("Sites carrières", lambda: sites_carrieres.chercher(config.SITES_CARRIERES, config.VILLES)),
+        ("Alertes email", alertes_email.chercher),
     ]:
         try:
             offres += appel()

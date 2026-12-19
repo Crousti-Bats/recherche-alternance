@@ -75,3 +75,15 @@ DEBUT_MAX = "2027-10-31"
 
 # --- Discord ---------------------------------------------------------------------
 MAX_MESSAGES_PAR_PASSAGE = 15  # au-delà, un simple récapitulatif
+
+# --- Sites carrières des entreprises -------------------------------------------------
+# Pour ajouter une entreprise : il faut que son site publie un plan (sitemap) listant
+# ses offres, et que chaque page d'offre contienne une fiche « JobPosting ».
+#   plans       : adresse(s) du plan du site (souvent indiquée dans site/robots.txt)
+#   motif_offre : morceau d'adresse qui identifie une page d'offre
+SITES_CARRIERES = [
+    {"nom": "Thales", "plans": ["https://careers.thalesgroup.com/fr/fr/sitemap_index.xml"], "motif_offre": "/job/"},
+    {"nom": "Orange", "plans": ["https://orange.jobs/fr/fr/sitemap_index.xml"], "motif_offre": "/job/"},
+    {"nom": "Société Générale", "plans": ["https://careers.societegenerale.com/sitemap.xml"], "motif_offre": "/offres-d-emploi/"},
+    {"nom": "Airbus", "plans": ["https://ag.wd3.myworkdayjobs.com/Airbus/siteMap.xml"], "motif_offre": "/job/"},
+]
