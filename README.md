@@ -22,6 +22,10 @@ Le robot :
 | `data/offres.json` | Les offres retenues (servira au site) |
 | `data/ecartees.json` | Les offres écartées comme « école », avec la raison |
 
+## Le filtre Bac+5
+
+Ta 3e année vise un niveau **Bac+3** : les offres réservées aux Bac+5 (Master, école d'ingénieur, niveau 7) sont écartées. Le robot utilise d'abord le niveau officiel donné par La Bonne Alternance, HelloWork ou Welcome to the Jungle, puis le texte de l'offre pour les autres. Une offre « Bac+3 à Bac+5 » est **gardée**. Les règles se trouvent dans `niveau_trop_haut()` (`filtres.py`).
+
 ## Le filtre anti-écoles
 
 Chaque offre reçoit des points de suspicion :

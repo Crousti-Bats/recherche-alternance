@@ -56,6 +56,8 @@ def _convertir_brut(brut):
         "naf_code": naf.get("code") or "",
         "naf_libelle": naf.get("label") or "",
         "contrat": ", ".join(contrat.get("type") or []),
+        # Niveau européen : 6 = Bac+3, 7 = Bac+5, 8 = doctorat
+        "niveau": {"7": "bac+5", "8": "bac+5", "6": "bac+3"}.get(str((offre.get("target_diploma") or {}).get("european"))),
     }
 
 

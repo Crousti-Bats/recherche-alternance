@@ -195,6 +195,27 @@ def note_sur_10(score):
     return round(min(max(score, 0) / SCORE_POUR_10 * 10, 10), 1)
 
 
+# Ta 3e année = niveau Bac+3 : les offres réservées aux Bac+5 ne te concernent pas.
+SIGNES_BAC5 = re.compile(
+    r"bac\s*\+\s*5|bac5|(?<!scrum )\bmaster\b|mastere|\bmsc\b|\bm2\b|cycle (d')?ingenieur|"
+    r"ecole d'ingenieur|diplome d'ingenieur|niveau 7|grande ecole"
+)
+SIGNES_BAC3 = re.compile(
+    r"bac\s*\+\s*[234]|bac[234]\b|bachelor|licence (pro|professionnelle|3|informatique|generale)|"
+    r"niveau licence|\bbut (rt|r&t|info|informatique|reseaux)|niveau 6|\bbts\b"
+)
+
+
+def niveau_trop_haut(offre):
+    """Vrai si l'offre est réservée aux Bac+5. Une offre « Bac+3 à Bac+5 » est gardée."""
+    texte = _normaliser(offre.get("titre", "") + " " + offre.get("description", ""))
+    if SIGNES_BAC3.search(texte) or offre.get("niveau") == "bac+3":
+        return False
+    if offre.get("niveau") == "bac+5":
+        return True
+    return SIGNES_BAC5.search(texte) is not None
+
+
 def est_un_stage(offre):
     """Un stage n'est pas une alternance : on l'écarte d'office."""
     titre = _normaliser(offre.get("titre"))

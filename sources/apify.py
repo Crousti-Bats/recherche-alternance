@@ -116,6 +116,11 @@ def _lire_hellowork(b):
             b.get("postedAt"), b.get("contractType"))
 
 
+# Niveaux d'études indiqués par HelloWork (educationLevel) et WTTJ (education_level)
+NIVEAUX = {"postgraduate degree": "bac+5", "bac_5": "bac+5", "bac_4": "bac+3",
+           "bachelor degree": "bac+3", "bac_3": "bac+3"}
+
+
 LECTEURS = {"LinkedIn": _lire_linkedin, "Indeed": _lire_indeed,
             "Welcome to the Jungle": _lire_wttj, "HelloWork": _lire_hellowork}
 
@@ -136,6 +141,7 @@ def _convertir(site, brut):
         "naf_code": "",
         "naf_libelle": "",
         "contrat": _texte(contrat),
+        "niveau": NIVEAUX.get(str(brut.get("educationLevel") or brut.get("education_level") or "").lower()),
     }
 
 

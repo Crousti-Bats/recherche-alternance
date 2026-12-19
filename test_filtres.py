@@ -80,6 +80,21 @@ for o, doit_passer in CAS_SCORE:
     erreurs += not ok
     print(f"  {'OK ' if ok else 'ERREUR'} score={score:>3}  {o['titre']}")
 
+print("\nNiveau d'études (Bac+5 seul = écartée) :")
+CAS_NIVEAU = [
+    (offre("Alternance Ingénieur Cybersécurité", "Thales", "Formation visée : Master 2 ou école d'ingénieur (Bac+5)."), True),
+    (offre("Alternance Administrateur réseau", "PME", "Profil : Bac+3 à Bac+5 en informatique."), False),
+    (offre("Alternance SOC", "Orange", "Vous préparez un Bachelor cybersécurité."), False),
+    (offre("Alternance Chef de projet", "ESN", "Méthodes agiles, rôle de Scrum Master."), False),
+    (offre("Alternance technicien réseau", "PME", "Gestion du parc."), False),
+    (dict(offre("Alternance admin sys", "LBA"), niveau="bac+5"), True),
+    (dict(offre("Alternance admin sys", "LBA"), niveau="bac+3"), False),
+]
+for o, doit_ecarter in CAS_NIVEAU:
+    ok = filtres.niveau_trop_haut(o) == doit_ecarter
+    erreurs += not ok
+    print(f"  {'OK ' if ok else 'ERREUR'} {'écartée' if doit_ecarter else 'gardée '} : {o['titre']} — {o['description'][:50] or o.get('niveau')}")
+
 print("\nDoublons entre sites :")
 a = offre("Apprentissage - Cybersécurité", "French cyber command"); a["ville"] = "Toulon, Provence-Alpes-Côte d'Azur, France"
 b = offre("Apprentissage - Cybersécurité H/F", "Comcyber"); b["ville"] = "83000 Toulon"
