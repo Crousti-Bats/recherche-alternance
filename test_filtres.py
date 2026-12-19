@@ -69,11 +69,22 @@ CAS_SCORE = [
     (offre("Alternance Administrateur systèmes et réseaux", "PME locale", "Gestion du parc."), True),
     (offre("Apprentissage Business Developer B2B - IA et cybersécurité", "Startup", "Prospection clients."), False),
     (offre("Alternance - Développeur/se Back Java", "ESN", "Systèmes d'infrastructure, exploitation."), False),
+    (offre("Electricien(ne) en alternance F/H", "VINCI", "Travaux sur les réseaux électriques et systèmes de sécurité."), False),
+    (offre("Correspondant administratif en alternance", "Commandement de la cyberdéfense", "Au sein du COMCYBER, gestion administrative."), False),
+    (offre("Assistant Qualité en alternance", "Reel", "Suivi qualité, sécurité des procédés."), False),
+    (offre("Agent de sécurité incendie en alternance", "Groupe X", "Rondes et sécurité incendie."), False),
+    (offre("Alternance Architecte sécurité cloud", "Grand groupe", "Zero trust, IAM, EBIOS."), True),
 ]
 stage = offre("Stage : sécurité réseau", "Entreprise", "Stage de 6 mois.")
 ok = filtres.est_un_stage(stage)
 erreurs += not ok
 print(f"  {'OK ' if ok else 'ERREUR'} stage écarté : {stage['titre']}")
+# Une offre 100 % sécurité doit atteindre 10/10
+comcyber = offre("Apprentissage - Cybersécurité", "COMCYBER",
+    "Forensic, red team / blue team, LID, homologation, audit de SI, Python, PowerShell, réseaux et systèmes.")
+ok = filtres.note_sur_10(filtres.calculer_score(comcyber)[0]) == 10
+erreurs += not ok
+print(f"  {'OK ' if ok else 'ERREUR'} 10/10 pour une offre 100 % sécurité : {comcyber['titre']}")
 for o, doit_passer in CAS_SCORE:
     score, _ = filtres.calculer_score(o)
     ok = (score >= config.SCORE_MINIMUM) == doit_passer

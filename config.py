@@ -36,29 +36,66 @@ MOTS_CLES_RECHERCHE = [
 # score de pertinence qui fait le tri ensuite.
 CODES_ROME = [f"M18{i:02d}" for i in range(1, 100)] + ["I1401"]
 
+# Si le TITRE ne contient aucun de ces mots, le poste n'est sans doute pas
+# informatique (électricien, assistant administratif…) : son score est divisé par 2.
+MOTS_TITRE_INFORMATIQUE = [
+    "informatique", "it", "si", "ssi", "cyber", "cybersécurité", "sécurité", "security",
+    "réseau", "système", "infrastructure", "infra", "cloud", "devops", "devsecops",
+    "secops", "soc", "admin", "administrateur", "sysadmin", "linux", "windows",
+    "telecom", "télécom", "datacenter", "pentest", "iam", "architecte", "architecture",
+    "systems", "network", "engineer", "ingénieur", "technicien",
+    "iso 27001", "rssi", "ebios", "grc", "homologation", "forensic",
+]
+
 # --- Score de pertinence ---------------------------------------------------------
 # Chaque mot trouvé dans le titre ou la description ajoute (ou retire) des points.
 # Le titre compte double. Objectif : security engineer.
 POIDS_MOTS = {
-    # Sécurité : le cœur de la cible
+    # --- 1. Cœur du métier security engineer / architect (+4 à +5) ---------------
+    # Les postes où tu fais VRAIMENT de la sécurité : défense, attaque, détection.
     "sécurité": 4, "securite": 4, "cybersécurité": 5, "cybersecurite": 5,
-    "cyber": 4, "security": 4, "soc": 4, "siem": 4, "secops": 5,
-    "devsecops": 5, "pentest": 4, "vulnérabilité": 3, "vulnerabilite": 3,
-    "iam": 3, "firewall": 3, "pare-feu": 3, "edr": 3, "xdr": 3,
-    "splunk": 3, "sentinel": 3, "fortinet": 2, "palo alto": 2, "iso 27001": 3,
-    "durcissement": 3, "hardening": 3, "pki": 2, "zero trust": 3,
-    # Systèmes / réseau / infra : la base solide
+    "cyber": 4, "security": 4, "ssi": 5, "sécurité des systèmes d'information": 5,
+    "security engineer": 6, "ingénieur sécurité": 5, "ingenieur securite": 5,
+    "architecte sécurité": 6, "architecte securite": 6, "security architect": 6,
+    "architecture sécurité": 5, "architecture securite": 5, "sécurité by design": 4,
+    "security by design": 4, "sécurité cloud": 5, "securite cloud": 5, "cloud security": 5,
+    "soc": 4, "csirt": 5, "cert": 4, "siem": 4, "secops": 5, "devsecops": 5,
+    "pentest": 5, "test d'intrusion": 5, "red team": 5, "blue team": 5, "purple team": 5,
+    "forensic": 5, "forensique": 5, "réponse à incident": 5, "reponse a incident": 5,
+    "incident de sécurité": 4, "threat": 4, "threat intelligence": 5, "threat hunting": 5,
+    "lid": 4, "lutte informatique défensive": 5, "détection": 2, "detection": 2,
+    "vulnérabilité": 4, "vulnerabilite": 4, "durcissement": 4, "hardening": 4,
+    "iam": 4, "gestion des identités": 4, "pki": 3, "zero trust": 5,
+    "cryptographie": 4, "chiffrement": 3, "segmentation": 3, "micro-segmentation": 4,
+    "audit de sécurité": 4, "audit sécurité": 4, "audit de si": 3, "audit des systèmes d'information": 3,
+    # --- 2. Gouvernance / risques : utile pour un architecte (+3) ----------------
+    "homologation": 3, "iso 27001": 3, "anssi": 3, "ebios": 3, "analyse de risques": 3,
+    "pssi": 3, "rssi": 3, "nis2": 3, "conformité": 1, "conformite": 1,
+    # --- 3. Outils sécurité (+3) --------------------------------------------------
+    "firewall": 3, "pare-feu": 3, "edr": 3, "xdr": 3, "ids": 3, "ips": 2, "waf": 3,
+    "splunk": 3, "sentinel": 3, "qradar": 3, "wazuh": 3, "crowdstrike": 3,
+    "fortinet": 3, "palo alto": 3, "stormshield": 3, "nessus": 3, "burp": 3,
+    "bastion": 3, "proxy": 2, "vault": 2,
+    # --- 4. Fondations : sans elles pas de security engineer (+1 à +2) -----------
     "réseau": 2, "reseau": 2, "système": 2, "systeme": 2, "infrastructure": 2,
-    "linux": 2, "windows server": 2, "active directory": 2, "vmware": 1,
-    "cisco": 2, "vpn": 2, "tcp/ip": 1, "cloud": 2, "azure": 2, "aws": 2,
-    "kubernetes": 1, "docker": 1, "ansible": 2, "terraform": 1, "devops": 1,
-    "administrateur": 2, "technicien informatique": 2, "exploitation": 1,
-    # À éviter : postes qui t'éloignent de la cible
+    "architecture": 2, "linux": 2, "windows server": 2, "active directory": 3,
+    "vmware": 1, "cisco": 2, "vpn": 2, "tcp/ip": 2, "routage": 2, "vlan": 2,
+    "cloud": 2, "azure": 2, "aws": 2, "gcp": 2, "kubernetes": 2, "docker": 1,
+    "ansible": 2, "terraform": 2, "devops": 1, "automatisation": 1,
+    "python": 1, "powershell": 2, "bash": 1, "scripting": 1,
+    "administrateur": 2, "technicien informatique": 1, "exploitation": 1,
+    # --- 5. À éviter : postes qui ne mènent pas vers la sécurité -----------------
     "développeur": -4, "developpeur": -4, "developpeuse": -4, "software engineer": -4,
     "front-end": -4, "frontend": -4, "java": -2, "data": -2, "maitrise d'ouvrage": -3,
     "commercial": -8, "business developer": -8, "marketing": -5, "vente": -4,
     "stage": -8, "stagiaire": -8,
-    "support n1": -3, "helpdesk": -2, "hotline": -3, "data analyst": -3,
+    "support n1": -4, "helpdesk": -3, "hotline": -4, "data analyst": -3,
+    "assistant": -3, "assistante": -3, "administratif": -4, "administrative": -4,
+    "électricien": -8, "electricien": -8, "électricienne": -8, "assistant qualité": -6, "assistant qualite": -6,
+    # « sécurité » hors informatique (HSE, incendie, gardiennage…)
+    "hse": -8, "qhse": -8, "agent de sécurité": -10, "sécurité incendie": -10,
+    "santé et sécurité": -8, "sécurité au travail": -8, "sécurité alimentaire": -10,
+    "sécurité routière": -10, "sécurité ferroviaire": -6,
 }
 
 # En dessous de ce score, l'offre est ignorée.

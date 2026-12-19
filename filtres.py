@@ -170,6 +170,10 @@ def calculer_score(offre):
             if poids > 0:
                 trouves.append(mot)
 
+    # Titre sans aucun mot informatique : sans doute un autre métier -> score / 2
+    if score > 0 and not any(_contient(titre, m) for m in config.MOTS_TITRE_INFORMATIQUE):
+        score //= 2
+
     if any(r in texte for r in map(_normaliser, config.MOTS_RYTHME)):
         score += config.BONUS_RYTHME
         trouves.append("rythme 2/1")

@@ -1,30 +1,4 @@
 {
-  "lba-69fe623455c4f13f06854480": {
-    "id": "lba-69fe623455c4f13f06854480",
-    "source": "La Bonne Alternance (Le bon coin emploi)",
-    "titre": "Assistant(e) Architecte Domaine applicatif en alternance H/F",
-    "entreprise": "LOXAM",
-    "description_entreprise": "",
-    "ville": "92800 Puteaux",
-    "description": "Résumé Assistant(e) Architecte Domaine applicatif en alternance H/F, 92800 Puteaux, Apprentissage / Alternance, Temps plein ou temps partiel. Entreprise : Loxam Rental Description du poste Description de l'entreprise LOXAM est le n°1 de la location de matériel en Europe et 5ème loueur mondial pour le BTP, les espaces verts, les services, l‘industrie et l‘évènementiel. Depuis sa création en 1967, LOXAM n‘a de cesse de poursuivre sa stratégie de développement. Aujourd‘hui, le réseau LOXAM se compose de plus de 1 100 agences implantées dans 29 pays. Constamment à la conquête de nouveaux marchés, ses 11 000 collaborateurs relèvent chaque jour d‘importants challenges. Afin de renforcer notre Direction des Systèmes d'Information, nous recherchons un/une Assistant(e) Architecte Domaine applicatif en alternance H/F en alternance, basé à Puteaux (92) Description du poste Vos activités principales Dans le cadre de votre alternance, vous serez amené(e) à intervenir sur des missions variées et évolutives : Intégration et amélioration continue - Participer à l’optimisation des processus d’intégration applicative, afin de les rendre plus fiables et performants - Contribuer à l’automatisation des tâches récurrentes, dans une logique de gain de temps et de réduction des erreurs - Intervenir sur des phases de debug et de correction en lien avec les équipes techniques - Accompagner la gestion des interfaces (Web Services, ETL, flux point à point) et le suivi des échanges de données Observabilité et qualité de service - Contribuer à la mise en œuvre de solutions d’observabilité (monitoring, supervision des flux) - Participer aux phases de tests et à l’analyse des résultats - Exploiter les données issues du monitoring afin d’anticiper les dysfonctionnements et améliorer la qualité de service Transformation et innovation (Move to Cloud) - Participer à l’analyse des opportunités de migration vers le Cloud - Contribuer à la mise en œuvre des évolutions, en prenant en compte les enjeux techniques et organisationnels - Être force de proposition sur les bonnes pratiques et solutions innovantes Documentation et capitalisation - Rédiger et maintenir la documentation technique et fonctionnelle - Contribuer à la capitalisation des connaissances et à la diffusion des bonnes pratiques au sein de l’équipe Qualifications Vous souhaitez préparer une formation informatique, spécialité applications et intégration applicative et êtes à la recherche d’un contrat en alternance dans un environnement stimulant au sein du Groupe Leader dans la location de matériel. Votre rigueur, vos qualités rédactionnelles (français et anglais) et votre implication vous permettront de réussir dans votre mission. Outils: maîtrise des outils bureautiques, bonne compréhension des concepts informatiques de base (applicatif, réseau, infrastructure), connaissance des principes d’intégration applicative (gestion des référentiels, gestion des erreurs, gestion des évolutions, WebSvc, interfaces point2point, ETL, Cloud vs on premises, etc.) Informations supplémentaires - Poste en alternance à pourvoir dès septembre 2026 - Durée du contrat: 24 à 36 mois - Avantages: Intéressement + Participation + 13ème mois",
-    "url": "https://labonnealternance.apprentissage.beta.gouv.fr/emploi/offres_emploi_partenaires/69fe623455c4f13f06854480/assistant-e-architecte-domaine-applicatif-en-alternance-h-f",
-    "date_publication": "",
-    "date_debut": null,
-    "naf_code": "",
-    "naf_libelle": "",
-    "contrat": "Apprentissage, Professionnalisation",
-    "score": 6,
-    "mots_trouves": [
-      "reseau",
-      "systeme",
-      "infrastructure",
-      "cloud"
-    ],
-    "note": 3.3,
-    "alerte_ecole": [],
-    "trouvee_le": "2026-12-19",
-    "statut": "nouvelle"
-  },
   "lba-6b0768c501bbb0090c4b3806": {
     "id": "lba-6b0768c501bbb0090c4b3806",
     "source": "La Bonne Alternance (APEC)",
@@ -39,7 +13,7 @@
     "naf_code": "27.20Z",
     "naf_libelle": "Fabrication de piles et d'accumulateurs électriques",
     "contrat": "Apprentissage",
-    "score": 20,
+    "score": 24,
     "mots_trouves": [
       "securite",
       "cybersecurite",
@@ -52,7 +26,8 @@
     "note": 7.4,
     "alerte_ecole": [],
     "trouvee_le": "2026-12-19",
-    "statut": "nouvelle"
+    "statut": "nouvelle",
+    "mots_cles": null
   },
   "apify-linkedin-4502541859": {
     "id": "apify-linkedin-4502541859",
@@ -68,7 +43,7 @@
     "naf_code": "",
     "naf_libelle": "",
     "contrat": "Internship",
-    "score": 22,
+    "score": 54,
     "mots_trouves": [
       "securite",
       "cybersecurite",
@@ -79,56 +54,8 @@
     "note": 7.3,
     "alerte_ecole": [],
     "trouvee_le": "2026-12-19",
-    "statut": "nouvelle"
-  },
-  "apify-indeed-d54022b529b520f8": {
-    "id": "apify-indeed-d54022b529b520f8",
-    "source": "Indeed (Apify)",
-    "titre": "Assistant Qualité en alternance",
-    "entreprise": "Reel",
-    "description_entreprise": "",
-    "ville": "69450 Saint-Cyr-au-Mont-d'Or",
-    "description": "Le Groupe REEL, près de 3 500 collaborateurs en France et à l’international, est spécialisé dans la conception, la fabrication et la maintenance de systèmes de manutention et de levage complexes pour des industries variées et à fort potentiel de croissance, telles que l'aéronautique, l'énergie (nucléaire, hydroélectrique), l’aluminium, les énergies marines et offshore. Partenaire stratégique de grands donneurs d’ordre, REEL se distingue par une expertise sur-mesure, capable de répondre aux environnements les plus complexes, une culture d’innovation, des solutions robustes et sécurisées, et une exigence élevée en matière de sûreté et de sécurité. Rejoindre REEL, c’est participer à des projets industriels majeurs, et évoluer dans un environnement où l’initiative, l’esprit d’équipe et la responsabilité sont encouragés. Rencontrons-nous, challengeons nos idées, construisons l’industrie de demain. Engagé dans la diversité et dans le respect de nos valeurs, tous nos postes sont ouverts aux personnes en situation de handicap. Nous recherchons un(e) assistant(e) Qualité en alternance au sein de notre Division Nucléaire. En tant qu'apprenti(e), vous participerez activement au déploiement de la démarche qualité du Groupe, en collaboration avec une équipe Qualité dynamique. Vos missions: L’assistance des Responsables Qualité dans la gestion du système de management de la qualité Participer en lien avec les responsables qualité à l’animation du plan qualité Participer aux audits internes pour assurer la conformité règlementaire Saisies des documents technique Qualité : Fiche de non-conformités, fiches satisfaction clients, audits internes Dans l’ERP, valider et saisie des bons de réception Saisi et suivi de divers documents dans l’ERP Profil recherché: Vous êtes actuellement en formation dans le domaine du management QHSE ou une discipline équivalente, Vous êtes rigoureux(se), organisé(e) et doté(e) d’un bon esprit d’équipe Rejoignez nous!",
-    "url": "https://fr.indeed.com/viewjob?jk=d54022b529b520f8",
-    "date_publication": "2026-12-18",
-    "date_debut": null,
-    "naf_code": "",
-    "naf_libelle": "",
-    "contrat": "Alternance, Contrat d'apprentissage",
-    "score": 6,
-    "mots_trouves": [
-      "securite",
-      "systeme"
-    ],
-    "note": 2.0,
-    "alerte_ecole": [],
-    "trouvee_le": "2026-12-19",
-    "statut": "nouvelle"
-  },
-  "apify-indeed-ee5d889d5558be8e": {
-    "id": "apify-indeed-ee5d889d5558be8e",
-    "source": "Indeed (Apify)",
-    "titre": "Alternant(e) Assistant(e) Administratif(ve) Formation (H/F)",
-    "entreprise": "Atalian",
-    "description_entreprise": "",
-    "ville": "94400 Vitry-sur-Seine",
-    "description": "Atalian Propreté Vitry-sur-Seine - 94 Alternance Résumé de l'offre 22768.20 - 22768.20 € / an 12 mois Employé/Opérateur/Ouvrier Spe/Bac Informatique - Développement Informatique - Systèmes/Réseaux Services aux Entreprises Exp. - 1 an Les missions du poste Chaque jour, les 43 000 collaborateurs d'ATALIAN France, Groupe leader des services externalisés aux entreprises, s'engagent et accompagnent les entreprises et collectivités en façonnant avec elles les solutions adaptées à leurs besoins. Intégré(e) au service Formation et accompagné(e) par son responsable, l’alternant(e) participe à la gestion administrative et au suivi des actions de formation internes. Il/Elle contribue à la fiabilité des données, à la constitution des dossiers et au traitement des pièces de facturation et de remboursement. MISSIONS PRINCIPALES A. Saisie et enregistrement des formations Enregistrer les sessions dans le logiciel de gestion interne. Saisir les informations des collaborateurs, les dates, durées et intitulés. Contrôler les données, effectuer les mises à jour et signaler les anomalies. B. Constitution et suivi des dossiers Préparer les dossiers administratifs et réunir les documents nécessaires. Vérifier les feuilles d’émargement et la conformité des pièces. C. Classement et archivage Classer les dossiers informatiques et papier selon les règles du service. Assurer le nommage, l’archivage et la conservation des justificatifs. Faciliter la recherche et la consultation des documents. D. Attestations de formation Préparer et éditer les attestations à partir des données enregistrées. Contrôler l’identité, les intitulés, dates et durées. Transmettre par mail après validation et classer les attestations. E. Facturation Préparer les éléments nécessaires à la facturation des formations. Vérifier la cohérence des justificatifs et participer à l’établissement des factures. Actualiser le suivi et signaler les anomalies. F. Demandes de remboursement Constituer les dossiers de remboursement et rassembler les justificatifs. Participer aux dossiers destinés à AKTO ou aux financeurs concernés. Suivre les demandes, les relances et les tableaux correspondants. G. Tableaux de bord Mettre à jour les tableaux Excel de suivi des sessions et des salariés formés. Contrôler la cohérence des données et produire des états simples. Contribuer à l’amélioration de l’organisation administrative. Le profil recherché COMPÉTENCES ET QUALITÉS ATTENDUES Bonne maîtrise de Word, Excel et Outlook ; aisance en saisie informatique. Capacité à utiliser un logiciel de gestion et à organiser des dossiers. Expression écrite soignée, rigueur, méthode et sens du détail. Fiabilité, discrétion, confidentialité, esprit d’équipe et autonomie progressive. La connaissance de la formation professionnelle est un plus, non un prérequis. RESPONSABILITÉS ET AUTONOMIE L’alternant(e) travaille sous la supervision du Responsable Formation Interne IDF et bénéficie d’un accompagnement progressif. Les opérations de facturation et de remboursement sont réalisées conformément aux procédures internes et sous contrôle du responsable. Bienvenue chez Atalian Propreté ATALIAN est un acteur majeur du Facility Management, en France et en Europe. En France, 1er marché du Groupe, nous réalisons un chiffre d’affaires de 1,5 milliard d’euros et comptons plus de 43 000 collaborateurs à travers plus de 100 agences réparties sur tout le territoire. Avec une large palette de services proposés tels que la Propreté, la Maintenance, l’Energy Management, la Sécurité, le Bâtiment second œuvre, nous intervenons dans des dizaines de milliers d’espaces de travail, de vie et de loisirs. Nous les entretenons, les sécurisons, les rendons plus sains, plus chaleureux et plus fonctionnels pour qu’ils offrent une expérience unique à leurs occupants et à leurs utilisateurs et pour en faire des actifs de valeur. Nous accompagnons des entreprises de toutes tailles, privées et publiques, issues de secteurs aussi variés que le tertiaire, l’industrie, l’agro-alimentaire, la grande distribution, l’hôtellerie, le luxe, la santé, l’aéroportuaire… Guidés par notre nouvelle feuille de route RSE IMPACTS, nous nous engageons résolument à accompagner nos clients, nos collaborateurs et l'ensemble de nos parties prenantes vers un avenir plus respectueux de l'environnement et plus équitable sur le plan social. Rejoignez un Groupe où chaque talent fait la différence ! Pour en savoir plus, rendez-vous sur : atalian.com Notre mission : nous intervenons dans des dizaines de milliers d’espaces de travail, de vie et de loisirs. Nous les entretenons, les sécurisons, les rendons plus sains, plus chaleureux et plus fonctionnels pour qu’ils offrent une expérience unique à leurs occupants et leurs utilisateurs et pour en faire des actifs de valeur. Permettre aux organisations de se concentrer sur leur cœur d’activités et d’améliorer leurs performances en prenant soin des personnes et de leur environnement est notre raison d’être. Infos complémentaires Contrat : Alternance de 12 mois (apprentissage ou professionnalisation). Démarrage : Dès que possible à partir de janvier 2027. Rémunération : Selon la grille légale de l'alternance.",
-    "url": "https://fr.indeed.com/viewjob?jk=ee5d889d5558be8e",
-    "date_publication": "2026-12-18",
-    "date_debut": null,
-    "naf_code": "",
-    "naf_libelle": "",
-    "contrat": "Alternance",
-    "score": 6,
-    "mots_trouves": [
-      "securite",
-      "reseau",
-      "systeme"
-    ],
-    "note": 2.0,
-    "alerte_ecole": [],
-    "trouvee_le": "2026-12-19",
-    "statut": "nouvelle"
+    "statut": "nouvelle",
+    "mots_cles": null
   },
   "apify-welcometothejungle-GALAD_ZK52YQy": {
     "id": "apify-welcometothejungle-GALAD_ZK52YQy",
@@ -151,6 +78,7 @@
     "note": 2.0,
     "alerte_ecole": [],
     "trouvee_le": "2026-12-19",
-    "statut": "nouvelle"
+    "statut": "nouvelle",
+    "mots_cles": null
   }
 }
