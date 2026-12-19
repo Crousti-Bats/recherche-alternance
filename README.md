@@ -74,11 +74,12 @@ Le robot lit le plan du site (sitemap) de chaque entreprise, comme le font les m
 
 ```powershell
 pip install -r requirements.txt
-copy .env.example .env      # puis ouvre .env et colle tes clés
 python test_filtres.py      # vérifie le filtre
 python main.py --sans-discord   # essai sans rien envoyer
 python main.py              # pour de vrai
 ```
+
+Crée d'abord un fichier `.env` avec les lignes `DISCORD_WEBHOOK_URL=`, `LBA_API_KEY=`, `APIFY_TOKEN=` (et `FRANCE_TRAVAIL_CLIENT_ID=`, `FRANCE_TRAVAIL_CLIENT_SECRET=`, `EMAIL_ADRESSE=`, `EMAIL_MOT_DE_PASSE=` si besoin), suivies de tes clés.
 
 Le fichier `.env` contient tes secrets. Il est listé dans `.gitignore` : ne le publie jamais.
 
