@@ -10,7 +10,7 @@ Les résultats sont enregistrés dans data/ :
 """
 import json
 import sys
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -18,7 +18,7 @@ from dotenv import load_dotenv
 import config
 import discord_notif
 import filtres
-from sources import alertes_email, francetravail, labonnealternance, sites_carrieres
+from sources import alertes_email, apify, francetravail, labonnealternance, sites_carrieres
 
 DOSSIER_DATA = Path(__file__).parent / "data"
 FICHIER_OFFRES = DOSSIER_DATA / "offres.json"
@@ -36,6 +36,12 @@ def sauver(fichier, donnees):
     fichier.write_text(json.dumps(donnees, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def apify_aujourdhui():
+    """Apify est payant : on ne le lance qu'au passage du matin (avant 9h UTC),
+    ou quand on le demande avec --apify."""
+    return "--apify" in sys.argv or datetime.now(timezone.utc).hour < 9
+
+
 def recuperer_toutes_les_offres():
     offres = []
     for nom, appel in [
@@ -43,6 +49,7 @@ def recuperer_toutes_les_offres():
         ("La Bonne Alternance", lambda: labonnealternance.chercher(config.VILLES, config.CODES_ROME, config.RAYON_KM)),
         ("Sites carrières", lambda: sites_carrieres.chercher(config.SITES_CARRIERES, config.VILLES)),
         ("Alertes email", alertes_email.chercher),
+        ("Apify", lambda: apify.chercher(config.VILLES) if apify_aujourdhui() else []),
     ]:
         try:
             offres += appel()

@@ -46,7 +46,14 @@ L'API de recherche d'offres de France Travail est réservée aux organisations p
 ### 3. La Bonne Alternance
 Sur [api.apprentissage.beta.gouv.fr](https://api.apprentissage.beta.gouv.fr), crée un compte, puis génère un **jeton d'API**.
 
-### 4. Alertes email (LinkedIn, Indeed, Welcome to the Jungle, HelloWork)
+### 4. Apify (LinkedIn, Indeed, Welcome to the Jungle, HelloWork)
+Ces sites n'ont pas d'API ouverte : le robot passe par des robots Apify, qui récupèrent leurs offres publiques, sans jamais utiliser ton compte LinkedIn.
+1. Crée un compte gratuit sur [apify.com](https://apify.com) : 5 $ de crédit offerts chaque mois.
+2. Va dans **Settings** → **API & Integrations**, crée un token et mets-le dans `APIFY_TOKEN`.
+
+Apify ne tourne qu'**une fois par jour** (passage de 7h), sur les offres des dernières 24 h, pour environ 4 à 5 $ par mois. Les recherches et les plafonds se règlent dans `sources/apify.py`. Pour le lancer à la main sur GitHub, va dans **Actions** → **Robot alternance** → **Run workflow**, puis coche « Lancer aussi Apify ». Surveille ta consommation sur apify.com, dans **Billing**.
+
+### 5. Alertes email (facultatif, si tu préfères ne pas utiliser Apify) (LinkedIn, Indeed, Welcome to the Jungle, HelloWork)
 Ces sites n'ont pas d'API ouverte. Le robot lit donc leurs **alertes email**, en lecture seule.
 1. Crée une adresse **Gmail dédiée**, par exemple `prenom.alertes.alternance@gmail.com`.
 2. Active la **validation en deux étapes** : Compte Google → Sécurité.
@@ -75,7 +82,7 @@ Le fichier `.env` contient tes secrets. Il est listé dans `.gitignore` : ne le 
 
 1. Crée un dépôt GitHub **privé** et mets-y ce dossier, sans le fichier `.env`.
 2. Dans le dépôt, va dans **Settings** → **Secrets and variables** → **Actions** → **New repository secret**, et ajoute :
-   `DISCORD_WEBHOOK_URL`, `LBA_API_KEY`, `EMAIL_ADRESSE`, `EMAIL_MOT_DE_PASSE` (et, si un jour tu y as accès, `FRANCE_TRAVAIL_CLIENT_ID` / `FRANCE_TRAVAIL_CLIENT_SECRET`).
+   `DISCORD_WEBHOOK_URL`, `LBA_API_KEY`, `APIFY_TOKEN`, et si besoin `EMAIL_ADRESSE` / `EMAIL_MOT_DE_PASSE` (et, si un jour tu y as accès, `FRANCE_TRAVAIL_CLIENT_ID` / `FRANCE_TRAVAIL_CLIENT_SECRET`).
 3. Dans l'onglet **Actions**, ouvre « Robot alternance », puis clique sur **Run workflow** pour le premier essai.
 
 Ensuite, le robot tourne tout seul à 7h, 13h et 19h.

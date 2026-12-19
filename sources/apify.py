@@ -1,0 +1,180 @@
+"""
+Source : LinkedIn, Indeed, Welcome to the Jungle et HelloWork via Apify (apify.com).
+
+Apify fait tourner des robots (« actors ») qui récupèrent les offres publiques de
+ces sites. On les lance avec ta clé APIFY_TOKEN et on récupère leurs résultats.
+
+Garde-fous :
+  - aucun compte LinkedIn n'est utilisé (offres publiques uniquement) ;
+  - une seule recherche par site, pour toute la France, sur les dernières 24 h ;
+  - nombre d'offres plafonné par site : le tout tient dans le crédit gratuit
+    d'Apify (5 $/mois) si le robot lance Apify une fois par jour.
+"""
+import os
+import re
+from html import unescape
+
+import requests
+
+from sources.sites_carrieres import MOTS_ALTERNANCE
+
+URL_LANCER = "https://api.apify.com/v2/acts/{acteur}/run-sync-get-dataset-items"
+
+# Une recherche par site. « max » = nombre maximum d'offres payées par passage.
+RECHERCHES = [
+    {
+        "site": "LinkedIn",
+        "acteur": "valig~linkedin-jobs-scraper",
+        "entree": {
+            "keywords": "alternance AND (réseau OR système OR cybersécurité OR sécurité OR SOC OR infrastructure OR cloud)",
+            "location": "France",
+            "datePosted": "r86400",   # dernières 24 h
+            "limit": 100,
+        },
+    },
+    {
+        "site": "Indeed",
+        "acteur": "valig~indeed-jobs-scraper",
+        "entree": {
+            "country": "fr",
+            "title": "alternance (réseau OR système OR cybersécurité OR sécurité OR SOC OR infrastructure)",
+            "location": "France",
+            "datePosted": "1",
+            "limit": 100,
+        },
+    },
+    {
+        "site": "Welcome to the Jungle",
+        "acteur": "bebity~welcome-to-the-jungle-jobs-scraper",
+        "entree": {
+            "action": "get-jobs",
+            "query": "informatique",
+            "countryCode": "FR",
+            "postedWithinDays": 1,
+            "contractType": ["APPRENTICESHIP"],
+            "includeDetails": True,
+            "maxItems": 50,
+        },
+    },
+    {
+        "site": "HelloWork",
+        "acteur": "blackfalcondata~hellowork-scraper",
+        "entree": {
+            "query": "alternance informatique",
+            "country": "FR",
+            "daysPosted": "1",
+            "maxResults": 50,
+            "maxPages": 3,
+            "includeDetails": True,
+        },
+    },
+]
+
+
+def _texte(valeur):
+    texte = re.sub(r"<[^>]+>", " ", unescape(str(valeur or "")))
+    return re.sub(r"\s+", " ", texte).strip()
+
+
+# Chaque robot nomme ses champs à sa façon : une fonction de lecture par site.
+# Chacune renvoie (identifiant, titre, entreprise, lieu, description, url, date, contrat).
+def _lire_linkedin(b):
+    return (b.get("id"), b.get("title"), b.get("companyName"), b.get("location"),
+            b.get("description"), b.get("url"), b.get("postedDate"), b.get("contractType"))
+
+
+def _lire_indeed(b):
+    lieu = b.get("location") or {}
+    return (b.get("key"), b.get("title"), (b.get("employer") or {}).get("name"),
+            f"{lieu.get('postalCode', '')} {lieu.get('city', '')}",
+            (b.get("description") or {}).get("text"), b.get("url") or b.get("jobUrl"),
+            b.get("datePublished"), ", ".join((b.get("jobTypes") or {}).values()))
+
+
+def _lire_wttj(b):
+    url = b.get("publicUrl") or ""
+    organisation = b.get("organization") or {}
+    bureau = b.get("office") or {}
+    # La ville est à la fin de l'adresse : …/jobs/intitule_paris
+    ville_url = url.rsplit("_", 1)[-1].replace("-", " ") if "_" in url else ""
+    return (b.get("reference") or b.get("objectID"), b.get("name"),
+            organisation.get("name") or organisation.get("slug", "").replace("-", " ").title(),
+            " ".join(filter(None, [bureau.get("city"), ville_url, bureau.get("state")])),
+            b.get("description") or b.get("profile") or "", url, b.get("published_at"),
+            b.get("contract_type"))
+
+
+def _lire_hellowork(b):
+    return (b.get("jobId") or b.get("jobKey"), b.get("title"), b.get("company"),
+            f"{b.get('locationPostalCode') or ''} {b.get('location') or ''}",
+            b.get("descriptionText") or b.get("description"), b.get("canonicalUrl") or b.get("sourceUrl"),
+            b.get("postedAt"), b.get("contractType"))
+
+
+LECTEURS = {"LinkedIn": _lire_linkedin, "Indeed": _lire_indeed,
+            "Welcome to the Jungle": _lire_wttj, "HelloWork": _lire_hellowork}
+
+
+def _convertir(site, brut):
+    identifiant, titre, entreprise, lieu, description, url, date_pub, contrat = LECTEURS[site](brut)
+    return {
+        "id": f"apify-{site.lower().replace(' ', '')}-{identifiant or url}"[:160],
+        "source": f"{site} (Apify)",
+        "titre": _texte(titre),
+        "entreprise": _texte(entreprise) or "?",
+        "description_entreprise": "",
+        "ville": _texte(lieu),
+        "description": _texte(description),
+        "url": url or "",
+        "date_publication": str(date_pub or "")[:10],
+        "date_debut": None,
+        "naf_code": "",
+        "naf_libelle": "",
+        "contrat": _texte(contrat),
+    }
+
+
+def lancer(recherche, cle):
+    """Lance un robot Apify et attend ses résultats (5 minutes maximum)."""
+    reponse = requests.post(
+        URL_LANCER.format(acteur=recherche["acteur"]),
+        headers={"Authorization": f"Bearer {cle}"},
+        params={"timeout": 300},
+        json=recherche["entree"],
+        timeout=330,
+    )
+    reponse.raise_for_status()
+    return reponse.json()
+
+
+def chercher(villes):
+    cle = os.getenv("APIFY_TOKEN")
+    if not cle:
+        print("  [Apify] clé absente, source ignorée.")
+        return []
+
+    departements = {d for v in villes.values() for d in v["departements"]}
+    noms_villes = [n.lower() for n in villes] + ["défense", "sophia", "boulogne", "nanterre", "villeurbanne", "ile de france", "île-de-france", "ile-de-france"]
+
+    def dans_mes_villes(offre):
+        lieu = offre["ville"].lower()
+        cp = re.search(r"\b(\d{5})\b", lieu) or re.search(r"\((\d{2})\)", lieu)
+        if cp:
+            return cp.group(1)[:2] in departements
+        return any(n in lieu for n in noms_villes)
+
+    offres = []
+    for recherche in RECHERCHES:
+        try:
+            resultats = lancer(recherche, cle)
+        except Exception as erreur:
+            print(f"  [{recherche['site']}] échec Apify : {erreur}")
+            continue
+        gardees = [
+            o for o in (_convertir(recherche["site"], r) for r in resultats)
+            if o["titre"] and o["url"] and dans_mes_villes(o)
+            and MOTS_ALTERNANCE.search(" ".join([o["titre"], o["contrat"], o["description"][:2000]]))
+        ]
+        offres += gardees
+        print(f"  [{recherche['site']}] {len(resultats)} offres reçues, {len(gardees)} dans tes villes")
+    return offres

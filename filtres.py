@@ -44,10 +44,15 @@ ECOLES_CONNUES = [
     "sup de vinci", "ia school", "it-akademy", "ecole-it", "ecole it", "ort",
     "guardia", "ecole multimedia", "iia", "gefor", "need for school", "ecema",
     "kedge", "skema", "pole emploi formation", "formasup", "itescia", "isen",
+    "redsup", "nexa", "f2i", "aurlom", "skillie", "studi", "iscod",
 ]
 
 # Mots dans le NOM de l'employeur.
-MOTS_NOM_FORTS = ["ecole", "school", "cfa", "universite", "iut", "lycee", "formation", "formations"]
+MOTS_NOM_FORTS = ["ecole", "school", "cfa", "formation", "formations"]
+
+# Établissements publics : ils recrutent de vrais alternants (service informatique…)
+# et ne publient pas de fausses offres pour remplir des formations.
+ETABLISSEMENTS_PUBLICS = ["universite", "iut", "lycee", "rectorat", "cnrs", "inria"]
 MOTS_NOM_MOYENS = ["campus", "academy", "academie", "institut", "learning", "education", "akademy"]
 
 # Phrases typiques dans la DESCRIPTION d'une offre d'école.
@@ -64,6 +69,14 @@ PHRASES_ECOLE = [
     "accompagnement dans la recherche d'entreprise", "trouver ton entreprise",
     "trouver votre entreprise", "job dating", "notre centre de formation",
     "organisme de formation", "notre organisme",
+    "est une ecole", "ecole de formation", "nos etudiants", "nos apprenants", "former des talents",
+    "formations reconnues par l'etat", "une entreprise + une formation", "te propose une entreprise",
+    "une formation et une entreprise", "integre notre ecole", "rejoins notre ecole",
+]
+
+PHRASES_ECOLE_FORTES = [
+    "est une ecole", "ecole de formation", "une entreprise + une formation", "te propose une entreprise",
+    "frais de scolarite", "test d'admission", "integre notre ecole", "rejoins notre ecole",
 ]
 
 # Mots dans le TITRE qui sentent la pub pour une formation.
@@ -79,6 +92,9 @@ def detecter_ecole(offre):
     titre = _normaliser(offre.get("titre"))
     texte = _normaliser(offre.get("description", "") + " " + offre.get("description_entreprise", ""))
     naf = (offre.get("naf_code") or "").replace(".", "")
+
+    if any(_contient(nom, mot) for mot in ETABLISSEMENTS_PUBLICS):
+        return 0, []
 
     # Indice le plus fiable : le code NAF officiel de l'employeur.
     # 85.xx = « Enseignement » (écoles, universités, organismes de formation).
@@ -107,10 +123,17 @@ def detecter_ecole(offre):
                 raisons.append(f"« {mot} » dans le nom de l'employeur")
                 break
 
-    phrases = [p for p in PHRASES_ECOLE if p in texte]
+    # Phrases qui suffisent à elles seules : aucune entreprise n'écrit ça.
+    fortes = [p for p in PHRASES_ECOLE_FORTES if p in texte]
+    if fortes:
+        points += 5
+        raisons.append("phrase d'école sans ambiguïté : " + fortes[0])
+
+    phrases = [p for p in PHRASES_ECOLE if p in texte and p not in fortes]
     if phrases:
-        # 2 points par phrase, plafonné à 6
-        points += min(2 * len(phrases), 6)
+        # 2 points par phrase, plafonné à 4 : des phrases seules ne suffisent pas
+        # (une vraie entreprise peut parler de « notre campus » ou de son académie interne).
+        points += min(2 * len(phrases), 4)
         raisons.append("phrases d'école : " + ", ".join(phrases[:3]))
 
     mots_titre = [m for m in MOTS_TITRE_ECOLE if _contient(titre, m)]
@@ -192,5 +215,18 @@ def date_compatible(offre):
 # =============================================================================
 # 4. Dédoublonnage (même offre sur plusieurs sources)
 # =============================================================================
+def _ville_cible(offre):
+    """Ramène le lieu de l'offre à une de tes villes (ou au texte brut sinon)."""
+    lieu = _normaliser(offre.get("ville"))
+    cp = re.search(r"\b(\d{5})\b", lieu)
+    for nom, infos in config.VILLES.items():
+        if (cp and cp.group(1)[:2] in infos["departements"]) or _normaliser(nom) in lieu:
+            return nom
+    return lieu[:30]
+
+
 def cle_doublon(offre):
-    return _normaliser(offre.get("titre"))[:60] + "|" + _normaliser(offre.get("entreprise"))[:40]
+    """Même titre + même ville = même offre, même si chaque site écrit
+    le nom de l'entreprise différemment (« Comcyber » / « French cyber command »)."""
+    titre = re.sub(r"\b(h/f|f/h|h-f|f-h)\b", "", _normaliser(offre.get("titre")))
+    return re.sub(r"\W+", " ", titre).strip()[:60] + "|" + _ville_cible(offre)

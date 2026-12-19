@@ -41,6 +41,10 @@ OFFRES_ECOLES = [
     offre("Administrateur réseau H/F", "Talents Tech",
           "Formation prise en charge, sans frais de scolarité. Nos entreprises partenaires recrutent.",
           naf_libelle="Formation continue d'adultes"),
+    offre("Administrateur d'Infrastructures Sécurisées - Alternance H/F", "REDSUP",
+          "Qui sommes-nous ? REDSUP est une école de formation en cybersécurité et réseaux informatiques."),
+    offre("Alternance - Assistant Chef de Projet Digital H/F", "Talents Digitaux",
+          "L'ENTREPRISE : on te propose une entreprise + une formation !"),
 ]
 
 erreurs = 0
@@ -75,6 +79,13 @@ for o, doit_passer in CAS_SCORE:
     ok = (score >= config.SCORE_MINIMUM) == doit_passer
     erreurs += not ok
     print(f"  {'OK ' if ok else 'ERREUR'} score={score:>3}  {o['titre']}")
+
+print("\nDoublons entre sites :")
+a = offre("Apprentissage - Cybersécurité", "French cyber command"); a["ville"] = "Toulon, Provence-Alpes-Côte d'Azur, France"
+b = offre("Apprentissage - Cybersécurité H/F", "Comcyber"); b["ville"] = "83000 Toulon"
+ok = filtres.cle_doublon(a) == filtres.cle_doublon(b)
+erreurs += not ok
+print(f"  {'OK ' if ok else 'ERREUR'} même offre reconnue sur LinkedIn et Indeed")
 
 print(f"\n{'Tous les tests passent' if not erreurs else f'{erreurs} erreur(s)'}")
 sys.exit(1 if erreurs else 0)

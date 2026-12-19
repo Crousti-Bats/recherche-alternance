@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "0 6,12,18 * * *"   # heures UTC
   workflow_dispatch:             # bouton « Run workflow » pour le lancer à la main
+    inputs:
+      apify:
+        description: "Lancer aussi Apify (payant, normalement 1 fois par jour)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -24,7 +29,7 @@ jobs:
 
       - run: python test_filtres.py
 
-      - run: python main.py
+      - run: python main.py ${{ inputs.apify && '--apify' || '' }}
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           FRANCE_TRAVAIL_CLIENT_ID: ${{ secrets.FRANCE_TRAVAIL_CLIENT_ID }}
@@ -32,6 +37,7 @@ jobs:
           LBA_API_KEY: ${{ secrets.LBA_API_KEY }}
           EMAIL_ADRESSE: ${{ secrets.EMAIL_ADRESSE }}
           EMAIL_MOT_DE_PASSE: ${{ secrets.EMAIL_MOT_DE_PASSE }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
 
       - name: Enregistrer les offres vues
         run: |
