@@ -19,6 +19,11 @@ import requests
 from sources.sites_carrieres import MOTS_ALTERNANCE
 
 URL_LANCER = "https://api.apify.com/v2/acts/{acteur}/run-sync-get-dataset-items"
+URL_LIMITES = "https://api.apify.com/v2/users/me/limits"
+
+# --- Budget : on ne doit JAMAIS dépasser les 5 $ mensuels gratuits -------------
+BUDGET_MENSUEL_MAX = 4.50   # au-delà, Apify est sauté jusqu'au mois suivant (marge de 0,50 $)
+PLAFOND_PAR_ROBOT = 0.10    # dépense maximale d'un robot par passage, imposée par Apify
 
 # Une recherche par site. « max » = nombre maximum d'offres payées par passage.
 RECHERCHES = [
@@ -134,12 +139,20 @@ def _convertir(site, brut):
     }
 
 
-def lancer(recherche, cle):
-    """Lance un robot Apify et attend ses résultats (5 minutes maximum)."""
+def consommation_du_mois(cle):
+    """Renvoie ce qui a déjà été dépensé ce mois-ci sur Apify, en dollars."""
+    reponse = requests.get(URL_LIMITES, headers={"Authorization": f"Bearer {cle}"}, timeout=30)
+    reponse.raise_for_status()
+    return reponse.json()["data"]["current"]["monthlyUsageUsd"]
+
+
+def lancer(recherche, cle, plafond_usd):
+    """Lance un robot Apify et attend ses résultats (5 minutes maximum).
+    maxTotalChargeUsd : Apify arrête le robot avant qu'il ne dépasse ce montant."""
     reponse = requests.post(
         URL_LANCER.format(acteur=recherche["acteur"]),
         headers={"Authorization": f"Bearer {cle}"},
-        params={"timeout": 300},
+        params={"timeout": 300, "maxTotalChargeUsd": round(plafond_usd, 3)},
         json=recherche["entree"],
         timeout=330,
     )
@@ -163,10 +176,28 @@ def chercher(villes):
             return cp.group(1)[:2] in departements
         return any(n in lieu for n in noms_villes)
 
+    # Verrou n°1 : si le budget du mois est presque atteint, on ne lance rien.
+    try:
+        depense = consommation_du_mois(cle)
+    except Exception as erreur:
+        print(f"  [Apify] consommation illisible ({erreur}) : Apify sauté par prudence.")
+        return []
+    reste = BUDGET_MENSUEL_MAX - depense
+    print(f"  [Apify] dépensé ce mois-ci : {depense:.2f} $ / limite {BUDGET_MENSUEL_MAX:.2f} $")
+    if reste < PLAFOND_PAR_ROBOT:
+        print("  [Apify] budget du mois atteint : Apify sauté jusqu'au mois prochain.")
+        return []
+
     offres = []
     for recherche in RECHERCHES:
+        # Verrou n°2 : chaque robot a un plafond de dépense, retiré du budget restant.
+        plafond = min(PLAFOND_PAR_ROBOT, reste)
+        if plafond < 0.02:
+            print(f"  [{recherche['site']}] budget restant insuffisant, sauté.")
+            continue
+        reste -= plafond
         try:
-            resultats = lancer(recherche, cle)
+            resultats = lancer(recherche, cle, plafond)
         except Exception as erreur:
             print(f"  [{recherche['site']}] échec Apify : {erreur}")
             continue
