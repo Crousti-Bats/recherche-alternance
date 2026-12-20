@@ -1,10 +1,13 @@
-# Lance le robot automatiquement 3 fois par jour (7h, 13h, 19h heure de Paris),
+# Lance le robot automatiquement 3 fois par jour (vers 7h, 13h, 19h heure de Paris ;
+# GitHub peut avoir du retard),
 # puis enregistre dans le dépôt les offres déjà vues pour ne pas les renvoyer.
 name: Robot alternance
 
 on:
   schedule:
-    - cron: "0 6,12,18 * * *"   # heures UTC
+    # 6h17, 12h17, 18h17 UTC. Pas à l'heure pile : c'est là que GitHub est le plus
+    # chargé et qu'il retarde ou saute des passages.
+    - cron: "17 6,12,18 * * *"
   workflow_dispatch:             # bouton « Run workflow » pour le lancer à la main
     inputs:
       apify:

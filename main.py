@@ -10,7 +10,7 @@ Les résultats sont enregistrés dans data/ :
 """
 import json
 import sys
-from datetime import date, datetime, timezone
+from datetime import date
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -36,10 +36,25 @@ def sauver(fichier, donnees):
     fichier.write_text(json.dumps(donnees, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+FICHIER_APIFY = DOSSIER_DATA / "apify_dernier_passage.txt"
+
+
 def apify_aujourdhui():
-    """Apify est payant : on ne le lance qu'au passage du matin (avant 9h UTC),
-    ou quand on le demande avec --apify."""
-    return "--apify" in sys.argv or datetime.now(timezone.utc).hour < 9
+    """Apify est payant : on ne le lance qu'une fois par jour, au PREMIER passage
+    de la journée (GitHub retarde ou saute parfois des passages, on ne se fie donc
+    pas à l'heure). --apify force le lancement."""
+    if "--apify" in sys.argv:
+        return True
+    deja = FICHIER_APIFY.read_text().strip() if FICHIER_APIFY.exists() else ""
+    return deja != date.today().isoformat()
+
+
+def chercher_apify():
+    if not apify_aujourdhui():
+        print("  [Apify] déjà lancé aujourd'hui, prochain lancement demain.")
+        return []
+    FICHIER_APIFY.write_text(date.today().isoformat())
+    return apify.chercher(config.VILLES)
 
 
 def recuperer_toutes_les_offres():
@@ -49,7 +64,7 @@ def recuperer_toutes_les_offres():
         ("La Bonne Alternance", lambda: labonnealternance.chercher(config.VILLES, config.CODES_ROME, config.RAYON_KM)),
         ("Sites carrières", lambda: sites_carrieres.chercher(config.SITES_CARRIERES, config.VILLES)),
         ("Alertes email", alertes_email.chercher),
-        ("Apify", lambda: apify.chercher(config.VILLES) if apify_aujourdhui() else []),
+        ("Apify", chercher_apify),
     ]:
         try:
             offres += appel()
