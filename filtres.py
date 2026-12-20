@@ -222,12 +222,17 @@ def niveau_trop_haut(offre):
 
 # Titres qui ne peuvent pas être une alternance (freelance, poste senior…).
 TITRE_PAS_ALTERNANCE = re.compile(
-    r"freelance|independant|portage salarial|\bsenior\b|\bconfirme|\bexperimente|\bcdi\b|\blead\b|\bexpert\b"
+    r"freelance|independant|portage salarial|\bsenior\b|\bconfirme|\bexperimente|\bcdi\b|\blead\b|\bexpert\b|"
+    r"\bjunior\b"  # « junior » = premier emploi après le diplôme, pas une alternance
 )
 # Mentions de l'alternance qui disent en réalité le contraire.
 NEGATIONS_ALTERNANCE = re.compile(
     r"hors (des )?(periodes? d.)?alternance|(stages?|alternances?) (non|ne sont pas) (compt|pris)|"
-    r"(pas|aucune?) (d.)?alternance|alternance non"
+    r"(pas|aucune?) (d.)?alternance|alternance non|"
+    # L'alternance citée comme EXPÉRIENCE déjà faite (offres de CDI pour jeunes diplômés) :
+    # « 2 ans d'expérience (alternance comprise) », « (alternance ou début de carrière) »
+    r"alternances? (comprises?|inclus\w*)|(y compris|dont|incluant) (en |les |des )?alternances?|"
+    r"alternances? ou (debut|premiere|1ere|premier)"
 )
 MOTS_ALTERNANCE = re.compile(r"altern|apprenti|apprentissage|apprenticeship|work.?study|contrat pro")
 

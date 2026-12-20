@@ -108,6 +108,12 @@ for o, doit_ecarter in CAS_NIVEAU:
 
 print("\nVraie alternance ou non :")
 CAS_ALT = [
+    (dict(offre("Consultant Cybersécurité (F/H)", "Groupe SII",
+                "Diplômé d'une école d'ingénieur, vous disposez d'une première expérience significative "
+                "(alternance ou début de carrière) en système, réseaux, cybersécurité."), contrat="Full-time"), True),
+    (dict(offre("Administrateur système et réseau Junior (H/F)", "Extia",
+                "Bac+2 à Bac+5, expérience significative de 2 ans (alternance comprise)."), contrat="Full-time"), True),
+    (offre("Alternance - Administrateur systèmes junior", "PME", "Contrat d'apprentissage, rythme 2 sem / 1 sem."), False),
     (dict(offre("Administrateur / Ingénieur Réseau N2 – MCO Mission à Lyon (IT) / Freelance", "EMATISS",
                 "Années d'expérience comptabilisées après le diplôme et hors périodes d'alternance."),
           contrat="Courte durée, Temps plein, Contrat d'apprentissage, Indépendant / freelance"), True),
