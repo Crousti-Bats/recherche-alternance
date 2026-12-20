@@ -692,5 +692,243 @@
       "« institut » dans le nom de l'employeur",
       "phrases d'école : notre ecole, entreprises partenaires"
     ]
+  },
+  "apify-hellowork-32e01cf645eae660e0fb24e8513e3707adcebbdde2f811383a7a54a68fcba8a8": {
+    "id": "apify-hellowork-32e01cf645eae660e0fb24e8513e3707adcebbdde2f811383a7a54a68fcba8a8",
+    "source": "HelloWork (Apify)",
+    "titre": "Alternance - Technicienne en Tests Cosmétiques - BTS M.E.C.P H/F",
+    "entreprise": "AURLOM",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteAvec plus de 3 000 étudiants attendus à la rentrée dans nos 10 campus de Paris, Boulogne, Nice et Lille avec plus de 1 500 entreprises partenaires, Aurlom BTS+ s'est affirmé au fil des années comme le premier et le plus grand BTS de France.- Premier, par le nombre d'étudiants accueillis en initial comme en alternance : plus de 4 000 étudiants feront leur rentrée à Aurlom.- Premier, par le nombre de filières proposées : en 2026, Aurlom proposera pas moins de 30 filières de BTS dans des domaines aussi variés que le commerce, le management, la comptabilité, la gestion, le droit, l'informatique, la cybersécurité, les services à la personne ou encore dans le domaine de la santé.- Premier, par les résultats obtenus à l'examen national du BTS et aux concours d'admission des écoles et universités qui recrutent à Bac +2 dans le cadre d'une poursuite d'études au niveau Bac +3 et plus.- Premier enfin, par les moyens exceptionnels mis au service des étudiants : les meilleurs professeurs de France, un bureau des stages et de l'alternance qui accompagne les étudiants dans leur recherche (aide au CV, mises en relation avec les entreprises et les recruteurs, forums de recrutement, préparation aux entretiens d'embauche...) et la possibilité de préparer simultanément l'examen national du BTS et les concours d'entrée des meilleures écoles et universités dans le cadre d'une poursuite d'études en Licence 3 ou en Bachelor.Cette opportunité s'adresse aux étudiants intéressés par le BTS MECP.Aurlom BTS Plus recherche 1 alternant pour un laboratoire spécialisé dans les tests d'efficacité et de tolérance.Tes missions :- Réaliser les tests sur panel de volontaires- Collecter et saisir les résultats- Appliquer les protocoles d'étude- Participer à la rédaction des comptes-rendus techniquesPréparation aux entretiens d'embauche Suivi pédagogique chez Aurlom BTS PlusPostule maintenant et prends part à la validation des soins de demain.Le profil recherchéTitulaire du baccalauréat ou en cours.Tu es passionné(e) par les soins esthétiques et le bien-être.Tu possèdes des compétences en communication et en relation client.Tu as un sens de l'hygiène et de la propreté.Tu es autonome et orienté(e) client.Bienvenue chez AURLOMAvec plus de 3 000 étudiants attendus à la rentrée dans nos 10 campus de Paris, Boulogne, Nice et Lille avec plus de 1 500 entreprises partenaires, Aurlom BTS+ s'est affirmé au fil des années comme le premier et le plus grand BTS de France.- Premier, par le nombre d'étudiants accueillis en initial comme en alternance : plus de 4 000 étudiants feront leur rentrée à Aurlom.- Premier, par le nombre de filières proposées : en 2026, Aurlom proposera pas moins de 30 filières de BTS dans des domaines aussi variés que le commerce, le management, la comptabilité, la gestion, le droit, l'informatique, la cybersécurité, les services à la personne ou encore dans le domaine de la santé.- Premier, par les résultats obtenus à l'examen national du BTS et aux concours d'admission des écoles et universités qui recrutent à Bac +2 dans le cadre d'une poursuite d'études au niveau Bac +3 et plus.- Premier enfin, par les moyens exceptionnels mis au service des étudiants : les meilleurs professeurs de France, un bureau des stages et de l'alternance qui accompagne les étudiants dans leur recherche (aide au CV, mises en relation avec les entreprises et les recruteurs, forums de recrutement, préparation aux entretiens d'embauche...) et la possibilité de préparer simultanément l'examen national du BTS et les concours d'entrée des meilleures écoles et universités dans le cadre d'une poursuite d'études en Licence 3 ou en Bachelor.Mais aussi...Scolarité gratuite : Les frais de scolarité sont pris en charge par nos partenaires.Avantages salarié(e) : Bénéficie de titres de transport et de tickets restaurant pendant ton alternance.Inscription gratuite : Chez Aurlom, les frais d'inscription sont gratuits. Si tu es prêt(e) à relever ce défi et à te lancer dans un métier passionnant, envoie-nous ta candidature dès maintenant !",
+    "url": "https://www.hellowork.com/fr-fr/emplois/85691622.html",
+    "date_publication": "2026-12-20",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : aurlom",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : entreprises partenaires, inscription, admission",
+      "titre de type formation : bts"
+    ]
+  },
+  "apify-hellowork-a89397f2bceac4f8bc0696bd02e90e5b8e515b6f40d793215e99d90358a3e78d": {
+    "id": "apify-hellowork-a89397f2bceac4f8bc0696bd02e90e5b8e515b6f40d793215e99d90358a3e78d",
+    "source": "HelloWork (Apify)",
+    "titre": "Teleprospecteur en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "94210 Saint-Maur-des-Fossés",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'institut F2I situé à Vincennes, recherche activement pour l'une de ses entreprises partenaires, un commercial (H/F) en alternance pour une entreprise partenaire situé à Fontenay sous-bois (94), dans le cadre d'un contrat d'Apprentissage en BTS NDRC pour une durée de 2 ans.Missions principales :-Prospection téléphonique-Prise et gestion des rendez-vous-Suivi et relance des dossiers en cours-Gestion d'une équipe commerciale-Faire des stats et reportingCette offre est à pourvoir exclusivement via notre école. Ni frais d'inscription, ni frais de scolarité ne vous seront demandés dans le cadre d'une inscription en mode alternance.Le profil recherchéDynamiquepolyvalence professionnelbac obligatoire Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/85702763.html",
+    "date_publication": "2026-12-20",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : notre ecole, entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-97bc4cee91f4e514f5d611137ef24dba2fcc05cdad93a813c0764f044251669a": {
+    "id": "apify-hellowork-97bc4cee91f4e514f5d611137ef24dba2fcc05cdad93a813c0764f044251669a",
+    "source": "HelloWork (Apify)",
+    "titre": "Teleprospecteur en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "92400 Courbevoie",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'institut F2I situé à Vincennes, recherche activement pour l'une de ses entreprises partenaires, un commercial (H/F) en alternance pour une entreprise partenaire situé à Fontenay sous-bois (94), dans le cadre d'un contrat d'Apprentissage en BTS NDRC pour une durée de 2 ans.Missions principales :-Prospection téléphonique-Prise et gestion des rendez-vous-Suivi et relance des dossiers en cours-Gestion d'une équipe commerciale-Faire des stats et reportingCette offre est à pourvoir exclusivement via notre école. Ni frais d'inscription, ni frais de scolarité ne vous seront demandés dans le cadre d'une inscription en mode alternance.Le profil recherchéDynamiquepolyvalence professionnelbac obligatoire Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/78091684.html",
+    "date_publication": "2026-12-20",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : notre ecole, entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-d46c96f4369f1535257ca75d759c7d84d6c688d051b56e73bfacb1894aae0dfa": {
+    "id": "apify-hellowork-d46c96f4369f1535257ca75d759c7d84d6c688d051b56e73bfacb1894aae0dfa",
+    "source": "HelloWork (Apify)",
+    "titre": "Assistant Administratif - Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'Institut F2I, école du groupe IEF2I Education recherche activement pour le compte de l'un de ses partenaires historiques, un profil Assistant administratif (H/F) en apprentissage, pour une durée de 24 mois.- Sous la supervision de votre maitre d'apprentissage, vos missions principales seront les suivantes :- Assister dans la gestion des appels téléphoniques, des e-mails et du courrier- Contribuer à la tenue à jour de la documentation administrative et des dossiers clients- Aider à la préparation de rapports, de présentations et de documents divers- Participer à la coordination des rendez-vous et des réunions- Apporter un soutien logistique lors d'événements internes ou externesAttention : Cette offre est en partenariat exclusif avec notre partenaire. Dans le cadre de votre inscription au sein de l'une de nos écoles, aucun frais d'inscription ou de dossiers ne vous seront demandés.Le profil recherché- Étudiant(e) en BTS Support à l'Action Managériale (SAM)- Dynamique, enthousiaste et doté(e) d'un excellent sens du relationnel, vous aimez le contact client et avez le sens du service.- Vous êtes organisé(e), rigoureux(se) et avez le sens des responsabilités.- La maîtrise des outils informatiques et une bonne aisance en communication orale sont indispensables pour ce poste.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/74626098.html",
+    "date_publication": "2026-12-20",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-3c72c1c35ac6acfd8b80f7f1895049a08f504bce656fd6a2e455e845d1143f00": {
+    "id": "apify-hellowork-3c72c1c35ac6acfd8b80f7f1895049a08f504bce656fd6a2e455e845d1143f00",
+    "source": "HelloWork (Apify)",
+    "titre": "Teleprospecteur en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "93460 Gournay-sur-Marne",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'institut F2I situé à Vincennes, recherche activement pour l'une de ses entreprises partenaires, un commercial (H/F) en alternance pour une entreprise partenaire situé à Fontenay sous-bois (94), dans le cadre d'un contrat d'Apprentissage en BTS NDRC pour une durée de 2 ans.Missions principales :-Prospection téléphonique-Prise et gestion des rendez-vous-Suivi et relance des dossiers en cours-Gestion d'une équipe commerciale-Faire des stats et reportingCette offre est à pourvoir exclusivement via notre école. Ni frais d'inscription, ni frais de scolarité ne vous seront demandés dans le cadre d'une inscription en mode alternance.Le profil recherchéDynamiquepolyvalence professionnelbac obligatoire Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/78091789.html",
+    "date_publication": "2026-12-20",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : notre ecole, entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-e7e169db26601e5137a7ae15e01715cb99e207baddc1d5da68a20a0c6b394671": {
+    "id": "apify-hellowork-e7e169db26601e5137a7ae15e01715cb99e207baddc1d5da68a20a0c6b394671",
+    "source": "HelloWork (Apify)",
+    "titre": "Assistant Administratif Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "94300 Vincennes",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'Institut F2I école du groupe IEF2I Education recherche activement pour le compte de l'un de ses partenaires historiques un profil Hôte d'accueil (H/F) en apprentissage, pour une durée de 24 mois.Sous la supervision de votre maitre d'apprentissage, vos missions principales seront les suivantes :Accueillir les visiteurs avec courtoisie et professionnalisme.Gérer les appels téléphoniques et les transférer aux personnes concernées.Assurer la gestion du courrier et des colis entrants et sortants.Fournir des informations de base sur l'entreprise et ses activités.Assister dans la coordination des rendez-vous et des réunions.Conditions de l'offre :Formation pratique au sein d'une équipe expérimentéePossibilité d'acquérir une expérience enrichissante dans le domaine de l'accueilAccompagnement personnalisé tout au long de votre apprentissageRémunération conforme aux dispositions légales en vigueur pour les contrats d'apprentissageLe profil recherchéÉtudiant(e) en BTS Support à l'Action Managériale (SAM)Excellentes compétences en communication et sens du service client.Capacité à travailler efficacement dans un environnement dynamique.Maîtrise des outils informatiques bureautiques.Présentation soignée et attitude professionnelle.Attention : Cette offre est en partenariat exclusif avec notre partenaire. Dans le cadre de votre inscription au sein de l'une de nos écoles, aucun frais d'inscription ou de dossiers ne vous seront demandés.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/74672636.html",
+    "date_publication": "2026-12-20",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-d4c2d6852403ea788bd185cc61c165f1652251d42d43296d29c8d1b3c4c3a001": {
+    "id": "apify-hellowork-d4c2d6852403ea788bd185cc61c165f1652251d42d43296d29c8d1b3c4c3a001",
+    "source": "HelloWork (Apify)",
+    "titre": "Vendeur en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Paris - 75",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Paris 11, qui propose depuis plus de 20 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat de professionnalisation. Tous les diplômes proposés par L'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau II et de niveau I. S'appuyant sur un important réseau d'entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise !magasin de téléphonie recrute un vendeur en alternance avec de l'experience pour un poste basé dans le 92.Le profil recherchéplusieurs expériences requise dans la vente Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Paris 11, qui propose depuis plus de 20 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat de professionnalisation.Tous les diplômes proposés par L'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau II et de niveau I. S'appuyant sur un important réseau d'entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise !",
+    "url": "https://www.hellowork.com/fr-fr/emplois/79111849.html",
+    "date_publication": "2026-12-20",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-7ede31f848a4338ed1d8fa0cbbc2d2ba60a7224b758cf3f14050f2b9401bb1f0": {
+    "id": "apify-hellowork-7ede31f848a4338ed1d8fa0cbbc2d2ba60a7224b758cf3f14050f2b9401bb1f0",
+    "source": "HelloWork (Apify)",
+    "titre": "Assistant Commercial en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "94400 Vitry-sur-Seine",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'institut F2I situé à Vincennes, recherche activement pour l'une de ses entreprises partenaires, un commercial (H/F) en alternance pour une entreprise partenaire situé à Fontenay sous-bois (94), dans le cadre d'un contrat d'Apprentissage en BTS NDRC pour une durée de 2 ans.Missions principales :-Prospection téléphonique-Prise et gestion des rendez-vous-Suivi et relance des dossiers en cours-Gestion d'une équipe commerciale-Faire des stats et reportingCette offre est à pourvoir exclusivement via notre école. Ni frais d'inscription, ni frais de scolarité ne vous seront demandés dans le cadre d'une inscription en mode alternance.Le profil recherchéDynamiquepolyvalence professionnelbac obligatoire Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80295557.html",
+    "date_publication": "2026-12-20",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : notre ecole, entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-d785e058d5134d3b2d723923619e44b6d805e7b2b166bce9a05da19365a29134": {
+    "id": "apify-hellowork-d785e058d5134d3b2d723923619e44b6d805e7b2b166bce9a05da19365a29134",
+    "source": "HelloWork (Apify)",
+    "titre": "Administrateur Réseau en Alternance Bac+3 ou 4 - 5 H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Île-de-France",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'institut F2i recherche pour une de ses entreprise partenaire à Gennevilliers un administrateur système et réseau en alternance (H/F) dans le cadre d'une poursuite d'étude en Bac +3 ou 4/5.Le profil recherchéVos qualités: réactivité, autonomie, rigueur, méthode, organisation, capacité d'analyse doté d'un bon sens du relationnel et d'une certaine pédagogie.Compétence et connaissanceTitulaire d'un Bac +2Administration des serveurs en environnement Microsoft, virtualisation et poste clientsAdministration de serveursConfigurer et dépanner le matériel réseauContrôler la partie physiqueGérer la partie WifiMaintien opérationnel des serveurs, routeur et du réseauCe que l'on aimeContact clientDiversité des missions et technologies multiple avec formation des constructeursEvolution possible vers un poste de chef de projetBienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80310240.html",
+    "date_publication": "2026-12-20",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-338fc6e4d32325bc9444c4d271dd6dc2f673c752741e1b999d3fd451bee7abce": {
+    "id": "apify-hellowork-338fc6e4d32325bc9444c4d271dd6dc2f673c752741e1b999d3fd451bee7abce",
+    "source": "HelloWork (Apify)",
+    "titre": "Business Developer en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "92300 Levallois-Perret",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'institut F2I situé à Vincennes, recherche activement pour l'une de ses entreprises partenaires, un commercial (H/F) en alternance pour une entreprise partenaire situé à Fontenay sous-bois (94), dans le cadre d'un contrat d'Apprentissage en BTS NDRC pour une durée de 2 ans.Missions principales :-Prospection téléphonique-Prise et gestion des rendez-vous-Suivi et relance des dossiers en cours-Gestion d'une équipe commerciale-Faire des stats et reportingCette offre est à pourvoir exclusivement via notre école. Ni frais d'inscription, ni frais de scolarité ne vous seront demandés dans le cadre d'une inscription en mode alternance.Le profil recherché-Bac Obligatoire-Fibre commercialBienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/78091740.html",
+    "date_publication": "2026-12-20",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : notre ecole, entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-8271bc82a56d31436dfea5e97d22d0de01a85e3127f94b52233fa1cbb8c98e47": {
+    "id": "apify-hellowork-8271bc82a56d31436dfea5e97d22d0de01a85e3127f94b52233fa1cbb8c98e47",
+    "source": "HelloWork (Apify)",
+    "titre": "Assistant Commercial en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'institut F2I situé à Vincennes, recherche activement pour l'une de ses entreprises partenaires, un commercial (H/F) en alternance pour une entreprise partenaire situé à Fontenay sous-bois (94), dans le cadre d'un contrat d'Apprentissage en BTS NDRC pour une durée de 2 ans.Missions principales :-Prospection téléphonique-Prise et gestion des rendez-vous-Suivi et relance des dossiers en cours-Gestion d'une équipe commerciale-Faire des stats et reportingCette offre est à pourvoir exclusivement via notre école. Ni frais d'inscription, ni frais de scolarité ne vous seront demandés dans le cadre d'une inscription en mode alternance.Le profil recherchéDynamiquepolyvalence professionnelbac obligatoire Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/78091196.html",
+    "date_publication": "2026-12-20",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : notre ecole, entreprises partenaires, inscription"
+    ]
   }
 }
