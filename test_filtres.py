@@ -29,6 +29,10 @@ VRAIES_OFFRES = [
 ]
 
 OFFRES_ECOLES = [
+    offre("Chargé(e) de Cybersécurité H/F - Alternance Paris", "EEMI",
+          "Notre entreprise partenaire recherche un(e) Chargé(e) de Cybersécurité en alternance."),
+    offre("Alternance – Juriste IT et Droit du Numérique", "Galileo Global Education",
+          "MBA ESG Paris, école spécialisée dans les métiers du droit, recherche pour son entreprise collaboratrice un juriste."),
     offre("Devenez Administrateur Réseau en alternance !", "MyDigitalSchool",
           "Rejoins notre formation Bachelor, frais de scolarité pris en charge."),
     offre("Alternance Administrateur systèmes et réseaux", "Recrutement Alternance",

@@ -45,6 +45,7 @@ ECOLES_CONNUES = [
     "guardia", "ecole multimedia", "iia", "gefor", "need for school", "ecema",
     "kedge", "skema", "pole emploi formation", "formasup", "itescia", "isen",
     "redsup", "nexa", "f2i", "aurlom", "skillie", "studi", "iscod",
+    "eemi", "galileo", "galileo global education", "mba esg", "esg", "ecole europeenne des metiers de l'internet",
 ]
 
 # Mots dans le NOM de l'employeur.
@@ -77,6 +78,9 @@ PHRASES_ECOLE = [
 PHRASES_ECOLE_FORTES = [
     "est une ecole", "ecole de formation", "une entreprise + une formation", "te propose une entreprise",
     "frais de scolarite", "test d'admission", "integre notre ecole", "rejoins notre ecole",
+    # L'école publie l'offre « pour » une entreprise qu'elle ne nomme pas :
+    "notre entreprise partenaire", "nos entreprises partenaires", "son entreprise partenaire",
+    "son entreprise collaboratrice", "ecole specialisee",
 ]
 
 # Mots dans le TITRE qui sentent la pub pour une formation.
