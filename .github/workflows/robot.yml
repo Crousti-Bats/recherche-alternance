@@ -1,13 +1,18 @@
-# Lance le robot automatiquement 3 fois par jour (vers 7h, 13h, 19h heure de Paris ;
-# GitHub peut avoir du retard),
+# Lance le robot automatiquement toutes les 2 heures en journée
+# (GitHub peut avoir du retard ou sauter des passages),
 # puis enregistre dans le dépôt les offres déjà vues pour ne pas les renvoyer.
 name: Robot alternance
 
 on:
   schedule:
-    # 6h17, 12h17, 18h17 UTC. Pas à l'heure pile : c'est là que GitHub est le plus
-    # chargé et qu'il retarde ou saute des passages.
-    - cron: "17 6,12,18 * * *"
+    # Toutes les 2 heures, de 5h17 à 21h17 UTC (6h-22h heure de Paris en hiver).
+    # GitHub ne garantit pas ces horaires : il retarde de plusieurs heures ou SAUTE
+    # des passages (celui du matin a sauté deux jours de suite). En prévoir plus
+    # garantit qu'au moins quelques-uns tournent chaque jour.
+    # Ça ne coûte rien de plus : Apify (payant) ne tourne qu'une fois par jour
+    # (voir main.py), Discord ne reçoit que les offres nouvelles, et les
+    # minutes GitHub Actions sont gratuites pour un dépôt public.
+    - cron: "17 5-21/2 * * *"
   workflow_dispatch:             # bouton « Run workflow » pour le lancer à la main
     inputs:
       apify:

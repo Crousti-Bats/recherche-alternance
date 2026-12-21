@@ -7,7 +7,7 @@ Le robot :
 2. **écarte les fausses offres publiées par des écoles et des CFA** ;
 3. donne à chaque offre un **score de pertinence** pour le parcours **security engineer → security architect** (sécurité offensive/défensive, architecture, cloud, IAM, gouvernance, avec les bases système/réseau) ;
 4. envoie les nouvelles offres dans un salon **Discord** ;
-5. tourne tout seul sur **GitHub Actions**, 3 fois par jour.
+5. tourne tout seul sur **GitHub Actions**, toutes les 2 heures en journée (Apify une seule fois par jour).
 
 ## Fichiers
 
@@ -90,7 +90,7 @@ Le fichier `.env` contient tes secrets. Il est listé dans `.gitignore` : ne le 
    `DISCORD_WEBHOOK_URL`, `LBA_API_KEY`, `APIFY_TOKEN`, et si besoin `EMAIL_ADRESSE` / `EMAIL_MOT_DE_PASSE` (et, si un jour tu y as accès, `FRANCE_TRAVAIL_CLIENT_ID` / `FRANCE_TRAVAIL_CLIENT_SECRET`).
 3. Dans l'onglet **Actions**, ouvre « Robot alternance », puis clique sur **Run workflow** pour le premier essai.
 
-Ensuite, le robot tourne tout seul à 7h, 13h et 19h.
+Ensuite, le robot tourne tout seul toutes les 2 heures entre 6h et 22h (GitHub peut décaler ou sauter certains passages).
 
 ## Le site de suivi
 
