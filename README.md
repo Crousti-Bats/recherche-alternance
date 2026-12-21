@@ -55,7 +55,7 @@ Ces sites n'ont pas d'API ouverte : le robot passe par des robots Apify, qui ré
 1. Crée un compte gratuit sur [apify.com](https://apify.com) : 5 $ de crédit offerts chaque mois.
 2. Va dans **Settings** → **API & Integrations**, crée un token et mets-le dans `APIFY_TOKEN`.
 
-Apify ne tourne qu'**une fois par jour** (passage de 7h), sur les offres des dernières 24 h, pour environ 4 à 5 $ par mois. Les recherches et les plafonds se règlent dans `sources/apify.py`. Pour le lancer à la main sur GitHub, va dans **Actions** → **Robot alternance** → **Run workflow**, puis coche « Lancer aussi Apify ». Surveille ta consommation sur apify.com, dans **Billing**.
+Chaque robot Apify doit **réussir une fois par jour**, sur les offres des dernières 24 h. S'il échoue (erreur, ou 0 offre reçue = sans doute bloqué), il est relancé au passage suivant, 2 h plus tard, avec **3 essais maximum par jour**. Au-delà, tu reçois une alerte sur Discord. Le suivi du jour est dans `data/apify_suivi.json`. La dépense reste plafonnée à 0,10 $ par lancement et à 4,50 $ par mois. Les recherches et les plafonds se règlent dans `sources/apify.py`. Pour le lancer à la main sur GitHub, va dans **Actions** → **Robot alternance** → **Run workflow**, puis coche « Lancer aussi Apify ». Surveille ta consommation sur apify.com, dans **Billing**.
 
 ### 5. Alertes email (facultatif, si tu préfères ne pas utiliser Apify) (LinkedIn, Indeed, Welcome to the Jungle, HelloWork)
 Ces sites n'ont pas d'API ouverte. Le robot lit donc leurs **alertes email**, en lecture seule.

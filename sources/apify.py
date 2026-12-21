@@ -10,9 +10,12 @@ Garde-fous :
   - nombre d'offres plafonné par site : le tout tient dans le crédit gratuit
     d'Apify (5 $/mois) si le robot lance Apify une fois par jour.
 """
+import json
 import os
 import re
+from datetime import date
 from html import unescape
+from pathlib import Path
 
 import requests
 
@@ -24,6 +27,51 @@ URL_LIMITES = "https://api.apify.com/v2/users/me/limits"
 # --- Budget : on ne doit JAMAIS dépasser les 5 $ mensuels gratuits -------------
 BUDGET_MENSUEL_MAX = 4.50   # au-delà, Apify est sauté jusqu'au mois suivant (marge de 0,50 $)
 PLAFOND_PAR_ROBOT = 0.10    # dépense maximale d'un robot par passage, imposée par Apify
+MAX_ESSAIS_PAR_JOUR = 3     # un robot qui échoue est relancé au passage suivant, 3 fois max par jour
+
+# Suivi du jour : quels robots ont RÉUSSI, combien d'essais pour chacun.
+# Le robot tourne toutes les 2 h : un site en échec est donc retenté 2 h plus tard.
+FICHIER_SUIVI = Path(__file__).parent.parent / "data" / "apify_suivi.json"
+
+
+def _lire_suivi():
+    """Suivi du jour ; remis à zéro automatiquement quand on change de jour."""
+    aujourdhui = date.today().isoformat()
+    suivi = json.loads(FICHIER_SUIVI.read_text(encoding="utf-8")) if FICHIER_SUIVI.exists() else {}
+    if suivi.get("date") != aujourdhui:
+        suivi = {"date": aujourdhui, "reussis": [], "essais": {}, "alertes": []}
+    return suivi
+
+
+def _ecrire_suivi(suivi):
+    FICHIER_SUIVI.write_text(json.dumps(suivi, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def a_faire_aujourdhui(forcer=False):
+    """Les robots qui n'ont pas encore réussi aujourd'hui et qui ont encore des essais."""
+    suivi = _lire_suivi()
+    if forcer:
+        return [r["site"] for r in RECHERCHES]
+    return [
+        r["site"] for r in RECHERCHES
+        if r["site"] not in suivi["reussis"] and suivi["essais"].get(r["site"], 0) < MAX_ESSAIS_PAR_JOUR
+    ]
+
+
+def nouveaux_echecs_definitifs():
+    """Sites qui ont épuisé leurs essais aujourd'hui sans réussir, pas encore signalés.
+    (main.py les signale une seule fois sur Discord.)"""
+    suivi = _lire_suivi()
+    echecs = [
+        r["site"] for r in RECHERCHES
+        if r["site"] not in suivi["reussis"]
+        and suivi["essais"].get(r["site"], 0) >= MAX_ESSAIS_PAR_JOUR
+        and r["site"] not in suivi["alertes"]
+    ]
+    if echecs:
+        suivi["alertes"] += echecs
+        _ecrire_suivi(suivi)
+    return echecs
 
 # Une recherche par site. « max » = nombre maximum d'offres payées par passage.
 RECHERCHES = [
@@ -166,7 +214,13 @@ def lancer(recherche, cle, plafond_usd):
     return reponse.json()
 
 
-def chercher(villes):
+def chercher(villes, forcer=False):
+    """Lance les robots Apify qui n'ont pas encore réussi aujourd'hui.
+    forcer=True (option --apify) : les relance tous, même ceux déjà réussis."""
+    sites = a_faire_aujourdhui(forcer)
+    if not sites:
+        print("  [Apify] tous les robots ont déjà réussi aujourd'hui (ou épuisé leurs essais).")
+        return []
     cle = os.getenv("APIFY_TOKEN")
     if not cle:
         print("  [Apify] clé absente, source ignorée.")
@@ -194,19 +248,37 @@ def chercher(villes):
         print("  [Apify] budget du mois atteint : Apify sauté jusqu'au mois prochain.")
         return []
 
+    suivi = _lire_suivi()
     offres = []
     for recherche in RECHERCHES:
+        site = recherche["site"]
+        if site not in sites:
+            continue
         # Verrou n°2 : chaque robot a un plafond de dépense, retiré du budget restant.
         plafond = min(PLAFOND_PAR_ROBOT, reste)
         if plafond < 0.02:
             print(f"  [{recherche['site']}] budget restant insuffisant, sauté.")
             continue
         reste -= plafond
+        # L'essai est compté AVANT le lancement : même si tout plante, on ne dépassera
+        # jamais MAX_ESSAIS_PAR_JOUR lancements (donc jamais plus de 0,30 $ par site et par jour).
+        suivi["essais"][site] = suivi["essais"].get(site, 0) + 1
+        _ecrire_suivi(suivi)
+        essai = f"essai {suivi['essais'][site]}/{MAX_ESSAIS_PAR_JOUR}"
+        suite = ("nouvel essai au prochain passage" if suivi["essais"][site] < MAX_ESSAIS_PAR_JOUR
+                 else "plus d'essai aujourd'hui, on réessaiera demain")
         try:
             resultats = lancer(recherche, cle, plafond)
         except Exception as erreur:
-            print(f"  [{recherche['site']}] échec Apify : {erreur}")
+            print(f"  [{site}] échec Apify ({essai}) : {erreur} -> {suite}")
             continue
+        # 0 résultat sur 24 h = le robot a sans doute été bloqué par le site : on réessaiera.
+        if not resultats:
+            print(f"  [{site}] 0 offre reçue ({essai}) : sans doute bloqué -> {suite}")
+            continue
+        if site not in suivi["reussis"]:
+            suivi["reussis"].append(site)
+            _ecrire_suivi(suivi)
         gardees = [
             o for o in (_convertir(recherche["site"], r) for r in resultats)
             if o["titre"] and o["url"] and dans_mes_villes(o)

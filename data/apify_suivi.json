@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-21",
+  "reussis": [
+    "LinkedIn",
+    "Indeed",
+    "Welcome to the Jungle",
+    "HelloWork"
+  ],
+  "essais": {
+    "LinkedIn": 1,
+    "Indeed": 1,
+    "Welcome to the Jungle": 1,
+    "HelloWork": 1
+  },
+  "alertes": []
+}

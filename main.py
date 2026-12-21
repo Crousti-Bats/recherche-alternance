@@ -36,25 +36,18 @@ def sauver(fichier, donnees):
     fichier.write_text(json.dumps(donnees, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-FICHIER_APIFY = DOSSIER_DATA / "apify_dernier_passage.txt"
-
-
-def apify_aujourdhui():
-    """Apify est payant : on ne le lance qu'une fois par jour, au PREMIER passage
-    de la journée (GitHub retarde ou saute parfois des passages, on ne se fie donc
-    pas à l'heure). --apify force le lancement."""
-    if "--apify" in sys.argv:
-        return True
-    deja = FICHIER_APIFY.read_text().strip() if FICHIER_APIFY.exists() else ""
-    return deja != date.today().isoformat()
-
-
 def chercher_apify():
-    if not apify_aujourdhui():
-        print("  [Apify] déjà lancé aujourd'hui, prochain lancement demain.")
-        return []
-    FICHIER_APIFY.write_text(date.today().isoformat())
-    return apify.chercher(config.VILLES)
+    """Apify est payant. Chaque robot (LinkedIn, Indeed…) doit RÉUSSIR une fois par
+    jour : s'il échoue, il est relancé au passage suivant (3 essais max par jour).
+    Le suivi est dans data/apify_suivi.json. --apify force un lancement complet."""
+    offres = apify.chercher(config.VILLES, forcer="--apify" in sys.argv)
+    echecs = apify.nouveaux_echecs_definitifs()
+    if echecs:
+        discord_notif.alerte(
+            f"⚠️ Apify : {', '.join(echecs)} a échoué {apify.MAX_ESSAIS_PAR_JOUR} fois aujourd'hui. "
+            "Nouvel essai demain. Si ça se répète, regarde les journaux GitHub Actions."
+        )
+    return offres
 
 
 def recuperer_toutes_les_offres():

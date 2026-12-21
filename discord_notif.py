@@ -89,3 +89,14 @@ def envoyer(nouvelles_offres):
         print(f"  [Discord] échec : {type(erreur).__name__} (détails masqués)")
         return
     print(f"  [Discord] {len(a_envoyer)} offres envoyées")
+
+
+def alerte(message):
+    """Envoie un court message d'alerte (ex. : Apify en panne). Ne plante jamais le robot."""
+    url = os.getenv("DISCORD_WEBHOOK_URL")
+    if not url:
+        return
+    try:
+        _poster(url, {"content": message[:1900]})
+    except requests.RequestException as erreur:
+        print(f"  [Discord] alerte non envoyée : {type(erreur).__name__}")
