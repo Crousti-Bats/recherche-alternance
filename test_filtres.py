@@ -125,6 +125,13 @@ CAS_ALT = [
     (offre("Technicien réseau", "PME", "Poste en CDI, pas d'alternance possible."), True),
     (offre("Administrateur systèmes et réseaux", "PME", "Contrat d'apprentissage de 12 mois, rythme 2 semaines / 1 semaine."), False),
     (offre("Alternance - Analyste SOC", "Orange", "Rejoins notre SOC."), False),
+    # « alternatives » n'est pas « alternance »
+    (dict(offre("System Engineer", "Source One Technical Solutions",
+                "Provide metrics and reports. Evaluate software alternatives; Research and install new systems."),
+          contrat="Full-time"), True),
+    (offre("Ingénieur sécurité", "ESN", "Contrat proposé : CDI. Outils d'apprentissage automatique."), True),
+    (offre("Technicien réseau", "PME", "Contrat de professionnalisation de 12 mois."), False),
+    (offre("Administrateur réseau", "PME", "Nous recherchons un alternant pour septembre."), False),
 ]
 for o, doit_ecarter in CAS_ALT:
     o.setdefault("contrat", "")

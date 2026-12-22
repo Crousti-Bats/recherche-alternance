@@ -22,6 +22,8 @@ from urllib.parse import urlparse
 
 import requests
 
+from filtres import MOTS_ALTERNANCE
+
 ENTETES = {"User-Agent": "Mozilla/5.0 (compatible; veille-alternance-perso; usage personnel)"}
 FICHIER_VUES = Path(__file__).parent.parent / "data" / "pages_vues.json"
 MAX_PAGES_PAR_SITE = 40   # pages d'offres ouvertes au maximum par site et par passage
@@ -35,7 +37,7 @@ MOTS_URL = re.compile(
     re.I,
 )
 # Une offre n'est gardée que si elle parle d'alternance.
-MOTS_ALTERNANCE = re.compile(r"altern|apprenti|apprentissage|apprenticeship|work.?study|contrat pro", re.I)
+# (La règle MOTS_ALTERNANCE est définie une seule fois, dans filtres.py.)
 
 
 def _telecharger(url):

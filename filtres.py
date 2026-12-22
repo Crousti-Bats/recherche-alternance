@@ -236,9 +236,18 @@ NEGATIONS_ALTERNANCE = re.compile(
     # L'alternance citée comme EXPÉRIENCE déjà faite (offres de CDI pour jeunes diplômés) :
     # « 2 ans d'expérience (alternance comprise) », « (alternance ou début de carrière) »
     r"alternances? (comprises?|inclus\w*)|(y compris|dont|incluant) (en |les |des )?alternances?|"
-    r"alternances? ou (debut|premiere|1ere|premier)"
+    r"alternances? ou (debut|premiere|1ere|premier)|"
+    # « apprentissage » au sens d'apprendre (IA, formation), pas le contrat :
+    r"apprentissage (automatique|profond|continu|permanent)"
 )
-MOTS_ALTERNANCE = re.compile(r"altern|apprenti|apprentissage|apprenticeship|work.?study|contrat pro")
+# Mots ENTIERS, pas des bouts de mots : « altern » tout court attrapait « software
+# alternatives », et « contrat pro » attrapait « contrat proposé ».
+# (Cette règle sert aussi aux sources Apify et sites carrières.)
+MOTS_ALTERNANCE = re.compile(
+    r"alternan[ct]|apprenti|apprenticeship|\bwork.?study|"
+    r"\bcontrats? (de )?pro(fessionnalisation)?\b",
+    re.I,
+)
 
 
 def pas_une_alternance(offre):

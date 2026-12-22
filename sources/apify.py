@@ -19,7 +19,7 @@ from pathlib import Path
 
 import requests
 
-from sources.sites_carrieres import MOTS_ALTERNANCE
+from filtres import MOTS_ALTERNANCE
 
 URL_LANCER = "https://api.apify.com/v2/acts/{acteur}/run-sync-get-dataset-items"
 URL_LIMITES = "https://api.apify.com/v2/users/me/limits"
