@@ -236,5 +236,33 @@
     "alerte_ecole": [],
     "trouvee_le": "2026-12-23",
     "statut": "nouvelle"
+  },
+  "apify-hellowork-8e3d4ef2a9c510fc20537b8c46920c994c4ba7be0108f54dd177765261be4e9a": {
+    "id": "apify-hellowork-8e3d4ef2a9c510fc20537b8c46920c994c4ba7be0108f54dd177765261be4e9a",
+    "source": "HelloWork (Apify)",
+    "titre": "Alternance Technicien courant fort / courant faible H/F",
+    "entreprise": "XEFI",
+    "description_entreprise": "",
+    "ville": "69140 Rillieux-la-Pape",
+    "description": "Les missions du posteTechnicien courant fort / courant faible (H/F) - Formation financée puis alternance chez XEFI CABL'INSi nous devions choisir un mot pour définir l'expérience XEFI ce serait \"performance\". Performance d'entreprise, car depuis plus de 25 ans, XEFI affiche une croissance exponentielle et ambitionne de construire un réseau de 400 agences de proximité réparties dans 7 pays européens. Nous avons développé un modèle de franchise puissant qui a fait ses preuves en France et à l'étranger. Performance informatique, car nous maitrisons les plus hautes technologies du marché destinées aux TPE / PME. Performance sportive, à travers notre programme Santé Sport, chaque collaborateur a la possibilité de profiter d'un accompagnement personnalisé (sportif, nutrition et posture au travail) dans le but de maintenir un bon état de forme au quotidien ou pour atteindre ses objectifs sportifs. Performance professionnelle grâce à notre centre de formation et notre plateforme e-learning 24/7, nos collaborateurs ont la possibilité de développer leurs compétences professionnelles grâce à un accompagnement assisté par nos experts métier. Performance collective car c'est ensemble, au sein de nos équipes, que nous co-construisons tous les projets. Chaque collaborateur a une mission clé qui mène le groupe vers sa croissance. Chez XEFI, nous avons le culte du résultat mais nous travaillerons dans la bonne entente et la bienveillance. L'expérience collaborateur est une de nos priorités et nous vous préparons un accueil 5 étoiles.Ce que nous allons vous apporter : Privilégiant le savoir-être au savoir-faire, le groupe XEFI est réputé pour son recrutement sans CV. Nous proposons des formations dès l'entrée en poste via notre centre de formation, la XEFI Academy, pour vous faire monter en compétences rapidement et sereinement. Chez XEFI, la valeur travail est essentielle et nous fonctionnons à la méritocratie. Vous êtes motivés et vous vous donnez les moyens de réussir ? Alors, vous évoluerez et construirez votre carrière chez nous ! Le groupe XEFI est un groupe humain qui prend soin de ses collaborateurs à travers diverses actions mises en place au quotidien. Chez XEFI, la solidarité et l'esprit d'équipe sont de rigueur. Nous avons à coeur de proposer à nos collaborateurs des carrières dans laquelle ils pourront concilier vie professionnelle et vie personnelle. Le principe de cette offre : être formé et recruté en même temps Cette offre est indissociable d'une formation au centre SIMPLON. Vous devrez obligatoirement vous inscrire à cette école pour effectuer cette alternance. XEFI et SIMPLON recrutent des futurs techniciens et les forment pendant 15 mois, jusqu'au diplôme, avec un CDI en ligne de mire. Les étapes du parcours :- Janvier 2027 - Tests de positionnement technique (convocation entre le 11 et le 18 janvier)- 19 janvier 2027 - Job dating : vous rencontrez XEFI et repartez avec une promesse d'embauche si vous réussissez les entretiens- Février à avril 2027 - Formation de 400h (POEI) au centre SIMPLON de Villeurbanne : financée par France Travail, sans frais pour vous, vous conservez vos indemnisations pendant la période- Avril 2027 à avril 2028 - Alternance de 12 mois : salarié de XEFI, 3 semaines sur site et 1 semaine en formation à Villeurbanne.- Avril 2028 - Obtention du titre professionnel TEBCC niveau 4 (Bac), RNCP 42141, habilitations électriques comprises, puis CDI visé chez XEFI Les étapes du recrutement chez XEFI :Chez XEFI, nous nous engageons à mettre en place un processus de recrutement clair et tenu et de vous faire une réponse entre chaque étape en 48h maximum. Le poste :Au sein de CABL'IN, l'entité électricité et câblage réseau du groupe XEFI, vous installez et maintenez les réseaux électriques et informatiques des bâtiments et des datacenters du groupe :- Installation et dépannage en courant fort (tableaux, distribution électrique tertiaire)- Câblage courant faible : cuivre et fibre optique, tests et mesures (réflectométrie)- Installation et refonte de baies de brassage- Déploiement de bornes Wi-Fi- Installation de systèmes d'alarme et de contrôle d'accès- Rédaction de comptes rendus et de rapports d'audit d'installation Ce que vous apprendrez :Sécurité et habilitations électriques, courants forts et faibles, réseaux VDI et IP, sûreté, domotique KNX, supervision et GTB, maintenance préventive et corrective, avec des modules co-construits entre SIMPLON et les équipes XEFI.PROFIL :Nous recherchons des personnes avec :- Une première base en électricité : CAP, Bac pro, expérience ou projet de reconversion- Le respect des règles de sécurité et le port des EPI sans qu'on vous le rappelle- Le sens du service, une tenue soignée, l'aisance avec les clients- La capacité à rendre compte en français, à l'oral comme à l'écrit- Permis B exigé- Être inscrit à France Travail comme demandeur d'emploi au démarrage de la formation Candidater :Bienvenue chez XEFI",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86769456.html",
+    "date_publication": "2026-12-23",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "score": 6,
+    "mots_trouves": [
+      "securite",
+      "reseau",
+      "systeme"
+    ],
+    "note": 2.0,
+    "alerte_ecole": [
+      "phrases d'école : formation financee, notre programme, job dating"
+    ],
+    "trouvee_le": "2026-12-24",
+    "statut": "nouvelle"
   }
 }

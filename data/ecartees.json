@@ -2725,5 +2725,88 @@
       "phrases d'école : nos campus",
       "titre de type formation : formation"
     ]
+  },
+  "apify-hellowork-0aceb013720e8553bed3866d53aaa19cd0bbf5b8b6ca519c75cf074e4b8f0f0e": {
+    "id": "apify-hellowork-0aceb013720e8553bed3866d53aaa19cd0bbf5b8b6ca519c75cf074e4b8f0f0e",
+    "source": "HelloWork (Apify)",
+    "titre": "Secrétaire Médicale-Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Paris - 75",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.Entreprise dynamique et en plein essor recherche une secrétaire médicale compétente pour rejoindre notre équipe passionnée de professionnels de la santé. En tant que secrétaire médicale, vous serez le lien vital entre les patients et notre équipe médicale, jouant un rôle crucial dans la fourniture de soins de qualité et dans l'organisation efficace de notre pratique médicale.Le profil recherchéNous recherchons une secrétaire médicale souriante et dynamique, dotée d'une excellente maîtrise de Microsoft Word et Excel, ainsi que d'une solide expérience en secrétariat.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/81611958.html",
+    "date_publication": "2026-12-24",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-1f1537b39b5e414a5166907574260aaf68f2a1076b0600794cd711b3ceeadfa8": {
+    "id": "apify-hellowork-1f1537b39b5e414a5166907574260aaf68f2a1076b0600794cd711b3ceeadfa8",
+    "source": "HelloWork (Apify)",
+    "titre": "Charge/e de Recrutement en Alternance - Ile de France H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.Rattaché(e) au service RH, vous serez en charge des missions suivantes : - Gestion des process de recrutement (diffusion d'annonces, tri de CV, entretiens téléphoniques, entretiens en face à face) - Pilotage de divers Jobboard - Organisation d'événements (entretiens collectifs / journées recrutement / salons / etc.) - Administration du personnel et coordination - Réalisation et suivi des interviews - Animation de formations RH auprès des Responsables de Boutiques - Mise à jour des books de procédures RH - Mise à jour des tableaux de suivi et saisie administrative - Participation à la construction de divers projets RH - Support juridique de la RRH dans le montage de dossiers disciplinaires ATTENTION CETTE OFFRE EST PROPOSEE EN COLLABORATION AVEC NOTRE ECOLELe profil recherché- Vous avez une spécialisation en Ressources Humaines- Vous êtes doté(e) d'un bon sens relationnel, êtes organisé(e), réactif(ve) et fiable- La maîtrise de l'anglais est un plus !Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86765103.html",
+    "date_publication": "2026-12-23",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : notre ecole, entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-2a2391de9b73de0578c35b2f7bc7803f1319fdf5bb089e665772ee403765a75f": {
+    "id": "apify-hellowork-2a2391de9b73de0578c35b2f7bc7803f1319fdf5bb089e665772ee403765a75f",
+    "source": "HelloWork (Apify)",
+    "titre": "Charge/e de Recrutement en Alternance - Ile de France H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.Rattaché(e) au service RH, vous serez en charge des missions suivantes : - Gestion des process de recrutement (diffusion d'annonces, tri de CV, entretiens téléphoniques, entretiens en face à face) - Pilotage de divers Jobboard - Organisation d'événements (entretiens collectifs / journées recrutement / salons / etc.) - Administration du personnel et coordination - Réalisation et suivi des interviews - Animation de formations RH auprès des Responsables de Boutiques - Mise à jour des books de procédures RH - Mise à jour des tableaux de suivi et saisie administrative - Participation à la construction de divers projets RH - Support juridique de la RRH dans le montage de dossiers disciplinaires ATTENTION CETTE OFFRE EST PROPOSEE EN COLLABORATION AVEC NOTRE ECOLELe profil recherché- Vous avez une spécialisation en Ressources Humaines- Vous êtes doté(e) d'un bon sens relationnel, êtes organisé(e), réactif(ve) et fiable- La maîtrise de l'anglais est un plus !Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86765089.html",
+    "date_publication": "2026-12-23",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : notre ecole, entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-2bd63a7feeec2fe2f3de99e0862e9d29dc40ba44fad062e2c0f8707bef28ce0e": {
+    "id": "apify-hellowork-2bd63a7feeec2fe2f3de99e0862e9d29dc40ba44fad062e2c0f8707bef28ce0e",
+    "source": "HelloWork (Apify)",
+    "titre": "Assistant(e) Responsable Réseau - Alternance H/F",
+    "entreprise": "IFAG Lyon",
+    "description_entreprise": "",
+    "ville": "69000 Lyon",
+    "description": "Les missions du posteL'IFAG, c'est l'école des managers depuis 1968. Avec 20 campus en France, l'IFAG forme du Bac +2 au Bac +5 aux métiers du Commerce, du Management et des Ressources Humaines.Pionnière dans l'alternance, l'école s'adapte aux besoins des entreprises locales comme nationales.l'IFAG fait de l'entreprise un pilier central de sa pédagogie. Ici, on forme dans l'entreprise, avec l'entreprise, pour l'entreprise. À l'IFAG, nous croyons au potentiel unique de chacun. Notre mission ? Former des managers qui ont du sens, du souffle et du style.L'IFAG recherche pour l'une de ses entreprises partenaires un(e) Assistant(e) Responsable Réseau pour un poste en alternance.Vous souhaitez développer vos compétences en management, commerce et pilotage d'activité ? Rejoignez une entreprise partenaire et accompagnez le Responsable Réseau dans le suivi et le développement de plusieurs points de vente ou agences. Une belle opportunité pour découvrir les enjeux du management multi-sites !Vos missions- Participer au suivi de l'activité et des performances des différents points de vente ou agences.- Accompagner les responsables de site dans la mise en oeuvre des objectifs commerciaux.- Contribuer à l'analyse des indicateurs de performance et à la réalisation de tableaux de bord.- Participer à l'organisation et au suivi des opérations commerciales.- Assurer un lien régulier avec les équipes sur le terrain afin de faciliter la circulation des informations.- Contribuer à l'amélioration des procédures et des méthodes de travail.- Participer à la préparation des réunions et des bilans d'activité.Le profil recherchéVous souhaitez préparer une formation de niveau Bac +3 à Bac +5 en management, commerce ou gestion d'entreprise.Vous avez un intérêt pour le développement commercial et le management d'équipes.Vous êtes organisé(e), dynamique et doté(e) d'un bon relationnel.Vous possédez de bonnes capacités d'analyse et savez faire preuve de réactivité.Vous maîtrisez les outils bureautiques, notamment Excel et PowerPoint.Bienvenue chez IFAG LyonL'IFAG, c'est l'école des managers depuis 1968.Avec 20 campus en France, l'IFAG forme du Bac +2 au Bac +5 aux métiers du Commerce, du Management et des Ressources Humaines.Pionnière dans l'alternance, l'école s'adapte aux besoins des entreprises locales comme nationales.l'IFAG fait de l'entreprise un pilier central de sa pédagogie. Ici, on forme dans l'entreprise, avec l'entreprise, pour l'entreprise.À l'IFAG, nous croyons au potentiel unique de chacun. Notre mission ? Former des managers qui ont du sens, du souffle et du style.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86757760.html",
+    "date_publication": "2026-12-23",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : ifag",
+      "phrases d'école : entreprises partenaires"
+    ]
   }
 }
