@@ -264,5 +264,39 @@
     ],
     "trouvee_le": "2026-12-24",
     "statut": "nouvelle"
+  },
+  "apify-hellowork-7e6ba2f007f906f4e98ca28aced6dca88eff7b63072868b5c3b1ee9962d77201": {
+    "id": "apify-hellowork-7e6ba2f007f906f4e98ca28aced6dca88eff7b63072868b5c3b1ee9962d77201",
+    "source": "HelloWork (Apify)",
+    "titre": "Alternance - Technicien Informatique H/F",
+    "entreprise": "Forsee Power",
+    "description_entreprise": "",
+    "ville": "69570 Dardilly",
+    "description": "Détail du posteDescriptionA PROPOS DE FORSEE POWERActeur majeur dans le secteur des batteries intelligentes et connectées. Nous concevons, développons et fabriquons des solutions de batteries haute performance pour différents marchés tels que l'électromobilité, l'énergie stationnaire et les applications industrielles.Missions Support & Assistance Utilisateurs- Assurer le support informatique de niveau 1 et 2 auprès des utilisateurs.- Gérer les demandes et incidents via Jira Service Management (prise en charge, diagnostic, résolution, escalade).- Accompagner les utilisateurs dans la prise en main des outils bureautiques, logiciels internes, téléphonie, VPN... Gestion du Parc Informatique- Installer, configurer, maintenir et dépanner les postes de travail, imprimantes et périphériques.- Préparer et déployer des environnements via NinjaOne (gestion centralisée, MàJ, scripts, monitoring).- Assurer le suivi du parc (inventaire, entrées/sorties, renouvellements). Réseaux & Systèmes- Participer au dépannage réseau de premier niveau (WiFi, LAN, VLAN, câblage, téléphonie IP).- Gérer les comptes et droits via Active Directory (création, modification, suppression).- Surveiller les alertes issues des outils de supervision. Sécurité Informatique- Appliquer et faire respecter les bonnes pratiques de cybersécurité : mises à jour, antivirus, politiques internes.- Participer à la sensibilisation des utilisateurs (phishing, règles de sécurité).- Contribuer au maintien de la conformité (ISO 27001, standards internes). Documentation & Procédures- Rédiger et mettre à jour les procédures techniques, guides utilisateurs et documentations internes.- Alimenter les bases de connaissances (SharePoint, Confluence...). Participation aux projets IT- Contribuer au déploiement de nouveaux matériels, logiciels ou améliorations d'infrastructure.- Tester, valider et documenter les évolutions techniques.Profil Formation- Bac +2 minimum en informatique : BTS SIO, BTS CIEL, DUT Informatique ou équivalent.- Une alternance ou première expérience en support informatique est un plus. Compétences techniques- Maîtrise des environnements Windows (poste de travail, O365, Active Directory).- Connaissances réseaux : LAN, WiFi, VLAN, DHCP, notions d'adressage IP.- Maîtrise des outils de support et de gestion du parc : - Jira Service Management (gestion des tickets), - NinjaOne (gestion centralisée, monitoring, inventaire), - GLPI (gestion des actifs et/ou ticketing selon les usages internes).- Installation, configuration et dépannage du matériel informatique (PC, écrans, imprimantes, téléphonie IP).- Sensibilité aux bonnes pratiques de cybersécurité : MàJ, antivirus, posture de sécurité, conformité. Compétences linguistiques- Maîtrise de l'anglais souhaitée (lecture de documentation technique, outils en anglais, échanges ponctuels, réunions). Qualités personnelles- Sens du service et orientation utilisateur.- Organisation, rigueur et capacité à documenter.- Esprit d'équipe, pédagogie et communication claire.- Curiosité technique et capacité d'adaptation. CE QUE NOUS VOUS OFFRONS- Un environnement de travail stimulant : Nous croyons fermement en la création d'un environnement de travail inclusif et accueillant pour tous. Nous sommes dédiés à promouvoir la diversité, l'équité et l'inclusion à travers toutes les strates de notre entreprise et encourageons vivement les candidats de tous horizons, croyances et orientations à rejoindre notre équipe innovante dans le domaine des batteries électriques.- Impact sur le monde : En rejoignant Forsee Power, vous contribuerez à la transition vers une mobilité plus propre et plus durable, ainsi qu'à l'amélioration de la performance énergétique dans divers secteurs industriels.Prêt(e) à relever le défi et à faire partie d'un Groupe acteur de la révolution énergétique ? Rejoignez-nous pour façonner l'avenir de la mobilité électrique et de l'énergie propre.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/85852730.html",
+    "date_publication": "2026-12-26",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": "bac+3",
+    "score": 28,
+    "mots_trouves": [
+      "securite",
+      "cybersecurite",
+      "iso 27001",
+      "conformite",
+      "reseau",
+      "systeme",
+      "infrastructure",
+      "active directory",
+      "vpn",
+      "vlan",
+      "technicien informatique"
+    ],
+    "note": 9.3,
+    "alerte_ecole": [],
+    "trouvee_le": "2026-12-26",
+    "statut": "nouvelle"
   }
 }
