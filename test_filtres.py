@@ -146,5 +146,18 @@ ok = filtres.cle_doublon(a) == filtres.cle_doublon(b)
 erreurs += not ok
 print(f"  {'OK ' if ok else 'ERREUR'} même offre reconnue sur LinkedIn et Indeed")
 
+print("\nRattrapage Apify après un retard :")
+from datetime import datetime, timedelta, timezone
+from sources import apify
+for heures, elargie in [(23, False), (34, True), (None, True)]:
+    quand = {} if heures is None else {
+        r["site"]: (datetime.now(timezone.utc) - timedelta(hours=heures)).isoformat() for r in apify.RECHERCHES}
+    entrees = {r["site"]: apify._entree(r, {"derniers_succes": quand}) for r in apify.RECHERCHES}
+    ok = (entrees["LinkedIn"]["datePosted"] == ("r604800" if elargie else "r86400")
+          and entrees["HelloWork"]["daysPosted"] == ("7" if elargie else "1")
+          and entrees["Indeed"]["datePosted"] == "3")
+    erreurs += not ok
+    print(f"  {'OK ' if ok else 'ERREUR'} dernier succès il y a {heures} h : recherche {'élargie' if elargie else 'normale'}")
+
 print(f"\n{'Tous les tests passent' if not erreurs else f'{erreurs} erreur(s)'}")
 sys.exit(1 if erreurs else 0)

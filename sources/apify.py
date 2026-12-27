@@ -6,14 +6,15 @@ ces sites. On les lance avec ta clé APIFY_TOKEN et on récupère leurs résulta
 
 Garde-fous :
   - aucun compte LinkedIn n'est utilisé (offres publiques uniquement) ;
-  - une seule recherche par site, pour toute la France, sur les dernières 24 h ;
+  - une seule recherche par site, pour toute la France, sur les dernières 24 h (LinkedIn, HelloWork)
+    ou 3 jours (Indeed, WTTJ) ; 7 jours pour LinkedIn et HelloWork après un retard ;
   - nombre d'offres plafonné par site : le tout tient dans le crédit gratuit
     d'Apify (5 $/mois) si le robot lance Apify une fois par jour.
 """
 import json
 import os
 import re
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from html import unescape
 from pathlib import Path
 
@@ -34,12 +35,30 @@ MAX_ESSAIS_PAR_JOUR = 3     # un robot qui échoue est relancé au passage suiva
 FICHIER_SUIVI = Path(__file__).parent.parent / "data" / "apify_suivi.json"
 
 
+# Au-delà de ce délai depuis le dernier succès, une recherche « 24 h » laisserait un trou.
+DELAI_RATTRAPAGE = timedelta(hours=25)
+
+
+def _entree(recherche, suivi):
+    """Paramètres du robot. Si son dernier succès est trop ancien (passage GitHub sauté,
+    robot en échec la veille…), on élargit la recherche pour ne rater aucune offre."""
+    dernier = suivi["derniers_succes"].get(recherche["site"])
+    en_retard = not dernier or datetime.now(timezone.utc) - datetime.fromisoformat(dernier) > DELAI_RATTRAPAGE
+    if en_retard and "rattrapage" in recherche:
+        print(f"  [{recherche['site']}] dernier succès trop ancien : recherche élargie à 7 jours")
+        return {**recherche["entree"], **recherche["rattrapage"]}
+    return recherche["entree"]
+
+
 def _lire_suivi():
     """Suivi du jour ; remis à zéro automatiquement quand on change de jour."""
     aujourdhui = date.today().isoformat()
     suivi = json.loads(FICHIER_SUIVI.read_text(encoding="utf-8")) if FICHIER_SUIVI.exists() else {}
     if suivi.get("date") != aujourdhui:
-        suivi = {"date": aujourdhui, "reussis": [], "essais": {}, "alertes": []}
+        # Les heures des derniers succès, elles, sont gardées d'un jour à l'autre.
+        suivi = {"date": aujourdhui, "reussis": [], "essais": {}, "alertes": [],
+                 "derniers_succes": suivi.get("derniers_succes", {})}
+    suivi.setdefault("derniers_succes", {})
     return suivi
 
 
@@ -84,6 +103,9 @@ RECHERCHES = [
             "datePosted": "r86400",   # dernières 24 h
             "limit": 100,
         },
+        # Rattrapage après un retard (LinkedIn ne propose que 24 h ou 7 jours).
+        # 200 offres x 0,0004 $ = 0,08 $ : sous le plafond de 0,10 $.
+        "rattrapage": {"datePosted": "r604800", "limit": 200},
     },
     {
         "site": "Indeed",
@@ -92,8 +114,8 @@ RECHERCHES = [
             "country": "fr",
             "title": "alternance (réseau OR système OR cybersécurité OR sécurité OR SOC OR infrastructure)",
             "location": "France",
-            "datePosted": "1",
-            "limit": 100,
+            "datePosted": "3",        # 3 jours
+            "limit": 250,
         },
     },
     {
@@ -103,7 +125,7 @@ RECHERCHES = [
             "action": "get-jobs",
             "query": "informatique",
             "countryCode": "FR",
-            "postedWithinDays": 1,
+            "postedWithinDays": 3,
             "contractType": ["APPRENTICESHIP"],
             "includeDetails": True,
             "maxItems": 50,
@@ -120,6 +142,8 @@ RECHERCHES = [
             "maxPages": 3,
             "includeDetails": True,
         },
+        # HelloWork : 24 h ou 7 jours. 80 offres x 0,001 $ = 0,09 $ : sous le plafond.
+        "rattrapage": {"daysPosted": "7", "maxResults": 80, "maxPages": 5},
     },
 ]
 
@@ -268,17 +292,18 @@ def chercher(villes, forcer=False):
         suite = ("nouvel essai au prochain passage" if suivi["essais"][site] < MAX_ESSAIS_PAR_JOUR
                  else "plus d'essai aujourd'hui, on réessaiera demain")
         try:
-            resultats = lancer(recherche, cle, plafond)
+            resultats = lancer({**recherche, "entree": _entree(recherche, suivi)}, cle, plafond)
         except Exception as erreur:
             print(f"  [{site}] échec Apify ({essai}) : {erreur} -> {suite}")
             continue
-        # 0 résultat sur 24 h = le robot a sans doute été bloqué par le site : on réessaiera.
+        # 0 résultat = le robot a sans doute été bloqué par le site : on réessaiera.
         if not resultats:
             print(f"  [{site}] 0 offre reçue ({essai}) : sans doute bloqué -> {suite}")
             continue
         if site not in suivi["reussis"]:
             suivi["reussis"].append(site)
-            _ecrire_suivi(suivi)
+        suivi["derniers_succes"][site] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        _ecrire_suivi(suivi)
         gardees = [
             o for o in (_convertir(recherche["site"], r) for r in resultats)
             if o["titre"] and o["url"] and dans_mes_villes(o)
