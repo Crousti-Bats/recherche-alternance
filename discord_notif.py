@@ -58,6 +58,7 @@ def _poster(url, contenu):
             continue
         reponse.raise_for_status()
         return
+    reponse.raise_for_status()  # toujours bloqué après 3 essais : c'est un échec, pas un succès
 
 
 def envoyer(nouvelles_offres):
@@ -91,12 +92,19 @@ def envoyer(nouvelles_offres):
     print(f"  [Discord] {len(a_envoyer)} offres envoyées")
 
 
-def alerte(message):
-    """Envoie un court message d'alerte (ex. : Apify en panne). Ne plante jamais le robot."""
+def alerte(message, silencieux=False):
+    """Envoie un court message (panne Apify, passage du jour). Ne plante jamais le robot.
+    silencieux=True : le message s'affiche dans le salon, mais sans notification.
+    Renvoie True si Discord l'a bien reçu."""
     url = os.getenv("DISCORD_WEBHOOK_URL")
     if not url:
-        return
+        return False
+    contenu = {"content": message[:1900]}
+    if silencieux:
+        contenu["flags"] = 4096  # option « message silencieux » de Discord
     try:
-        _poster(url, {"content": message[:1900]})
+        _poster(url, contenu)
     except requests.RequestException as erreur:
-        print(f"  [Discord] alerte non envoyée : {type(erreur).__name__}")
+        print(f"  [Discord] message non envoyé : {type(erreur).__name__}")
+        return False
+    return True

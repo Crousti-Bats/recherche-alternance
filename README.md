@@ -6,7 +6,7 @@ Le robot :
 1. récupère les offres de **La Bonne Alternance** (API officielle, qui regroupe aussi France Travail, l'APEC, Direct Emploi, Meteojob…), des **sites carrières** de grandes entreprises (Thales, Orange, Société Générale, Airbus) et des **alertes email** de LinkedIn, Indeed, Welcome to the Jungle et HelloWork ;
 2. **écarte les fausses offres publiées par des écoles et des CFA** ;
 3. donne à chaque offre un **score de pertinence** pour le parcours **security engineer → security architect** (sécurité offensive/défensive, architecture, cloud, IAM, gouvernance, avec les bases système/réseau) ;
-4. envoie les nouvelles offres dans un salon **Discord** ;
+4. envoie les nouvelles offres dans un salon **Discord**, plus un message silencieux par jour pour confirmer qu'il a tourné ;
 5. tourne tout seul sur **GitHub Actions**, toutes les 2 heures en journée (Apify une seule fois par jour).
 
 ## Fichiers

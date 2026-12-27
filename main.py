@@ -23,6 +23,7 @@ from sources import alertes_email, apify, francetravail, labonnealternance, site
 DOSSIER_DATA = Path(__file__).parent / "data"
 FICHIER_OFFRES = DOSSIER_DATA / "offres.json"
 FICHIER_ECARTEES = DOSSIER_DATA / "ecartees.json"
+FICHIER_MESSAGE_DU_JOUR = DOSSIER_DATA / "message_du_jour.txt"  # date du dernier envoi
 
 
 def charger(fichier):
@@ -64,6 +65,26 @@ def recuperer_toutes_les_offres():
         except Exception as erreur:  # une source en panne ne doit pas bloquer les autres
             print(f"  [{nom}] échec : {erreur}")
     return offres
+
+
+def message_du_jour(nb_lues, nb_nouvelles):
+    """Un message silencieux par jour, au premier passage, même sans nouvelle offre.
+    Un jour sans message = le robot n'a pas tourné."""
+    aujourdhui = date.today().isoformat()
+    if FICHIER_MESSAGE_DU_JOUR.exists() and FICHIER_MESSAGE_DU_JOUR.read_text().strip() == aujourdhui:
+        return
+    a_refaire = apify.a_faire_aujourdhui()  # sites Apify qui n'ont pas encore réussi
+    if nb_lues == 0:
+        texte = "⚠️ Passage du jour : aucune offre lue, les sources ont sans doute un problème."
+    else:
+        pluriel = "s" if nb_nouvelles > 1 else ""
+        texte = f"✅ Passage du jour OK : {nb_lues} offres lues, {nb_nouvelles} nouvelle{pluriel}."
+    if a_refaire:
+        texte += f" Pas encore réussi : {', '.join(a_refaire)} (nouvel essai au prochain passage)."
+    # La date n'est notée que si Discord a bien reçu le message, sinon on réessaiera.
+    if discord_notif.alerte(texte, silencieux=True):
+        FICHIER_MESSAGE_DU_JOUR.write_text(aujourdhui)
+        print("  [Discord] message du jour envoyé")
 
 
 def main():
@@ -139,6 +160,7 @@ def main():
 
     if not sans_discord:
         discord_notif.envoyer(nouvelles)
+        message_du_jour(len(brutes), len(nouvelles))
 
 
 if __name__ == "__main__":
