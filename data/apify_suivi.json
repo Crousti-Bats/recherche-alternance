@@ -1,12 +1,22 @@
 {
   "date": "2026-12-27",
-  "reussis": [],
-  "essais": {},
+  "reussis": [
+    "LinkedIn",
+    "Indeed",
+    "Welcome to the Jungle",
+    "HelloWork"
+  ],
+  "essais": {
+    "LinkedIn": 1,
+    "Indeed": 1,
+    "Welcome to the Jungle": 1,
+    "HelloWork": 1
+  },
   "alertes": [],
   "derniers_succes": {
-    "LinkedIn": "2026-12-26T01:12:00+00:00",
-    "Indeed": "2026-12-26T01:12:00+00:00",
-    "Welcome to the Jungle": "2026-12-26T01:12:00+00:00",
-    "HelloWork": "2026-12-26T01:12:00+00:00"
+    "LinkedIn": "2026-12-27T11:19:47+00:00",
+    "Indeed": "2026-12-27T11:19:52+00:00",
+    "Welcome to the Jungle": "2026-12-27T11:19:59+00:00",
+    "HelloWork": "2026-12-27T11:20:37+00:00"
   }
 }
