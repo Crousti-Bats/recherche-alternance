@@ -3713,5 +3713,403 @@
       "« institut » dans le nom de l'employeur",
       "phrases d'école : entreprises partenaires, inscription"
     ]
+  },
+  "apify-linkedin-4506813136": {
+    "id": "apify-linkedin-4506813136",
+    "source": "LinkedIn (Apify)",
+    "titre": "Alternance – Analyste SOC (H/F)",
+    "entreprise": "Galileo Global Education",
+    "description_entreprise": "",
+    "ville": "Paris, Île-de-France, France",
+    "description": "Description :PST&B Paris School of Technology & Business, école hybride Tech & Business orientée employabilité (pédagogie concrète, projets, accompagnement carrière), recherche pour son entreprise partenaire 0Flaw, start-up spécialisée dans la cybersécurité, la sensibilisation aux cybermenaces et la simulation de phishing, un(e) Analyste SOC en contrat d'alternance.Missions :Rattaché(e) à l'équipe cybersécurité, vous serez chargé(e) de : Surveiller et analyser les alertes de sécurité issues des outils SIEM, EDR et des journaux d'événements (logs). Qualifier, prioriser et escalader les incidents de sécurité de niveau 1 (N1). Participer aux investigations et aux actions de remédiation sous la supervision de l'équipe. Contribuer à l'amélioration des règles de détection et assurer une veille sur les cybermenaces. Rédiger les rapports d'incidents et actualiser les procédures de sécurité.Profil :Vous êtes titulaire d'un Bac+2 ou équivalent, idéalement en informatique, systèmes et réseaux ou cybersécurité (BTS SIO, deuxième année de BUT ou formation équivalente), et souhaitez intégrer le Bachelor Cybersécurité de PST&B en 3ème année.Compétences : Connaissances des réseaux (TCP/IP, DNS) et des systèmes Windows/Linux. Notions de cybersécurité et d'analyse des événements de sécurité. Une première familiarité avec les outils SIEM ou EDR serait appréciée.Qualités personnelles : Rigueur et esprit d'analyse. Curiosité technique. Esprit d'équipe.Lieu de l'alternance : Montreuil (93)Type de contrat : ApprentissageDurée : 12 moisRythme : 2 jours école / 3 jours entrepriseRentrée : Octobre 2027Formation : Aucun frais n’est à la charge du candidat.Rémunération : Selon la grille légale ou conventionnelle applicable à l'apprentissage.Pour postuler, vous devez être éligible à l'apprentissage",
+    "url": "https://fr.linkedin.com/jobs/view/alternance-%E2%80%93-analyste-soc-h-f-at-galileo-global-education-4506813136",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Full-time",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : galileo",
+      "« education » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : son entreprise partenaire"
+    ]
+  },
+  "apify-linkedin-4506813236": {
+    "id": "apify-linkedin-4506813236",
+    "source": "LinkedIn (Apify)",
+    "titre": "Alternance – Administrateur Systèmes et Réseaux (H/F)",
+    "entreprise": "Galileo Global Education",
+    "description_entreprise": "",
+    "ville": "Paris, Île-de-France, France",
+    "description": "Description :PST&B Paris School of Technology & Business, école hybride Tech & Business orientée employabilité (pédagogie concrète, projets, accompagnement carrière), recherche pour son entreprise collaboratrice TAVA (spécialisée dans la mise à disposition de MacBook reconditionnés, l'assistance technique et la gestion de parc informatique) : un(e) Administrateur(trice) Systèmes et Réseaux en contrat d'alternance.Missions :Rattaché(e) à l'équipe IT, vous serez chargé(e) de : Participer à l'administration, à la supervision et au maintien en condition opérationnelle des systèmes et équipements informatiques. Administrer les configurations, les politiques de sécurité et les mises à jour via les outils MDM. Contribuer à l'exploitation et à la sécurisation des réseaux : accès, VPN, Wi-Fi et segmentation. Traiter les incidents de niveau 2, analyser les dysfonctionnements et proposer des solutions correctives. Participer à l'automatisation des tâches d'administration et actualiser la documentation technique.Profil :Vous êtes titulaire d'un Bac+2 ou équivalent (120 ECTS) en informatique, idéalement d'un BTS SIO SISR ou d'un BUT, et souhaitez intégrer la Licence Professionnelle Administration & Sécurité des Systèmes et des Réseaux de PST&B, en partenariat avec l'UPEC (Bac+3).Compétences : Connaissances des systèmes d'exploitation et des protocoles réseaux (TCP/IP, DNS, DHCP). Notions de sécurité informatique, de gestion des accès et de MDM. Des connaissances en scripting (Bash, Python ou PowerShell) seraient appréciées.Qualités personnelles : Rigueur. Autonomie. Esprit d'analyse. Curiosité technique.Lieu de l'alternance : Paris (75)Type de contrat : Apprentissage (12 mois)Rythme : 2 jours école / 3 jours entrepriseRentrée : Octobre 2027Formation : Aucun frais n’est à la charge du candidatRémunération : Selon la grille légale ou conventionnelle applicable à l'apprentissage.Pour postuler, vous devez être éligible à l’apprentissage.",
+    "url": "https://fr.linkedin.com/jobs/view/alternance-%E2%80%93-administrateur-syst%C3%A8mes-et-r%C3%A9seaux-h-f-at-galileo-global-education-4506813236",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Full-time",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : galileo",
+      "« education » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : son entreprise collaboratrice"
+    ]
+  },
+  "apify-linkedin-4506659352": {
+    "id": "apify-linkedin-4506659352",
+    "source": "LinkedIn (Apify)",
+    "titre": "Consultant en cybersécurité en alternance - Paris",
+    "entreprise": "Galileo Global Education",
+    "description_entreprise": "",
+    "ville": "Paris, Île-de-France, France",
+    "description": "Contrat d’alternance basé à Paris et au sein de l'école MBA ESG. Découvrez notre offre d’alternance proposée exclusivement par MBA ESG et notre entreprise collaboratrice.Cette offre de contrat en alternance vous permet d'allier théorie académique de pointe et pratique professionnelle enrichissante au sein d'une entreprise. Bénéficiez d'une formation de qualité tout en acquérant une expérience concrète.Localisation du poste : ParisLocalisation de l'école : ParisSecteur d'activité : CybersécuritéLa mission chez notre partenaire Réaliser des audits de sécurité et des évaluations de vulnérabilité pour les clients,Élaborer des stratégies et des politiques de cybersécurité pour les clients,Déployer des solutions de cybersécurité et assurer leur maintenance,Gérer les risques et les crises liés à la cybersécurité,Concevoir et mettre en œuvre des tableaux de bord et des reportings de cybersécurité,Assurer une veille technologique et stratégique en matière de cybersécurité,Former et sensibiliser les collaborateurs des clients aux enjeux de la cybersécurité,Participer à la réponse aux incidents de sécurité et aux investigations numériques,Contribuer à la sécurité des systèmes d'information industriels et des nouvelles technologies (IoT, systèmes embarqués, etc.),Assurer la conformité des clients avec les réglementations en vigueur (RGPD, etc.).Profil recherchéVous avez un bac +4/5 et souhaitez préparer un MBA (M2) Expert en Cybersécurité,Connaissances approfondies en cybersécurité et en sécurité des systèmes d'information,Maîtrise des méthodologies de gestion des risques et de management de projet,Connaissances en architecture des systèmes de cybersécurité et de cyberdéfense,Compétences en intelligence artificielle et en cryptographie,Connaissances en gouvernance, conformité et audit de la cybersécurité,Capacité à travailler en équipe et à communiquer efficacement avec les clients et les collaborateurs,Rigueur, autonomie et sens de l'organisation,Bon niveau d'anglais.Votre alternance, comment candidater ? Si vous vous reconnaissez dans ce profil et que vous êtes prêt(e) à relever ce défi, n'hésitez pas à postuler dès maintenant ! Nous serons ravis de recevoir votre candidature. L'étape suivante sera l'entretien d'admission à MBA ESG pour notre MBA 2 - Expert en Cybersécurité, essentiel pour intégrer l'école en alternance avec notre partenaire entreprise. Nous cherchons des candidats ambitieux, prêts à transformer leur potentiel en succès.Lieu principal : ParisType d'emploi : AlternanceDomaine d'activité : InformatiqueNiveau d'études du candidat.e : Bac +4/5",
+    "url": "https://fr.linkedin.com/jobs/view/consultant-en-cybers%C3%A9curit%C3%A9-en-alternance-paris-at-galileo-global-education-4506659352",
+    "date_publication": "2026-12-27",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Full-time",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : galileo",
+      "« education » dans le nom de l'employeur",
+      "phrases d'école : entretien d'admission, admission"
+    ]
+  },
+  "apify-linkedin-4506813199": {
+    "id": "apify-linkedin-4506813199",
+    "source": "LinkedIn (Apify)",
+    "titre": "Alternance – Technicien Systèmes et Réseaux (H/F)",
+    "entreprise": "Galileo Global Education",
+    "description_entreprise": "",
+    "ville": "Paris, Île-de-France, France",
+    "description": "Description :PST&B Paris School of Technology & Business, école hybride Tech & Business orientée employabilité (pédagogie concrète, projets, accompagnement carrière), propose, sous réserve de confirmation du recrutement par son entreprise partenaire Galileo Global Education (acteur mondial de l'enseignement supérieur), un poste de Technicien(ne) Systèmes et Réseaux en contrat d'alternance.Missions :Rattaché(e) à l'équipe informatique, vous serez chargé(e) de : Participer à l'administration et au maintien en condition opérationnelle des systèmes et infrastructures réseaux. Installer, configurer et déployer les équipements informatiques et les services associés. Assurer le support informatique de niveau 1 et 2, diagnostiquer et résoudre les incidents techniques. Contribuer à la supervision des infrastructures, à la gestion des accès et à la sécurisation du système d'information. Actualiser la documentation technique et participer aux projets d'évolution des infrastructures.Profil :Vous avez validé ou êtes en cours de validation d'une première année de BTS SIO et souhaitez intégrer la deuxième année du BTS Services Informatiques aux Organisations, option Solutions d'Infrastructure, Systèmes et Réseaux (SISR) de PST&B (Bac+2).Compétences : Connaissances des environnements Windows et Linux. Connaissances des protocoles réseaux (TCP/IP, DNS, DHCP). Notions d'Active Directory, de virtualisation et de cybersécurité.Qualités personnelles : Rigueur et organisation. Curiosité technique. Autonomie. Sens du service.Lieu de l'alternance : Paris (75)Type de contrat : Apprentissage (12 mois)Rythme : 2 jours école / 3 jours entrepriseRentrée : Septembre 2027Formation : Aucun frais n’est à la charge du candidatRémunération : Selon la grille légale ou conventionnelle applicable à l'apprentissage.Pour postuler, vous devez être éligible à l’apprentissage.",
+    "url": "https://fr.linkedin.com/jobs/view/alternance-%E2%80%93-technicien-syst%C3%A8mes-et-r%C3%A9seaux-h-f-at-galileo-global-education-4506813199",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Full-time",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : galileo",
+      "« education » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : son entreprise partenaire"
+    ]
+  },
+  "apify-linkedin-4506801471": {
+    "id": "apify-linkedin-4506801471",
+    "source": "LinkedIn (Apify)",
+    "titre": "Alternance – Technicien Informatique (H/F)",
+    "entreprise": "Galileo Global Education",
+    "description_entreprise": "",
+    "ville": "Paris, Île-de-France, France",
+    "description": "Description :PST&B Paris School of Technology & Business, école hybride Tech & Business orientée employabilité (pédagogie concrète, projets, accompagnement carrière), recherche pour son entreprise partenaire TAVA (spécialisée dans la mise à disposition de MacBook reconditionnés, l'assistance technique et la gestion de parc informatique) : un(e) Technicien(ne) Informatique en contrat d'alternance.Missions :Rattaché(e) à l'équipe Support Informatique, vous serez chargé(e) de : Préparer, configurer et déployer les équipements informatiques sous macOS. Assurer le support informatique de niveau 1, diagnostiquer les incidents et accompagner les utilisateurs. Participer à l'administration et à la sécurisation des équipements via les outils de gestion de parc (MDM). Assurer le suivi du parc informatique : inventaire, affectation, maintenance et remise en service des équipements. Documenter les incidents, actualiser les procédures techniques et contribuer à l'amélioration continue du support.Profil :Vous êtes titulaire ou en cours d'obtention d'un Baccalauréat ou équivalent et souhaitez intégrer la première année du BTS Services Informatiques aux Organisations (SIO), option Solutions d'Infrastructure, Systèmes et Réseaux (SISR) de PST&B (Bac+2).Débutant accepté.Compétences : Connaissances de base en informatique et systèmes d'exploitation. Intérêt pour le support informatique, les réseaux et la gestion de parc. Une première familiarité avec macOS serait appréciée.Qualités personnelles : Curiosité technique. Rigueur et organisation. Sens du service. Esprit d'équipe.Lieu de l'alternance : Paris (75)Type de contrat : Apprentissage (24 mois)Rythme : 2 jours école / 3 jours entrepriseRentrée : Septembre 2027Formation : Aucun frais n’est à la charge du candidatRémunération : Selon la grille légale ou conventionnelle applicable à l'apprentissage.Pour postuler, vous devez être éligible à l’apprentissage.",
+    "url": "https://fr.linkedin.com/jobs/view/alternance-%E2%80%93-technicien-informatique-h-f-at-galileo-global-education-4506801471",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Full-time",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : galileo",
+      "« education » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : son entreprise partenaire"
+    ]
+  },
+  "apify-hellowork-158fd3a65e81307b2952e7d28747dc65f85300ae86d069b1d73ff87c4ec5a599": {
+    "id": "apify-hellowork-158fd3a65e81307b2952e7d28747dc65f85300ae86d069b1d73ff87c4ec5a599",
+    "source": "HelloWork (Apify)",
+    "titre": "Conseiller en Assurances - Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Île-de-France",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'Institut F2I, école du groupe IEF2I Education recherche activement pour le compte de l'un de ses partenaires historiques, un profil Conseiller en assurances (H/F) en apprentissage, pour une durée de 24 mois.Sous la supervision de votre maitre d'apprentissage, vos missions principales seront les suivantes :- Fournir des conseils personnalisés aux clients sur les différents produits d'assurance disponibles- Évaluer les besoins individuels des clients et recommander les polices les plus adaptées- Répondre aux questions des clients concernant les modalités de couverture, les exclusions et les réclamations- Identifier et saisir les opportunités de vente croisée pour proposer des solutions complémentaires- Suivre les évolutions du marché de l'assurance et des réglementations en vigueurLe profil recherchéÉtudiant(e) en cours de formation dans le domaine de l'assurance ou du commerce (BTS ASSURANCE)Fortes compétences en communication et aptitude à travailler en équipeCapacité à comprendre les besoins individuels des clients et à y répondre de manière proactiveSouci du détail et aptitude à gérer les tâches administratives avec précisionVolonté d'apprendre et de se développer dans le secteur de l'assuranceAttention : Cette offre est en partenariat exclusif avec notre partenaire. Dans le cadre de votre inscription au sein de l'une de nos écoles, aucun frais d'inscription ou de dossiers ne vous seront demandés.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80631117.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-bfd786b3f868973f664fc9d82147fce8c7729c36057487b1cdcd7e289afc06ef": {
+    "id": "apify-hellowork-bfd786b3f868973f664fc9d82147fce8c7729c36057487b1cdcd7e289afc06ef",
+    "source": "HelloWork (Apify)",
+    "titre": "Commercial Junior en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'Institut F2I, école du groupe IEF2I Education recherche activement pour le compte de l'un de ses partenaires dans le secteur de ll'immobilier, un profil Commercial junior (H/F) en apprentissage, pour une durée de 24 mois, selon profil.Sous la supervision de votre maitre d'apprentissage, vos missions principales seront les suivantes :- Prospecter de nouveaux clients potentiels par le biais de divers canaux de communication- Présenter nos produits/services de manière convaincante aux prospects- Répondre aux demandes de renseignements des clients et les orienter vers les solutions appropriées- Participer à la négociation des conditions commerciales et à la conclusion des ventes- Suivre les ventes et entretenir des relations positives avec les clients existantsConditions de l'offre :- Rémunération : Selon la réglementation en vigueur pour les contrats d'apprentissage- Début du contrat : ASAPLe profil recherchéProfil du candidat :Étudiant(e) en BTS Négociation et Digitalisation de la relation commerciale (NDRC)Forte aptitude à la communication verbale et écriteMotivé(e) par les défis et orienté(e) résultatsCapacité à travailler de manière autonome tout en étant un membre collaboratif de l'équipeExcellentes compétences en organisation et en gestion du tempsAttention : Cette offre est en partenariat exclusif avec notre partenaire. Dans le cadre de votre inscription au sein de l'une de nos écoles, aucun frais d'inscription ou de dossiers ne vous seront demandés.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80637550.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-aa685d0989cde3e47ad83cd733bf1f4f274d4c5ae8b762068b5757b6edc3c60b": {
+    "id": "apify-hellowork-aa685d0989cde3e47ad83cd733bf1f4f274d4c5ae8b762068b5757b6edc3c60b",
+    "source": "HelloWork (Apify)",
+    "titre": "Chef de Projet en Alternance H/F",
+    "entreprise": "Digital School of Paris",
+    "description_entreprise": "",
+    "ville": "Paris - 75",
+    "description": "Les missions du posteCrée en 1998 par Chantal Berdaa, le Groupe IEF2I Education est un des leaders français de l'enseignement supérieur spécialisé dans les métiers du digital et de l'informatique de Bac à Bac +5. Le Groupe propose aujourd'hui 20 cursus à plus de 2200 étudiants au travers de 4 campus en région parisienne et permet à ces étudiants de bénéficier d'une prise en charge de leurs études dans le cadre de programmes en apprentissage. La force du Groupe repose sur la qualité pédagogique de ses formations, la mise à disposition d'outils digitaux et innovants d'apprentissage ainsi que sur la force de son réseau de plus de 3000 entreprises partenaires assurant des taux d'insertion professionnelle très élevés.Entreprise textile française reconnue pour son savoir-faire et son innovation, nous recherchons un(e) Chef de Projet Digital en alternance pour accompagner notre transformation numérique.Tes missions- Participer à la gestion des projets digitaux.- Animer et améliorer notre site internet.- Suivre les prestataires et les projets web.- Mettre en place des outils digitaux et analyser leurs performances.- Participer à la stratégie digitale de l'entreprise.Le profil recherchéÉtudiant(e) en Bac +3 à Bac +5 (Marketing Digital, Web, Communication ou équivalent).Organisé(e), autonome et curieux(se).Sens de l'analyse et esprit d'équipe.Cette offre est à pourvoir en partenariat avec notre écoleBienvenue chez Digital School of Paris Crée en 1998 par Chantal Berdaa, le Groupe IEF2I Education est un des leaders français de l'enseignement supérieur spécialisé dans les métiers du digital et de l'informatique de Bac à Bac +5. Le Groupe propose aujourd'hui 20 cursus à plus de 2200 étudiants au travers de 4 campus en région parisienne et permet à ces étudiants de bénéficier d'une prise en charge de leurs études dans le cadre de programmes en apprentissage. La force du Groupe repose sur la qualité pédagogique de ses formations, la mise à disposition d'outils digitaux et innovants d'apprentissage ainsi que sur la force de son réseau de plus de 3000 entreprises partenaires assurant des taux d'insertion professionnelle très élevés.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80624148.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "« school » dans le nom de l'employeur",
+      "phrases d'école : notre ecole, entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-04acaa367b715d2979981182354b8ae09d9e1bbf3df445fbd8dec738be32cc7e": {
+    "id": "apify-hellowork-04acaa367b715d2979981182354b8ae09d9e1bbf3df445fbd8dec738be32cc7e",
+    "source": "HelloWork (Apify)",
+    "titre": "Secrétaire Medicale en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.Notre école, SBE ACADEMY recherche activement pour le compte de l'un de ses clients qui est un cabinet mdeciale, un.e Secrétaire Médical (H/F) en alternance pour une durée de 14 mois dans le but de suivre en parallèle une formation en Secrétariat Médical:Missions :Accueil administratif des patientsCréation, mise à jour et archivage des dossiers patients (papier et informatisés)Gestion des admissionsGestion des courriersEchanges avec différents interlocuteurs, internes à la clinique (patients, direction, soignants)Classement, numérisation et respect des procédures d'archivageLe profil recherchéVous êtes titulaire d'un CAP/BEP et avez une expérience significative sur un poste similaireVos qualités:Aisance dans la communication avec différents interlocuteurs.Discrétion absolue et sens du secret médicalMaîtrise de soiEmpathie et respect de la personneCapacité d'écouteRigueur et organisationBienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80622871.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : notre ecole, entreprises partenaires, admission"
+    ]
+  },
+  "apify-hellowork-053cda29207fc301fc3ddf1867d6f9c7b2c32947b1674c3cd37c6b0f1295a63b": {
+    "id": "apify-hellowork-053cda29207fc301fc3ddf1867d6f9c7b2c32947b1674c3cd37c6b0f1295a63b",
+    "source": "HelloWork (Apify)",
+    "titre": "Assistant Administratif en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'Institut F2I, école du groupe IEF2I Education recherche activement pour le compte de l'un de ses partenaires dans le domaine de l'immobilier , un profil Assistant administratif (H/F) en apprentissage.Sous la supervision de votre maitre d'apprentissage, vos missions principales seront les suivantes :- Assister dans la gestion des appels téléphoniques, des e-mails et du courrier- Contribuer à la tenue à jour de la documentation administrative et des dossiers clients- Aider à la préparation de rapports, de présentations et de documents divers- Participer à la coordination des rendez-vousConditions de l'offre :- Formation pratique au sein d'une équipe expérimentée- Possibilité d'acquérir une expérience polyvalente dans le domaine administratif- Accompagnement personnalisé tout au long de votre apprentissage- Rémunération conforme aux dispositions légales en vigueur pour les contrats d'apprentissageLe profil recherchéProfil:Dynamique, enthousiaste et doté(e) d'un excellent sens du relationnel, vous aimez le contact client et avez le sens du service.Vous êtes organisé(e), rigoureux(se) et avez le sens des responsabilités.La maîtrise des outils informatiques et une bonne aisance en communication orale sont indispensables pour ce poste.Attention : Cette offre est en partenariat exclusif avec notre partenaire. Dans le cadre de votre inscription au sein de l'une de nos écoles, aucun frais d'inscription ou de dossiers ne vous seront demandés.Lieu du poste : En présentielBienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80623967.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-9b7a963b541c7702171450bcfdd79e1d83acb8e3e714d0d9c057872535829768": {
+    "id": "apify-hellowork-9b7a963b541c7702171450bcfdd79e1d83acb8e3e714d0d9c057872535829768",
+    "source": "HelloWork (Apify)",
+    "titre": "Vendeur en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Paris - 75",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Paris 11, qui propose depuis plus de 20 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat de professionnalisation. Tous les diplômes proposés par L'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau II et de niveau I. S'appuyant sur un important réseau d'entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise !magasin de téléphonie recrute un vendeur en alternance avec de l'experience pour un poste basé dans le 92.Le profil recherchéplusieurs expériences requise dans la vente Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Paris 11, qui propose depuis plus de 20 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat de professionnalisation.Tous les diplômes proposés par L'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau II et de niveau I. S'appuyant sur un important réseau d'entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise !",
+    "url": "https://www.hellowork.com/fr-fr/emplois/79393756.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-896d431a3946566997c9a4ea9a2e537fcad8c022efdc97f1b8bff05a7e42d9e5": {
+    "id": "apify-hellowork-896d431a3946566997c9a4ea9a2e537fcad8c022efdc97f1b8bff05a7e42d9e5",
+    "source": "HelloWork (Apify)",
+    "titre": "Conseiller de Vente en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.URGENT - 10 POSTES À POURVOIR EN ALTERNANCE ! Dans le cadre de son partenariat avec IEF2I Éducation, la Maison Figaret recrute 10 Conseillers(ères) de Vente en alternance pour intégrer ses différentes boutiques en Île-de-France.Vous souhaitez évoluer au sein d'une marque emblématique du prêt-à-porter français et développer vos compétences commerciales dans un environnement haut de gamme ? Rejoignez dès maintenant l'aventure Figaret et bénéficiez d'un accompagnement vers l'obtention de votre diplôme.- Le conseil et la vente à la clientèle dans le but d'optimiser le chiffre d'affaires du point de vente ;- Un service de qualité auprès d'une clientèle haut de gamme ;- La fidélisation de la clientèle ;- Le respect de l'identité visuelle de la marque (merchandising) ;- La participation active à la vie du point de vente : réception et contrôle des marchandises, encaissement, mise en place des opérations commerciales, suivi des indicateurs de vente...Le profil recherchéProfil recherché :Vous êtes inscrit(e) ou futur(e) inscrit(e) en BTS MCO au sein d'IEF2I Éducation.Doté(e) d'une excellente présentation et d'un bon relationnel, vous aimez le contact client, le conseil et la vente. Souriant(e), dynamique et motivé(e), vous souhaitez évoluer dans l'univers du prêt-à-porter haut de gamme.La maîtrise de l'anglais est un atout apprécié.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80626455.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-e2fe1312cdd9c5198a08b2fcde92331a4b5018d1bfdf0d20cb3495716a728ebe": {
+    "id": "apify-hellowork-e2fe1312cdd9c5198a08b2fcde92331a4b5018d1bfdf0d20cb3495716a728ebe",
+    "source": "HelloWork (Apify)",
+    "titre": "Chef de Projet Digital - en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.Vous êtes passionné(e) par le numérique et la gestion de projets ? Vous cherchez à être un acteur clé dans le pilotage de projets innovants ? Nous recherchons un(e) Chef de projet digital talentueux(se) pour rejoindre notre équipe et contribuer à notre transformation numérique.Vos missions principales :Gérer et coordonner des projets digitaux (sites web, applications, campagnes digitales).Piloter les phases de conception, de développement et de mise en production en collaboration avec les équipes techniques, marketing et design.Élaborer des plannings et suivre les budgets alloués.Garantir la qualité des livrables et le respect des deadlines.Réaliser une veille technologique pour intégrer les meilleures pratiques et innovations.Le profil recherchéProfil recherché :Formation Bac +3 à Bac +5 en digital, communication, marketing, ou équivalent.Expérience (stage ou emploi) dans la gestion de projets digitaux.Excellentes compétences organisationnelles et relationnelles.Connaissance des outils de gestion de projet (ex : Trello, Asana, Jira).Esprit analytique et capacité à résoudre les problèmes.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/79393816.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-bec3c6249b2c1dbddefcf1ad8a6aec6d38fbc67ef322f0e43731cb6dd81b15fb": {
+    "id": "apify-hellowork-bec3c6249b2c1dbddefcf1ad8a6aec6d38fbc67ef322f0e43731cb6dd81b15fb",
+    "source": "HelloWork (Apify)",
+    "titre": "BTS Ndrc - Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Île-de-France",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.- Prospecter de nouveaux clients via téléphone, email et réseaux sociaux.- Analyser les besoins des clients et construire un argumentaire commercial.- Créer, suivre et relancer les devis, commandes et dossiers clients.- Participer à l'animation commerciale : reporting, tableaux de bord, promotions.- Assurer un suivi client de qualité pour garantir leur satisfaction.Le profil recherché- Titulaire d'un BAC- Vous souhaitez préparer un BTS NDRC.- Aisance relationnelle, dynamisme et goût du challenge.- Sens de l'écoute et capacité à convaincre.- Organisation, autonomie et esprit d'équipe.- Maîtrise des outils numériques et des réseaux sociaux.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers. Mais aussi...- Participation au frais de transport- Mutuelle",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80615423.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": "bac+3",
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires",
+      "titre de type formation : bts"
+    ]
+  },
+  "apify-hellowork-7791c7c5b5136c35285a620ac07afe45af19a3f64acbe088b31cea753a7db722": {
+    "id": "apify-hellowork-7791c7c5b5136c35285a620ac07afe45af19a3f64acbe088b31cea753a7db722",
+    "source": "HelloWork (Apify)",
+    "titre": "Data Analyst - BTS Sio - Alternance H/F",
+    "entreprise": "IMC Alternance",
+    "description_entreprise": "",
+    "ville": "92400 Courbevoie",
+    "description": "Détail du posteData Analyst - BTS SIO (F/H) - Alternance Localisation : Courbevoie (92) - Coeur Défense Formation visée : BTS Services Informatiques aux Organisations (SIO) Contrat : Alternance - Rentrée 2026Tu souhaites développer tes compétences en analyse de données, business intelligence et digitalisation au sein d'un grand groupe innovant ?L'IMC Alternance par Randstad recrute un(e) alternant(e) Data Analyst pour son entreprise partenaire Orange, acteur majeur des télécommunications et de la transformation numérique. À propos de notre entreprise partenaire :Orange accompagne les entreprises dans leur transformation digitale en développant des solutions innovantes autour des télécommunications, de la data, du cloud, de l'intelligence artificielle et de la cybersécurité.En rejoignant cette entreprise, tu évolueras dans un environnement collaboratif où l'innovation, l'analyse de données et l'amélioration continue sont au coeur des projets. Vos missions principales : Analyse de données & Business Intelligence- Concevoir et suivre des indicateurs de performance liés à la digitalisation des services- Analyser les données afin d'identifier des axes d'amélioration- Exploiter des outils de Business Intelligence tels que Power BI, Qlik Sense et Google Analytics- Participer à l'amélioration de la qualité des données Digitalisation & amélioration continue- Contribuer aux projets de transformation digitale- Identifier les processus pouvant être automatisés ou optimisés- Réaliser des études sur les usages des équipes opérationnelles- Participer à l'amélioration des outils de pilotage Gestion de projet & collaboration- Coanimer des réunions avec les équipes métiers- Collaborer avec différents services dans une logique de travail transverse- Participer au suivi des évolutions des outils de pilotage- Contribuer à la mise en oeuvre de nouvelles fonctionnalités Développement & outils informatiques- Exploiter les bases de données pour produire des analyses pertinentes- Utiliser SQL, VBA et les outils décisionnels- Participer à la création de nouveaux tableaux de bord- Assurer la fiabilité et la cohérence des indicateursLe profil recherché👤 Profil recherché :✔ Formation : BTS Services Informatiques aux Organisations (SIO)✔ Qualités attendues :Esprit d'analyse et de synthèse Curiosité et rigueur Bon relationnel et esprit d'équipe Sens de l'organisation Force de proposition Capacité à travailler en mode projet Compétences techniques appréciées :SQL Power BI Google Analytics Qlik Sense VBA Pack Office 🎁 Pourquoi rejoindre notre entreprise partenaire ?Expérience au sein d'un grand groupe reconnu dans le secteur des télécommunications Participation à des projets innovants autour de la data et de la transformation digitale Développement de compétences en Business Intelligence et analyse de données Travail en équipe sur des projets stratégiques Environnement stimulant favorisant l'autonomie et la montée en compétences Perspectives d'évolution dans les métiers de la data et du numérique 🤝 Comment ça se passe ?Prends rendez-vous avec l'équipe IMC Alternance par RandstadDeviens admissible au sein du CFA IMC AlternanceEt fais part de ta motivation à nos chargé(e)s de relations entreprises !Si vous êtes curieux(se), passionné(e) par la data et les nouvelles technologies, rejoignez l'IMC Alternance par Randstad !L'alternance, c'est 100 % gratuit et rémunérée - N'hésite plus !📌 Référence annonce : SIO200726ORA92RN",
+    "url": "https://www.hellowork.com/fr-fr/emplois/81746493.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "phrase d'école sans ambiguïté : notre entreprise partenaire",
+      "titre de type formation : bts"
+    ]
+  },
+  "apify-hellowork-619085efa330d6978ec758e65a2211afbd65ae94af5de7b0035c96689a66989f": {
+    "id": "apify-hellowork-619085efa330d6978ec758e65a2211afbd65ae94af5de7b0035c96689a66989f",
+    "source": "HelloWork (Apify)",
+    "titre": "Chef de Rayon Adjoint - Alternance Bac +3 et 4 - 5 H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Île-de-France",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'Institut F2I , école du groupe IEF2I Education recherche activement pour le compte de l'un de ses partenaires historiques Conforama, un profil Chef de Rayon Adjoint (H/F) en apprentissage Bac +3 ou 4/5, pour une durée entre 12 et 24 mois.Vos missions :- Manager une équipe de vente.- Assurer la formation des conseillers clientèles.- Garantir l'atteinte des objectifs.- Gestion des stocks.- Déploiement du merchandising rayon.Le profil recherchéBac +2 validé.Commerçant(e) dans l'âme, la satisfaction client est au coeur de votre démarche.Votre relationnel et votre présentation sont irréprochables.Convivialité, enthousiasme, sens du service client et esprit d'équipe.Savoir partager ses idées avec persuasion et pertinence.Avoir le goût du challenge.Attention : Cette offre est en partenariat exclusif avec notre partenaire. Dans le cadre de votre inscription au sein de l'une de nos écoles, aucun frais d'inscription ou de dossiers ne vous seront demandés.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80664438.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-9fce67f15e46300a198b182555f0cb9031424850a6c9e99b149921f01d069cf0": {
+    "id": "apify-hellowork-9fce67f15e46300a198b182555f0cb9031424850a6c9e99b149921f01d069cf0",
+    "source": "HelloWork (Apify)",
+    "titre": "Commercial en Alternance - Ile de France - en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.Notre centre de formation F2I recherche activement de nombreux profils pour des postes de Commerciaux H/F en alternance Missions : Sous la coupe du technico-commercial : - Rechercher les entreprises à démarcher sur la zone géographique indiquée - Prospection physique et téléphonique - Suivi des résultats de la prospection et plan d'action à mettre en place - Etablissement des devis - Réaliser les rendez-vous commerciaux avec le tuteur Déplacement en Ile-de-France possible !!! ATTENTION CETTE OFFRE EST PROPOSEE EN COLLABORATION AVEC NOTRE ECOLE!!!Le profil recherchéDiplôme préparé : TITRE NTCProfil attendu : rigueur et organisation au quotidien dans votre travail, persévérant(e) et doté(e) de l'esprit d'équipePermis : PERMIS B souhaité (pas obligatoire)Poste à pouvoir dès la rentrée scolaireBienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80613327.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : notre ecole, entreprises partenaires, notre centre de formation"
+    ]
+  },
+  "apify-hellowork-594a28850f25a028acf797794f80020c4d3eae558a207e547390fc2721437a16": {
+    "id": "apify-hellowork-594a28850f25a028acf797794f80020c4d3eae558a207e547390fc2721437a16",
+    "source": "HelloWork (Apify)",
+    "titre": "Chef de Projet Digital - en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.Vous êtes passionné(e) par le numérique et la gestion de projets ? Vous cherchez à être un acteur clé dans le pilotage de projets innovants ? Nous recherchons un(e) Chef de projet digital talentueux(se) pour rejoindre notre équipe et contribuer à notre transformation numérique.Vos missions principales :Gérer et coordonner des projets digitaux (sites web, applications, campagnes digitales).Piloter les phases de conception, de développement et de mise en production en collaboration avec les équipes techniques, marketing et design.Élaborer des plannings et suivre les budgets alloués.Garantir la qualité des livrables et le respect des deadlines.Réaliser une veille technologique pour intégrer les meilleures pratiques et innovations.Le profil recherchéProfil recherché :Formation Bac +3 à Bac +5 en digital, communication, marketing, ou équivalent.Expérience (stage ou emploi) dans la gestion de projets digitaux.Excellentes compétences organisationnelles et relationnelles.Connaissance des outils de gestion de projet (ex : Trello, Asana, Jira).Esprit analytique et capacité à résoudre les problèmes.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80614029.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-1dc2edd012f8d3184ea5a36be91809191140dca01410c6f712383470a97c250d": {
+    "id": "apify-hellowork-1dc2edd012f8d3184ea5a36be91809191140dca01410c6f712383470a97c250d",
+    "source": "HelloWork (Apify)",
+    "titre": "Alternance - Commercial H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.Entreprise textile française reconnue pour son savoir-faire et son innovation, nous recrutons un(e) Commercial(e) en alternance pour accompagner le développement de notre activité en France et à l'international.Tes missions- Prospecter et développer un portefeuille clients.- Participer au suivi commercial et aux relances.- Préparer les offres et les devis.- Assurer un suivi de la satisfaction client.- Participer aux salons professionnels et aux actions commerciales.Le profil recherchéÉtudiant(e) de Bac +2 à Bac +5 (Marketing Digital, Web, Communication ou équivalent).Organisé(e), autonome et curieux(se).Sens de l'analyse et esprit d'équipe.Cette offre est à pourvoir en partenariat avec l'institut F2IBienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80629051.html",
+    "date_publication": "2026-12-28",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires"
+    ]
   }
 }
