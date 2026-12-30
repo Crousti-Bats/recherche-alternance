@@ -4622,5 +4622,45 @@
       "phrase d'école sans ambiguïté : est une ecole",
       "phrases d'école : entreprises partenaires"
     ]
+  },
+  "apify-hellowork-d6ad24aa69c9153d13d55f43c6894cfefdf0bc7218c1b60dde1a57b270758ccf": {
+    "id": "apify-hellowork-d6ad24aa69c9153d13d55f43c6894cfefdf0bc7218c1b60dde1a57b270758ccf",
+    "source": "HelloWork (Apify)",
+    "titre": "Assistant(e) Chef de Projet Digital en Alternance H/F",
+    "entreprise": "L'École Française",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Détail du posteAssistant(e) Chef de Projet Digital en Alternance H/F - Bachelor Bac +3 Vous préparez un Bachelor en marketing et communication et recherchez une alternance ? L'École Française, école de référence dans la formation 100 % en ligne, recherche pour le compte de son entreprise partenaire un(e) alternant(e) assistant(e) chef de projet digital en contrat d'apprentissage, pour préparer un Bachelor Responsable de Communication reconnu par l'État (RNCP36650, niveau 6). Notre partenaire souhaite développer sa stratégie marketing digital. En collaboration avec la direction et les équipes opérationnelles, vous participerez à la conception, au pilotage et au déploiement de cette stratégie. Le poste est situé à Paris. Missions :- Participer à la conception de la stratégie marketing digital de l'entreprise- Contribuer au pilotage et au déploiement des actions marketing digital- Développer la visibilité de la marque- Contribuer à la génération de nouveaux prospects et à l'augmentation du nombre d'adhésions- Participer à la fidélisation de la clientèleProfil recherché :- Titulaire d'un Bac +2 validé- Âgé(e) de 18 à 29 ans*- À l'aise avec la formation 100 % en ligne Ce format professionnalisant vous intéresse ? Préparez votre Bachelor Responsable de Communication (Bac +3) en apprentissage avec L'École Française. Postulez dès maintenant ! La formation est prise en charge à 100 % par l'entreprise. Aucun frais n'est demandé aux candidats. Rémunération de 783,90 € à 1 823,03 € / mois selon niveau d'études et âge. *Pour les plus de 29 ans, seuls une reconnaissance RQTH ou le statut de sportif de haut niveau permettent de conclure un contrat d'apprentissage. #EF-marketing-paris",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86878039.html",
+    "date_publication": "2026-12-29",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": "bac+3",
+    "raisons_ecole": [
+      "« ecole » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : son entreprise partenaire"
+    ]
+  },
+  "apify-hellowork-bc233fd1057035138082a6885a87ba8225a7189a79b26ef261de655f0d124c6d": {
+    "id": "apify-hellowork-bc233fd1057035138082a6885a87ba8225a7189a79b26ef261de655f0d124c6d",
+    "source": "HelloWork (Apify)",
+    "titre": "Chef(fe) de Projet Marketing Digital en Alternance H/F",
+    "entreprise": "L'École Française",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Détail du posteChef(fe) de Projet Marketing Digital et Acquisition en Alternance H/F - Bachelor Bac +3 Vous préparez un Bachelor en marketing digital et recherchez une alternance ? L'École Française, école de référence dans la formation 100 % en ligne, recherche pour le compte de son entreprise partenaire un(e) alternant(e) chef(fe) de projet marketing digital et acquisition en contrat d'apprentissage, pour préparer un Bachelor Marketing Digital reconnu par l'État (RNCP40866, niveau 6). Notre partenaire s'adresse à une clientèle professionnelle et souhaite développer son acquisition digitale, sa présence sur les réseaux sociaux et ses supports digitaux. Le poste est situé à Paris. Missions :Acquisition digitale et Social Ads - Concevoir, mettre en place et optimiser les campagnes Meta Ads (Facebook, Instagram) et LinkedIn Ads- Définir les audiences, les ciblages et les stratégies d'acquisition, et suivre les budgets publicitaires- Mettre en place des campagnes de retargeting et d'A/B testing- Développer la génération de leads qualifiés et optimiser les parcours de conversion et les landing pagesData et analyse des performances - Analyser les performances des campagnes et des canaux digitaux- Exploiter Google Analytics 4, Google Tag Manager, Meta Pixel et Google Search Console- Mettre en place des tableaux de bord et suivre les KPI (CTR, CPC, CPL, CPA, ROAS, taux de conversion)- Identifier les leviers d'amélioration et proposer des optimisationsCommunity management et création graphique - Élaborer et piloter le calendrier éditorial- Concevoir des contenus et supports graphiques pour Instagram, Facebook et LinkedIn (publications, stories, carrousels, visuels publicitaires)- Créer et monter des contenus vidéo courts- Animer les communautés et assurer une veille créative, digitale et concurrentielleGestion de projets digitaux et suivi commercial - Piloter les projets marketing de leur conception à leur déploiement- Participer à l'optimisation du site internet, des landing pages et des campagnes emailing- Participer au suivi des prospects et des opportunités commerciales dans le CRMProfil recherché :- Titulaire d'un Bac +2 validé- Âgé(e) de 18 à 29 ans*- À l'aise avec la formation 100 % en ligne Ce format professionnalisant vous intéresse ? Préparez votre Bachelor Marketing Digital (Bac +3) en apprentissage avec L'École Française. Postulez dès maintenant ! La formation est prise en charge à 100 % par l'entreprise. Aucun frais n'est demandé aux candidats. Rémunération de 783,90 € à 1 823,03 € / mois selon niveau d'études et âge. *Pour les plus de 29 ans, seuls une reconnaissance RQTH ou le statut de sportif de haut niveau permettent de conclure un contrat d'apprentissage. #EF-marketing-paris",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86878038.html",
+    "date_publication": "2026-12-29",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": "bac+3",
+    "raisons_ecole": [
+      "« ecole » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : son entreprise partenaire"
+    ]
   }
 }
