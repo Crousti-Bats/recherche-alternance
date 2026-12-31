@@ -507,5 +507,34 @@
     "alerte_ecole": [],
     "trouvee_le": "2026-12-30",
     "statut": "nouvelle"
+  },
+  "apify-indeed-aa20d9e329068d7c": {
+    "id": "apify-indeed-aa20d9e329068d7c",
+    "source": "Indeed (Apify)",
+    "titre": "ALTERNANCE – BAC+5 - Ingénieure/Ingénieur Cybersécurité F/H 2026-188449",
+    "entreprise": "EDF",
+    "description_entreprise": "",
+    "ville": "Marseille",
+    "description": "Mise en ligne le 2026-12-30 Type de contrat : Alternance Niveau de formation : BAC +4 / BAC +5 Expérience : Débutant Spécialité(s) : Sécurité Pays / Région : France / Provence-Cote d'Azur Département : Bouches du Rhône (13) Ville : MARSEILLE Description de l'offre Exprimez votre potentiel au sein d’un groupe engagé pour un avenir durable. Chez EDF, chaque énergie compte. En rejoignant notre entreprise, vous intégrez un collectif où chacun peut apprendre, contribuer et grandir. Au sein de la Division Ingénierie du Parc nucléaire et De l'Environnement (DIPDE), vous rejoignez une équipe engagée et solidaire. Un tuteur vous accompagnera tout au long de votre alternance d’une durée de 24 à 36 mois. L’alternance se déroule à Marseille, avec un démarrage prévu en septembre 2027. Présentation de la DIPDE Au sein d’un Centre de Compétences en Cybersécurité, vous contribuerez à la cybersurveillance des systèmes de contrôle commande et d’informatique industrielle du parc nucléaire français. Dans ce cadre, vos principales missions seront les suivantes : Participer au maintien et amélioration du socle technique de cybersurveillance : scripts de collecte, corrélation et archivage des évènements, gestion de l'infrastructure nationale, ... Contribuer à définir de scenarios de corrélation et amélioration continue des scenarios existants Monter progressivement en compétences sur l'analyse des journaux et recommandations en support à l’exploitant des centrales en cas de suspicion d’incident Contribuer aux activités de réponse aux incidents de sécurité Mon job dans l'ingénierie nucléaire : Ingénieur d'études 2026-188449 / ALT2027 Profil souhaité Le profil que nous recherchons : Vous préparez, dès la rentrée 2027, un diplôme Bac+5 en cybersécurité, en école d’ingénieurs ou en Master ? Vous êtes curieux(se), passionné(e) par les enjeux de cybersécurité et souhaitez développer vos compétences dans un environnement technique stimulant ? Vous disposez idéalement : D'un intérêt marqué pour les méthodes d’attaque et les dispositifs de protection des systèmes informatiques ; De connaissances en programmation et en infrastructures informatiques ; De bonnes capacités d’analyse, de synthèse et de rédaction. Vos atouts pour réussir cette alternance : Votre autonomie et votre rigueur ; Votre curiosité et votre esprit critique ; Votre capacité à prendre des initiatives et à proposer des solutions ; Votre ouverture d’esprit et votre goût du travail en équipe. Ce poste vous intéresse ? Alors envoyez vite votre candidature en déposant votre CV, lettre de motivation ainsi que vos relevés de notes des deux dernières années ! Diversité et inclusion La diversité alimente notre performance. Dans le Groupe EDF, accueillir des personnes en situation de handicap fait partie de notre ADN. Notre objectif est d’ouvrir nos portes à toutes les compétences, toutes les énergies et toutes les personnalités sans exclusion. Si vous êtes en situation de handicap, n’hésitez pas à nous en parler dès votre candidature, nous y sommes sensibles. Pourquoi nous rejoindre ? Une expérience professionnalisante, un accompagnement réel, des missions utiles et des perspectives d’avenir dans une entreprise leader mondial de l’énergie décarbonée. En 2025, 92,4% des alternants et stagiaires ont recommandé le Groupe EDF (source enquête Happy Trainees 2025). Rémunération et avantages Votre rémunération sera comprise entre 853,81 euros/mois et 1 897,35 euros/mois conformément à la règlementation en vigueur pour l’apprentissage et sera complétée d’avantages du Groupe EDF (Tarif subventionné pour la restauration d’entreprise, prise en charge d’une partie des frais de transport, aide au logement sous conditions, accès aux activités sociales de l’entreprise, couverture santé, intéressement…) Après une phase d’intégration, des modalités de télétravail pourront être envisagées selon les besoins du service, l’autonomie acquise et l’organisation locale de l’équipe et de la Direction. Témoignage des Stagiaires & Alternants de la DIPDE Processus de recrutement Après étude de votre candidature, si celle-ci est présélectionnée, nous vous proposerons un premier entretien téléphonique. Si cette étape est concluante, vous rencontrerez ensuite le manager et le responsable RH du site. Epanouissez-vous au sein d’un Groupe qui révèle les talents : une aventure qui commence maintenant ! Rejoignez-nous ! Qui sommes-nous ? Vous souhaitez contribuer à un avenir énergétique responsable et bas carbone ? Vous recherchez des missions challengeantes dans une ambiance de travail agréable ? Rejoignez plus de 171 000 collaboratrices et collaborateurs dans les nombreux métiers du groupe EDF. Avec ses équipes (2500 personnes) basées à Marseille, Lyon et déployées sur 11 sites nucléaires, la Division de l'Ingénierie du Parc et de l'Environnement (DIPDE) conçoit et réalise l'ensemble des modifications destinées à optimiser la performance des centrales et à prolonger leur exploitation. Au cœur des enjeux de l'énergie de demain, elle assure également la maintenance du génie civil et le pilotage de l'expertise environnementale.",
+    "url": "https://fr.indeed.com/viewjob?jk=aa20d9e329068d7c",
+    "date_publication": "2026-12-30",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Temps plein, Alternance",
+    "niveau": null,
+    "score": 14,
+    "mots_trouves": [
+      "securite",
+      "cybersecurite",
+      "systeme",
+      "infrastructure",
+      "exploitation",
+      "début 2027"
+    ],
+    "note": 4.7,
+    "alerte_ecole": [],
+    "trouvee_le": "2026-12-31",
+    "statut": "nouvelle"
   }
 }
