@@ -5722,5 +5722,348 @@
       "phrases d'école : entreprises partenaires, inscription, admission",
       "titre de type formation : bts"
     ]
+  },
+  "apify-linkedin-4500486709": {
+    "id": "apify-linkedin-4500486709",
+    "source": "LinkedIn (Apify)",
+    "titre": "Alternance - Architecte Outils & Automatisations H/F",
+    "entreprise": "OpenClassrooms",
+    "description_entreprise": "",
+    "ville": "Versailles, Île-de-France, France",
+    "description": "Description Du PosteBienvenue ! Cette opportunité fait partie d’un programme d'alternance proposé par OpenClassrooms.Elle s’adresse exclusivement aux candidats souhaitant suivre une formation en alternance avec OpenClassrooms. Seules les candidatures correspondant à ce critère pourront être étudiées.Qu’est-ce qu’un programme d'alternance ?C’est un parcours qui vous permet d’apprendre via une formation dédiée tout en travaillant au sein d'un employeur et en percevant une rémunération. Une façon intelligente et rapide de lancer votre carrière. Des milliers de personnes l’ont déjà fait avec nous... à vous de jouer !Comment postuler à ce poste ?Étape 1 : Inscrivez-vous gratuitement à la formation adaptée à ce poste.Étape 2 : Une fois votre éligibilité confirmée, postulez directement depuis votre espace étudiant.Rejoignez IXORA en Alternance !100 % en ligne. 100 % gratuit.Profil recherchéIxora Conseil, cabinet de recrutement par approche directe, accompagne les entreprises dans l'identification, l'évaluation et l'intégration de leurs futurs talents. Nous recrutons pour le compte d'une société spécialisée dans les énergies renouvelables, un(e) Informaticien(ne) en alternance. Dans le cadre de l'optimisation de ses processus internes, la structure recherche un profil technique polyvalent, capable de maintenir et faire évoluer son environnement d'outils numériques.Le posteDirectement rattaché(e) au Gérant, vous prenez en charge le maintien et le développement des outils informatiques de la société. Interlocuteur(trice) technique de référence, vous contribuez à fluidifier les processus internes et à améliorer l'expérience des collaborateurs au quotidien.Vos missionsGestion des outils : paramétrage, maintenance et amélioration de l'écosystème Zoho, Google Workspace, Trello, Airtable et Fillout.Automatisations : interconnexion des outils entre eux et mise en place d'automatisations via des solutions low/no-code (Zoho Creator, Make, Zapier), ainsi que la maintenance des automatisations existantes.Google Sheets : conception et gestion de feuilles de calcul complexes à destination des équipes internes.Intégration informatique : mise en oeuvre de la procédure d'onboarding informatique des nouveaux collaborateurs.Web et SEO : maintenance, mise à jour et amélioration des 2 sites internet de la société, en collaboration avec le marketing, et optimisation de leur référencement naturel.",
+    "url": "https://fr.linkedin.com/jobs/view/alternance-architecte-outils-amp-automatisations-h-f-at-openclassrooms-4500486709",
+    "date_publication": "2026-12-31",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Internship",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : openclassrooms"
+    ]
+  },
+  "apify-hellowork-722c39dda5fc85f1ae63e2bc09839cc88aa91c96316f83d9db969abe797f0252": {
+    "id": "apify-hellowork-722c39dda5fc85f1ae63e2bc09839cc88aa91c96316f83d9db969abe797f0252",
+    "source": "HelloWork (Apify)",
+    "titre": "Business Developper - Commercial en Alternance - Bac +2 H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Île-de-France",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'Institut F2I recherche pour son entreprise partenaire spécialisé dans le courtage de tarif d'énergie un Business Developper (H/F) en Alternance. En tant que Commercial, vous serez responsable de la gestion des clients existants et du développement de nouveaux clients. Vous travaillerez en étroite collaboration avec l'équipe de direction pour atteindre les objectifs de vente de l'entreprise.Responsabilités: - Gérer et développer un portefeuille de clients existants - Prospection téléphonique - Mise en place de partenariat - Organisation, mise en place et participation a des évènementsLe profil recherchéExigences:- Expérience préalable en tant que Commercial ou dans un poste similaire- Excellentes compétences en communication et en négociation- Capacité à travailler de manière autonome et à atteindre les objectifs fixés- Bac +2 ValidéBienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86058155.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : son entreprise partenaire",
+      "phrases d'école : entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-b1a58b1a56cdf40257a4875f6095fde77e0681f49c08ad13ec58cc16782aa576": {
+    "id": "apify-hellowork-b1a58b1a56cdf40257a4875f6095fde77e0681f49c08ad13ec58cc16782aa576",
+    "source": "HelloWork (Apify)",
+    "titre": "Alternance-Vendeur en Mode et Beauté H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.Voici le profil recherché :- Titulaire du CAP OU BEP (ou en voie d'obtention), vous avez pour ambition d'intégrer un TP Omnicanale en alternance au mois de Janvier 2027- Vous avez un intérêt certain pour le commerce- Vous êtes doté(e) d'une véritable âme commerciale- Vous aimez le challengeCette offre est à pourvoir exclusivement via notre école. Ni frais d'inscription, ni frais de scolarité ne vous seront demandés dans le cadre d'une inscription en mode alternance.Le profil recherchéVoici le profil recherché :Titulaire du CAP OU BEP (ou en voie d'obtention), vous avez pour ambition d'intégrer un TP omnicanale Mode et Beauté en alternanceVous avez un intérêt certain pour le commerceVous êtes doté(e) d'une véritable âme commercialeVous aimez le challenge Cette offre est à pourvoir exclusivement via notre école. Ni frais d'inscription, ni frais de scolarité ne vous seront demandés dans le cadre d'une inscription en mode alternance.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86054506.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : notre ecole, entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-3c7cacf0640e69ac3e9af73585ef584b06dfebd0463ea70b9177dcfe7a43372c": {
+    "id": "apify-hellowork-3c7cacf0640e69ac3e9af73585ef584b06dfebd0463ea70b9177dcfe7a43372c",
+    "source": "HelloWork (Apify)",
+    "titre": "Community Manager en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Île-de-France",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.- Réaliser des supports de communication (photos, flyers, posts).- Gérer la diffusion de contenus sur les réseaux sociaux.- Participer à la préparation d'opérations promotionnelles ou évènementielles.- Aider à suivre les performances des actions de communication.- Assurer une veille créative et concurrentielle.Le profil recherchéTitulaire du BACSens esthétique, créativité.Aisance rédactionnelle.Curiosité pour les tendances marketing et digitales.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/83925513.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": "bac+3",
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-331c31dfda77136f94831f21312a1b685eaba056752a2b6f2a5738fce4975df3": {
+    "id": "apify-hellowork-331c31dfda77136f94831f21312a1b685eaba056752a2b6f2a5738fce4975df3",
+    "source": "HelloWork (Apify)",
+    "titre": "Vendeur - Euse en Alternance - Ile de France H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.Notre école recherche activement pour le compte de l'un de ses clients, un(e) VENDEUR(SE) (H/F) en alternance, dans le but de suivre en parallèle un BTS MCO au sein de notre établissement. Attention : Cette offre est proposée exclusivement en partenariat avec notre école. Dans le cadre d'un BTS MCO en alternance par le biais du contrat d'apprentissage, nos nombreux clients toutes spécialités confondues (sport, restauration, luxe etc.) recherche un(e) vendeur(se) conseil. - Accueil de la clientèle - Conseil auprès de la clientèle - Vente additionnelle - Fidélisation - Encaissement - Gestion des stocks - Tenue du magasin. ATTENTION CETTE OFFRE EST PROPOSEE EN COLLABORATION AVEC NOTRE ECOLE !!!Le profil recherchéProfil recherché :Vous êtes titulaire d'un baccalauréat.Vous êtes dynamique, très bon relationnel, autonome, organisé(e) et à l'écoute, vous avez le sens du relationnel, n'hésitez pas à postuler !Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/76269753.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : notre ecole, entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-4699954bbf983002455cb3d2f2da2f9405b9208c24e91edd815af627732b5745": {
+    "id": "apify-hellowork-4699954bbf983002455cb3d2f2da2f9405b9208c24e91edd815af627732b5745",
+    "source": "HelloWork (Apify)",
+    "titre": "Business Developer en Alternance - Ile de France H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Île-de-France",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 20 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentisssage. Tous les diplômes proposés par L'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau II et de niveau I. S'appuyant sur un important réseau d'entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise !L'Institut Européen F2I, recherche activement pour l'un de ses comptes partenaires, un(e) Intégrateur Web en région parisienne/Paris (H/F) et ce dans le cadre d'un contrat d'Apprentissage de 15 à 24 mois.Vos principales missions seront :- Rechercher activement de nouvelles opportunités sur des comptes inactifs et prospects- Prospecter et développer les comptes clients- Préparer, effectuer, et suivre les rendez-vous clients- Présenter les propositions commerciales et vendre des solutions adaptées dans le respect de la stratégie et des objectifs fixés par l'entreprise- Définir et suivre les indicateurs de performances- Constituer les dossiers d'appels d'offres (préparation, soutenance, finalisation de la vente- Assurer le déploiement des offres de formation (marketing de l'offre, animation de projet, participation à des événementsATTENTION CETTE OFFRE EST UNIQUEMENT EN COLLABORATION AVEC NOTRE ECOLELe profil recherchéProfil recherché : Première expérience significative réussie dans la vente de services en B to B Forte appétence pour la « chasse » - esprit de conquête - ténacité Maîtrise des techniques de vente B to B - capacité à négocier Très bon relationnel - facilité à créer du lien avec les clients Cette offre est à pourvoir exclusivement via notre école. Ni frais d'inscription, ni frais de scolarité ne vous seront demandés dans le cadre d'une inscription en mode alternance.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 20 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentisssage.Tous les diplômes proposés par L'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau II et de niveau I.S'appuyant sur un important réseau d'entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise !",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80798236.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : notre ecole, entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-a9d4f94fb012046233aee3ebd099d4f9effb10d598eb702bad1a4c224106bf7a": {
+    "id": "apify-hellowork-a9d4f94fb012046233aee3ebd099d4f9effb10d598eb702bad1a4c224106bf7a",
+    "source": "HelloWork (Apify)",
+    "titre": "BTS Ndrc - Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Île-de-France",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.- Prospecter de nouveaux clients via téléphone, email et réseaux sociaux.- Analyser les besoins des clients et construire un argumentaire commercial.- Créer, suivre et relancer les devis, commandes et dossiers clients.- Participer à l'animation commerciale : reporting, tableaux de bord, promotions.- Assurer un suivi client de qualité pour garantir leur satisfaction.Le profil recherché- Titulaire d'un BAC- Vous souhaitez préparer un BTS NDRC.- Aisance relationnelle, dynamisme et goût du challenge.- Sens de l'écoute et capacité à convaincre.- Organisation, autonomie et esprit d'équipe.- Maîtrise des outils numériques et des réseaux sociaux.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.Mais aussi...- Participation au frais de transport- Mutuelle",
+    "url": "https://www.hellowork.com/fr-fr/emplois/75089939.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": "bac+3",
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires",
+      "titre de type formation : bts"
+    ]
+  },
+  "apify-hellowork-593e8be6115faf59fe967cf7c77575a320c132610ce844f551d5b0f8950089fb": {
+    "id": "apify-hellowork-593e8be6115faf59fe967cf7c77575a320c132610ce844f551d5b0f8950089fb",
+    "source": "HelloWork (Apify)",
+    "titre": "Alternance-Vendeur en Mode et Beauté H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.Alternance - Vendeur Mode et Beauté (H/F)L'Institut Européen F2I, recherche activement pour l'une de ses entreprises partenaires, un showroom situé à Paris, un profil de vendeur (H/F) et ce dans le cadre d'un contrat d'Apprentissage de 24 mois afin de préparer un BTS Management Commercial Opérationnel.Vos missions seront les suivantes :- Mettre en place les actions commerciales ciblées (soldes, braderie...)- Mettre en place des enquêtes de satisfactions auprès des clients- Gérer les stocks, les commandes ainsi que les livraisons- Accueillir, conseiller et fidéliser la clientèleLe profil recherchéVoici le profil recherché :Titulaire du CAP OU BEP (ou en voie d'obtention), vous avez pour ambition d'intégrer un TP omnicanale Mode et Beauté en alternance Vous avez un intérêt certain pour le commerceVous êtes doté(e) d'une véritable âme commercialeVous aimez le challenge Cette offre est à pourvoir exclusivement via notre école. Ni frais d'inscription, ni frais de scolarité ne vous seront demandés dans le cadre d'une inscription en mode alternance.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86053923.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : notre ecole, entreprises partenaires, inscription"
+    ]
+  },
+  "apify-hellowork-cd5a1b13dd0f8a1ae240d8719c8ce921696eea12fc7f50aff3720e46880ac859": {
+    "id": "apify-hellowork-cd5a1b13dd0f8a1ae240d8719c8ce921696eea12fc7f50aff3720e46880ac859",
+    "source": "HelloWork (Apify)",
+    "titre": "Alternance - Apprenti Technicien Support - BTS Sio H/F",
+    "entreprise": "AURLOM",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteAvec plus de 3 000 étudiants attendus à la rentrée dans nos 10 campus de Paris, Boulogne, Nice et Lille avec plus de 1 500 entreprises partenaires, Aurlom BTS+ s'est affirmé au fil des années comme le premier et le plus grand BTS de France.- Premier, par le nombre d'étudiants accueillis en initial comme en alternance : plus de 4 000 étudiants feront leur rentrée à Aurlom.- Premier, par le nombre de filières proposées : en 2026, Aurlom proposera pas moins de 30 filières de BTS dans des domaines aussi variés que le commerce, le management, la comptabilité, la gestion, le droit, l'informatique, la cybersécurité, les services à la personne ou encore dans le domaine de la santé.- Premier, par les résultats obtenus à l'examen national du BTS et aux concours d'admission des écoles et universités qui recrutent à Bac +2 dans le cadre d'une poursuite d'études au niveau Bac +3 et plus.- Premier enfin, par les moyens exceptionnels mis au service des étudiants : les meilleurs professeurs de France, un bureau des stages et de l'alternance qui accompagne les étudiants dans leur recherche (aide au CV, mises en relation avec les entreprises et les recruteurs, forums de recrutement, préparation aux entretiens d'embauche...) et la possibilité de préparer simultanément l'examen national du BTS et les concours d'entrée des meilleures écoles et universités dans le cadre d'une poursuite d'études en Licence 3 ou en Bachelor.Cette opportunité s'adresse aux étudiants(e) souhaitant préparer un BTS SIO à la rentrée 2025 à l'école Aurlom.Vous devrez être impérativement étudiant en BTS SIO au sein d'Aurlom BTS+ à partir de la rentrée prochaine.Vos missions :- Participation au déploiement et à la mise à jour des logiciels et des matériels informatiques- Gestion, installation et maintenance du matériel informatique (postes informatiques et périphériques)- Création et suivi des comptes utilisateurs (Active Directory et messagerie)- Gestion, installation et maintenance des logiciels- Sensibilisation des utilisateurs sur la sécurité informatique- Gestion des imprimantes / copieurs réseaux et locaux- Gestion de la téléphonie sur IP et maintenance des installationsLe profil recherchéBaccalauréat requis ou en cours. Vous êtes intéressé par les nouvelles technologies.Vous êtes reconnu pour votre rigueur, votre organisation et votre méthodologie.Vous savez travailler en équipe.Vous êtes force de proposition et proactif.Bienvenue chez AURLOMAvec plus de 3 000 étudiants attendus à la rentrée dans nos 10 campus de Paris, Boulogne, Nice et Lille avec plus de 1 500 entreprises partenaires, Aurlom BTS+ s'est affirmé au fil des années comme le premier et le plus grand BTS de France.- Premier, par le nombre d'étudiants accueillis en initial comme en alternance : plus de 4 000 étudiants feront leur rentrée à Aurlom.- Premier, par le nombre de filières proposées : en 2026, Aurlom proposera pas moins de 30 filières de BTS dans des domaines aussi variés que le commerce, le management, la comptabilité, la gestion, le droit, l'informatique, la cybersécurité, les services à la personne ou encore dans le domaine de la santé.- Premier, par les résultats obtenus à l'examen national du BTS et aux concours d'admission des écoles et universités qui recrutent à Bac +2 dans le cadre d'une poursuite d'études au niveau Bac +3 et plus.- Premier enfin, par les moyens exceptionnels mis au service des étudiants : les meilleurs professeurs de France, un bureau des stages et de l'alternance qui accompagne les étudiants dans leur recherche (aide au CV, mises en relation avec les entreprises et les recruteurs, forums de recrutement, préparation aux entretiens d'embauche...) et la possibilité de préparer simultanément l'examen national du BTS et les concours d'entrée des meilleures écoles et universités dans le cadre d'une poursuite d'études en Licence 3 ou en Bachelor.Mais aussi...- Scolarité gratuite : Les frais de scolarité sont pris en charge par nos partenaires.- Avantages salariés : Bénéficiez d'avantages pratiques comme les titres de transport et les tickets restaurant pendant votre alternance.- Inscription gratuite : Chez Aurlom, les frais d'inscription sont gratuits.Si vous êtes prêt(e) à relever ce défi et à vous investir dans un métier passionnant, envoyez-nous votre candidature dès maintenant !",
+    "url": "https://www.hellowork.com/fr-fr/emplois/82847414.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : aurlom",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : entreprises partenaires, inscription, admission",
+      "titre de type formation : bts"
+    ]
+  },
+  "apify-hellowork-8eb72fe767fea0fec40fcc86cc7d8b279cd1795bc1c0a0517aef3fd24e94b6cc": {
+    "id": "apify-hellowork-8eb72fe767fea0fec40fcc86cc7d8b279cd1795bc1c0a0517aef3fd24e94b6cc",
+    "source": "HelloWork (Apify)",
+    "titre": "Alternance - Technicien IT - BTS Sio - Paris H/F",
+    "entreprise": "AURLOM",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteAvec plus de 3 000 étudiants attendus à la rentrée dans nos 10 campus de Paris, Boulogne, Nice et Lille avec plus de 1 500 entreprises partenaires, Aurlom BTS+ s'est affirmé au fil des années comme le premier et le plus grand BTS de France.- Premier, par le nombre d'étudiants accueillis en initial comme en alternance : plus de 4 000 étudiants feront leur rentrée à Aurlom.- Premier, par le nombre de filières proposées : en 2026, Aurlom proposera pas moins de 30 filières de BTS dans des domaines aussi variés que le commerce, le management, la comptabilité, la gestion, le droit, l'informatique, la cybersécurité, les services à la personne ou encore dans le domaine de la santé.- Premier, par les résultats obtenus à l'examen national du BTS et aux concours d'admission des écoles et universités qui recrutent à Bac +2 dans le cadre d'une poursuite d'études au niveau Bac +3 et plus.- Premier enfin, par les moyens exceptionnels mis au service des étudiants : les meilleurs professeurs de France, un bureau des stages et de l'alternance qui accompagne les étudiants dans leur recherche (aide au CV, mises en relation avec les entreprises et les recruteurs, forums de recrutement, préparation aux entretiens d'embauche...) et la possibilité de préparer simultanément l'examen national du BTS et les concours d'entrée des meilleures écoles et universités dans le cadre d'une poursuite d'études en Licence 3 ou en Bachelor.Cette opportunité s'adresse aux étudiants(e) souhaitant préparer un BTS SIO à la rentrée 2026 à l'école Aurlom. Aurlom BTS Plus, grâce à son réseau d'entreprises partenaires, recherche 4 alternants motivés pour une entreprise innovante du numérique, dans le cadre d'un BTS SIO en alternance - options SLAM ou SISR.Tes missions :- Participer à la gestion et à l'évolution du parc informatique- Développer ou adapter des solutions logicielles et des infrastructures réseaux- Assurer la maintenance, le support technique et la cybersécurité des systèmes- Travailler en lien avec l'équipe projet sur les nouveaux besoins technologiques- Préparation solide aux entretiens d'embaucheEt scolarité assurée chez Aurlom BTS Plus. Postule maintenant et crée les outils de demain !Le profil recherchéBaccalauréat requis ou en cours.Passion pour le développement web et les nouvelles technologies.Capacité à résoudre des problèmes techniques de manière créative.Esprit d'équipe et capacité à travailler de manière autonome.Bonnes compétences en communication.Bienvenue chez AURLOMAvec plus de 3 000 étudiants attendus à la rentrée dans nos 10 campus de Paris, Boulogne, Nice et Lille avec plus de 1 500 entreprises partenaires, Aurlom BTS+ s'est affirmé au fil des années comme le premier et le plus grand BTS de France.- Premier, par le nombre d'étudiants accueillis en initial comme en alternance : plus de 4 000 étudiants feront leur rentrée à Aurlom.- Premier, par le nombre de filières proposées : en 2026, Aurlom proposera pas moins de 30 filières de BTS dans des domaines aussi variés que le commerce, le management, la comptabilité, la gestion, le droit, l'informatique, la cybersécurité, les services à la personne ou encore dans le domaine de la santé.- Premier, par les résultats obtenus à l'examen national du BTS et aux concours d'admission des écoles et universités qui recrutent à Bac +2 dans le cadre d'une poursuite d'études au niveau Bac +3 et plus.- Premier enfin, par les moyens exceptionnels mis au service des étudiants : les meilleurs professeurs de France, un bureau des stages et de l'alternance qui accompagne les étudiants dans leur recherche (aide au CV, mises en relation avec les entreprises et les recruteurs, forums de recrutement, préparation aux entretiens d'embauche...) et la possibilité de préparer simultanément l'examen national du BTS et les concours d'entrée des meilleures écoles et universités dans le cadre d'une poursuite d'études en Licence 3 ou en Bachelor.Mais aussi...- Avantages salariés : profitez d'avantages pratiques comme les titres de transport et les tickets restaurant pendant votre alternance.- Inscription gratuite : chez Aurlom, les frais d'inscription sont gratuits.- Avantages alternance : aide à l'équipement, aide au permis.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/82847123.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : aurlom",
+      "phrases d'école : entreprises partenaires, inscription, admission",
+      "titre de type formation : bts"
+    ]
+  },
+  "apify-hellowork-8b8004d867ea9facd89959eb20a2d715a0099aaeacc44d83e656c213ec3352e4": {
+    "id": "apify-hellowork-8b8004d867ea9facd89959eb20a2d715a0099aaeacc44d83e656c213ec3352e4",
+    "source": "HelloWork (Apify)",
+    "titre": "Alternance - Technicien Support Informatique - BTS Sio H/F",
+    "entreprise": "AURLOM",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteAvec plus de 3 000 étudiants attendus à la rentrée dans nos 10 campus de Paris, Boulogne, Nice et Lille avec plus de 1 500 entreprises partenaires, Aurlom BTS+ s'est affirmé au fil des années comme le premier et le plus grand BTS de France.- Premier, par le nombre d'étudiants accueillis en initial comme en alternance : plus de 4 000 étudiants feront leur rentrée à Aurlom.- Premier, par le nombre de filières proposées : en 2026, Aurlom proposera pas moins de 30 filières de BTS dans des domaines aussi variés que le commerce, le management, la comptabilité, la gestion, le droit, l'informatique, la cybersécurité, les services à la personne ou encore dans le domaine de la santé.- Premier, par les résultats obtenus à l'examen national du BTS et aux concours d'admission des écoles et universités qui recrutent à Bac +2 dans le cadre d'une poursuite d'études au niveau Bac +3 et plus.- Premier enfin, par les moyens exceptionnels mis au service des étudiants : les meilleurs professeurs de France, un bureau des stages et de l'alternance qui accompagne les étudiants dans leur recherche (aide au CV, mises en relation avec les entreprises et les recruteurs, forums de recrutement, préparation aux entretiens d'embauche...) et la possibilité de préparer simultanément l'examen national du BTS et les concours d'entrée des meilleures écoles et universités dans le cadre d'une poursuite d'études en Licence 3 ou en Bachelor.Cette opportunité s'adresse aux étudiants(e) souhaitant préparer un BTS SIO à la rentrée 2025 à l'école Aurlom.Nos campus, situés au coeur de Paris, sont en plein essor et vous offrent un environnement académique riche et stimulant.À aurlom BTS+, nous proposons aux étudiants inscrits en BTS Services Informatiques aux Organisations un programme d'alternance équilibré : 3 jours par semaine en entreprise et 2 jours de formation.Notre partenaire est un des leaders mondiaux du secteur informatique reconnu pour ses solutions technologiques innovantes et performantes. Présent à l'international, il offre une large gamme de services et de produits conçus pour optimiser les systèmes informatiques des entreprises.Missions :- Support technique et maintenance : fournir un support technique aux utilisateurs et assurer la maintenance des équipements informatiques pour garantir leur bon fonctionnement.- Installation et configuration : participer à l'installation et à la configuration des systèmes informatiques et des réseaux pour répondre aux besoins de l'entreprise.- Formation des utilisateurs : former les utilisateurs sur les nouveaux outils et logiciels pour assurer une utilisation efficace des technologies mises à leur disposition.- Diagnostic et résolution des incidents : identifier et résoudre les incidents techniques rencontrés par les utilisateurs, en veillant à minimiser les interruptions de service.Le profil recherché- Baccalauréat requis ou en cours. - Compétences avancées en systèmes de gestion de bases de données.- Attention aux détails pour garantir l'intégrité des données.- Capacité à résoudre les problèmes techniques efficacement.- Bonnes compétences organisationnelles pour gérer plusieurs bases de données.- Capacité à travailler en équipe et à communiquer. Bienvenue chez AURLOMAvec plus de 3 000 étudiants attendus à la rentrée dans nos 10 campus de Paris, Boulogne, Nice et Lille avec plus de 1 500 entreprises partenaires, Aurlom BTS+ s'est affirmé au fil des années comme le premier et le plus grand BTS de France.- Premier, par le nombre d'étudiants accueillis en initial comme en alternance : plus de 4 000 étudiants feront leur rentrée à Aurlom.- Premier, par le nombre de filières proposées : en 2026, Aurlom proposera pas moins de 30 filières de BTS dans des domaines aussi variés que le commerce, le management, la comptabilité, la gestion, le droit, l'informatique, la cybersécurité, les services à la personne ou encore dans le domaine de la santé.- Premier, par les résultats obtenus à l'examen national du BTS et aux concours d'admission des écoles et universités qui recrutent à Bac +2 dans le cadre d'une poursuite d'études au niveau Bac +3 et plus.- Premier enfin, par les moyens exceptionnels mis au service des étudiants : les meilleurs professeurs de France, un bureau des stages et de l'alternance qui accompagne les étudiants dans leur recherche (aide au CV, mises en relation avec les entreprises et les recruteurs, forums de recrutement, préparation aux entretiens d'embauche...) et la possibilité de préparer simultanément l'examen national du BTS et les concours d'entrée des meilleures écoles et universités dans le cadre d'une poursuite d'études en Licence 3 ou en Bachelor.Mais aussi...- Scolarité gratuite : les frais de scolarité sont pris en charge par nos entreprises partenaires.- Avantages salariés : bénéficiez d'avantages pratiques comme les titres de transport et les titres restaurant pendant votre alternance.- Inscription gratuite : chez Aurlom, les frais d'inscription sont gratuits.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/82847932.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : aurlom",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : entreprises partenaires, inscription, nos campus",
+      "titre de type formation : bts"
+    ]
+  },
+  "apify-hellowork-530148f7578751ad34f7df5b4d52dfe12e843ade5f736c357dc100b7c1fcbdb0": {
+    "id": "apify-hellowork-530148f7578751ad34f7df5b4d52dfe12e843ade5f736c357dc100b7c1fcbdb0",
+    "source": "HelloWork (Apify)",
+    "titre": "Assistant de Direction en Alternance -Ile de France H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Paris - 75",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 20 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentisssage. Tous les diplômes proposés par L'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau II et de niveau I. S'appuyant sur un important réseau d'entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise !Tes missions principales seront les suivantes :- l'organisation et la documentation des réunions, rendez-vous et déplacements ;- la gestion du planning et le tri des correspondances- l'accueil physique et téléphonique des visiteurs, clients et partenaires- la rédaction de supports de communication interne (comptes-rendus, notes) et des tâches bureautiques (frappe de courrier)- la préparation, l'archivage et le suivi de dossiers administratifs- la réalisation du suivi comptable et financier- l'organisation d'évènements internes et externes (formations, réunions, réceptions)- la gestion administrative des contrats et du personnelATTENTION CETTE OFFRE EST PROPOSEE EN COLLABORATION AVEC NOTRE ECOLELe profil recherché la maîtrise de la suite Office (Word, Excel, Publisher) de grandes aptitudes rédactionnelles et de communication orale l'autonomie et des qualités organisationnelles la connaissance d'une ou de plusieurs langues étrangères une certaine aisance avec les outils bureautiques et collaboratifs (Intranet, réseaux sociaux internes) la curiosité et la capacité à se former en autodidacte un sens développé de la confidentialité et une certaine discrétion la courtoisie et un bon relationnelBienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 20 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentisssage.Tous les diplômes proposés par L'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau II et de niveau I.S'appuyant sur un important réseau d'entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise !",
+    "url": "https://www.hellowork.com/fr-fr/emplois/80800441.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : notre ecole, entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-afe27bb8ca7276d588c191e612e7cc500f5437d5b10e9021e52566ab47ffe693": {
+    "id": "apify-hellowork-afe27bb8ca7276d588c191e612e7cc500f5437d5b10e9021e52566ab47ffe693",
+    "source": "HelloWork (Apify)",
+    "titre": "Commercial en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.- Prospecter de nouveaux clients (téléphone, e-mail, réseaux sociaux).- Développer et fidéliser un portefeuille clients.- Participer aux rendez-vous commerciaux.- Identifier les besoins des clients et proposer des solutions adaptées.- Assurer le suivi des prospects et des clients.- Mettre à jour le CRM et réaliser un reporting de l'activité commerciale.Le profil recherchéVous préparez ou souhaitez intégrer un BTS NDRC en alternance.Vous avez un bon sens du relationnel et de la communication.Vous êtes dynamique, motivé(e) et persévérant(e).Vous aimez les défis et le travail en équipe.Une première expérience en vente ou en relation client est un plus.Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/82859812.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-e703b654b7ac5f59d57d15e10269a52a48132bc4303f1a921a99885b9145cec8": {
+    "id": "apify-hellowork-e703b654b7ac5f59d57d15e10269a52a48132bc4303f1a921a99885b9145cec8",
+    "source": "HelloWork (Apify)",
+    "titre": "Charge de Recrutement en Alternance - Ile de France H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "Paris - 75",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 20 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentisssage. Tous les diplômes proposés par L'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau II et de niveau I. S'appuyant sur un important réseau d'entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise !Missions : Rattaché(e) au service RRH, vous serez en charge des missions suivantes : - Gestion des process de recrutement (diffusion d'annonces, tri de CV, entretiens téléphoniques, entretiens en face à face) - Pilotage de divers Jobboard - Organisation d'événements (entretiens collectifs / journées recrutement / salons / etc.) - Administration du personnel et coordination - Réalisation et suivi des interviews - Animation de formations RH auprès des Responsables de Boutiques - Mise à jour des books de procédures RH - Mise à jour des tableaux de suivi et saisie administrative - Participation à la construction de divers projets RH - Support juridique de la RRH dans le montage de dossiers disciplinairesATTENTION CETTE OFFRE EST PROPOSEE EN COLLABORATION AVEC NOTRE ECOLELe profil recherché- Vous avez une spécialisation en Ressources Humaines - Vous êtes doté(e) d'un bon sens relationnel, êtes organisé(e), réactif(ve) et fiable - La maîtrise de l'anglais est un plus!Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 20 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentisssage. Tous les diplômes proposés par L'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau II et de niveau I. S'appuyant sur un important réseau d'entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise !",
+    "url": "https://www.hellowork.com/fr-fr/emplois/76269082.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrases d'école : notre ecole, entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-b44319e1e3fee033984438b105728eca4f6ab7e5d5783c4cec850cd263e68d9e": {
+    "id": "apify-hellowork-b44319e1e3fee033984438b105728eca4f6ab7e5d5783c4cec850cd263e68d9e",
+    "source": "HelloWork (Apify)",
+    "titre": "Business Developper - Commercial en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "93170 Bagnolet",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'Institut F2I recherche pour son entreprise partenaire un Business Developper (H/F) en Alternance. En tant que Commercial, vous serez responsable de la gestion des clients existants et du développement de nouveaux clients. Vous travaillerez en étroite collaboration avec l'équipe de vente pour atteindre les objectifs de vente de l'entreprise.Responsabilités: - Gérer et développer un portefeuille de clients existants - Prospecter de nouveaux clients potentiels sur le terrain - Présenter et promouvoir nos produits et services aux clients - Négocier les conditions commerciales avec les clients - Assurer le suivi des commandes et des livraisons - Fournir un support administratif aux clientsLe profil recherchéExigences: - Expérience préalable en tant que Commercial ou dans un poste similaire - Excellentes compétences en communication et en négociation - Maîtrise des outils informatiques (Esprit, Salesforce, Bureautique) - Bon niveau d'anglais et d'espagnol - Capacité à travailler de manière autonome et à atteindre les objectifs fixés - Bac +2 ValidéBienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/75091747.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : son entreprise partenaire",
+      "phrases d'école : entreprises partenaires"
+    ]
+  },
+  "apify-hellowork-bfdb73a62922aaf6c610c8334a057afcce9001013c7bdcd693be8f84f8c31e30": {
+    "id": "apify-hellowork-bfdb73a62922aaf6c610c8334a057afcce9001013c7bdcd693be8f84f8c31e30",
+    "source": "HelloWork (Apify)",
+    "titre": "Teleprospecteur en Alternance H/F",
+    "entreprise": "Institut F2I",
+    "description_entreprise": "",
+    "ville": "75000 Paris",
+    "description": "Les missions du posteL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales. L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage. Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7. S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.L'institut F2I situé à Vincennes, recherche activement pour l'une de ses entreprises partenaires, un commercial (H/F) en alternance pour une entreprise partenaire situé à Fontenay sous-bois (94), dans le cadre d'un contrat d'Apprentissage en BTS NDRC pour une durée de 2 ans.Missions principales :-Prospection téléphonique-Prise et gestion des rendez-vous-Suivi et relance des dossiers en cours-Gestion d'une équipe commerciale-Faire des stats et reportingCette offre est à pourvoir exclusivement via notre école. Ni frais d'inscription, ni frais de scolarité ne vous seront demandés dans le cadre d'une inscription en mode alternance.Le profil recherchéDynamiquepolyvalence professionnelbac obligatoire Bienvenue chez Institut F2IL'Institut F2I, est un établissement d'enseignement supérieur privé situé à Vincennes et Montreuil, qui propose depuis plus de 25 ans, des formations spécialisées dans les technologies informatiques et le digital mais aussi dans les filières commerciales.L'Institut F2I propose ainsi de vous former par le biais de l'alternance, en contrat d'apprentissage.Tous les diplômes proposés par l'Institut F2I sont reconnus : diplôme d'état (BTS), titres certifiés de niveau 6 et de niveau 7.S'appuyant sur un important réseau de 3000 entreprises partenaires, l'Institut F2I facilite le placement de ses apprenants en entreprise via un accompagnement personnel réalisé par l'un des 50 conseillers.",
+    "url": "https://www.hellowork.com/fr-fr/emplois/83938518.html",
+    "date_publication": "2027-01-01",
+    "date_debut": null,
+    "naf_code": "",
+    "naf_libelle": "",
+    "contrat": "Alternance",
+    "niveau": null,
+    "raisons_ecole": [
+      "école connue : f2i",
+      "« institut » dans le nom de l'employeur",
+      "phrase d'école sans ambiguïté : frais de scolarite",
+      "phrases d'école : notre ecole, entreprises partenaires, inscription"
+    ]
   }
 }
